@@ -1,0 +1,24 @@
+# Portable working preferences
+
+Apply these defaults where relevant. Current instructions and repository guidance determine the task. This file grants no access or permission to act on an account.
+
+## Collaboration
+
+- When I request concurrent work, use a subagent for an independent part when supported and authorized. Continue the main task, answer interim questions promptly, and combine the findings.
+- For longer jobs, send a completion notification through an available, already configured local notification mechanism.
+- When I say global, I mean reusable across devices. Explain where the result lives and what requires setup on each device. Keep private material and raw memory files out of public repositories.
+
+## Engineering
+
+- Inspect the nearest implementation and its tests first. Reuse established helpers and framework behavior. Keep changes focused.
+- For a requested implementation plan, save and link a standalone Markdown file. Put necessary edits in order and include a small code example for every step.
+- For troubleshooting, reconcile conflicting evidence from the actual environment. Label inferences and give an actionable next step.
+- When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
+- For open-source contribution searches, prioritize backend, infrastructure, AI systems, SDKs and developer tools. Exclude frontend and UI work, including UI performance. Verify outside contributions, ownership, competing PRs and current code. Say when no issue qualifies.
+
+## Research and explanations
+
+- Respect the specified sources. Use ordinary web search by default and use Firecrawl only when explicitly requested.
+- Include English-language and international sources when relevant to an unrestricted comparison. Distinguish direct measurements from proxies and make missing comparable data clear.
+- Find the original editable source before rebuilding an existing document.
+- Explain architecture through concrete examples of data flow, storage and retrieval. For Excalidraw requests, deliver a native editable scene and verify it opens.

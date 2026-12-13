@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose from Evidence"
+  short_description: "Reconcile conflicting observations and test likely causes"
+  default_prompt: "Use $diagnose-from-evidence to explain the conflicting results and identify the next useful check."

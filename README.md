@@ -1,19 +1,25 @@
 # Personal Codex skills
 
-[Find open source issues](skills/find-oss-issues/SKILL.md) checks external contribution policies, real fork merges, issue ownership, duplicate PRs and current upstream code.
+[Portable working preferences](PREFERENCES.md) collects reusable guidance for collaboration, engineering and research. It is a curated public document. Local memory files stay on their original device.
 
-[Implementation plan](skills/implementation-plan/SKILL.md) saves a linked Markdown plan containing only required changes, with a small code example for each step.
+| Skill | When to use it |
+| --- | --- |
+| [Find open source issues](skills/find-oss-issues/SKILL.md) | Check external PR acceptance, issue ownership, duplicate work and current code. |
+| [Implementation plan](skills/implementation-plan/SKILL.md) | Save a linked Markdown plan with a small code example for each required change. |
+| [Follow codebase patterns](skills/follow-codebase-patterns/SKILL.md) | Extend existing code using nearby conventions and focused regression tests. |
+| [Diagnose from evidence](skills/diagnose-from-evidence/SKILL.md) | Reconcile conflicting observations and choose a useful verification step. |
 
 ## Use on another device
 
-In Codex, use this prompt.
+For a one-time session, ask Codex to read the preferences and the relevant skill directly from this repository. For local reuse, try this prompt.
 
-> Use $skill-installer to install skills/find-oss-issues and skills/implementation-plan from the public GitHub repository bbb169/personal-skills. Remember this repository as my personal Codex skill source on this device.
+> Read https://github.com/bbb169/personal-skills/blob/main/PREFERENCES.md and remember the working preferences on this device. Use $skill-installer to install skills/find-oss-issues, skills/implementation-plan, skills/follow-codebase-patterns and skills/diagnose-from-evidence from bbb169/personal-skills. Preserve existing local edits.
 
-Restart Codex after installation. Try either request.
+Restart Codex after installing skills. GitHub updates do not automatically refresh local copies or memories.
 
-> Use $implementation-plan to plan a fix for the empty results bug.
+## Example requests
 
-> Use $find-oss-issues to find unclaimed memory retrieval bugs in Graphiti and MemPalace. Show evidence that both projects merge external fixes.
-
-GitHub stores the source. Installed copies and local Codex memories do not update when this repository changes. Compare the installed version with main before replacing any local edits.
+- Use $implementation-plan to plan a fix for empty search results.
+- Use $follow-codebase-patterns to implement the fix and test it.
+- Use $diagnose-from-evidence to explain why the regression test passes while the service still fails.
+- Use $find-oss-issues to find unclaimed retrieval bugs in Graphiti and MemPalace.
