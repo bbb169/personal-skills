@@ -1,4 +1,4 @@
 interface:
   display_name: "Find Open Source Issues"
   short_description: "Verify external PR acceptance and find unclaimed issues"
-  default_prompt: "Use $find-oss-issues to find unclaimed backend or AI infrastructure issues in repositories that merge external PRs."
+  default_prompt: "Use $find-oss-issues to find at least five unclaimed, locally testable AI issues in repositories that merge external PRs, newest first when available."

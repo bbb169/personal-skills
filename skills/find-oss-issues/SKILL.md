@@ -9,9 +9,24 @@ Keep discovery read-only. Do not claim an issue, comment, publish code or submit
 
 ## Choose the scope
 
-Follow the user's latest scope. By default exclude frontend and UI engineering, including viewer performance work. Prioritize narrow, meaningful changes in backend systems, infrastructure, agents, memory and retrieval, LLM evaluation, Python or TypeScript SDK internals, observability, data pipelines, concurrency, reliability and CLI tooling. Separate documentation opportunities from coding recommendations.
+Follow the user's latest scope. Default to direct AI development work in agents, memory, retrieval, RAG, evaluation, model training, inference and data processing. For SDKs, backend or infrastructure, identify the specific model or agent behavior affected. Exclude frontend and UI work, including performance, and keep documentation separate.
 
-When no repositories are specified, useful starting points include MemPalace/mempalace, getzep/graphiti, mem0ai/mem0, MemTensor/MemOS, harbor-framework/harbor, UKGovernmentBEIS/inspect_ai, comet-ml/opik and promptfoo/promptfoo. Recheck status and policies each time. Use ordinary web search and GitHub APIs or CLI. Use Firecrawl only on explicit request.
+Continue from prior exclusions. Skip repositories already ruled out and issues already presented unless the user asks to revisit them. Expand into fresh relevant repositories when needed. For a fresh search without a specified repository, possible starting points include MemPalace/mempalace, getzep/graphiti, mem0ai/mem0, MemTensor/MemOS, harbor-framework/harbor, UKGovernmentBEIS/inspect_ai, comet-ml/opik and promptfoo/promptfoo. Apply exclusions first. Use ordinary web search and GitHub APIs or CLI. Use Firecrawl only on explicit request.
+
+Prefer CPU regression tests with tiny local datasets, synthetic tensors or mocked model responses. Exclude changes whose meaningful verification requires substantial GPU compute, multiple GPUs, special hardware or unavailable services. Check whether mocks exercise the actual failure. A CPU smoke test alone cannot validate GPU-specific behavior.
+
+## Search newest first
+
+For a broad shortlist aim for at least five verified options. Widen the repository pool before relaxing recency. Return fewer when necessary and explain the shortfall. Never fill slots with claimed work or unrelated tasks.
+
+Use GitHub `created_at` and `sort:created-desc`. Search by creation date relative to today in this order, assigning boundary dates to the first matching tier.
+
+- Within 30 days — highest priority.
+- Over 30 days through 3 months — preferred.
+- Over 3 through 6 months — secondary.
+- Over 6 months — deprioritize unless a maintainer recently confirmed interest. Show older leads separately when interest is stale and link any renewed invitation with its date.
+
+A bot bump, recent contributor comment or our own outreach can change `updated_at` without renewing maintainer interest. Keep the original creation date visible.
 
 ## Verify acceptance before investigating issues
 
@@ -21,12 +36,16 @@ When no repositories are specified, useful starting points include MemPalace/mem
 
 ## Verify each candidate
 
-- Start with `repo:OWNER/REPO is:issue is:open no:assignee` plus any required labels. Check recent and older issues. Paginate and report actual scope. Search limits or failed requests mean incomplete coverage.
-- Read the full issue, comments and timeline. Exclude assigned, rejected, deferred, intentional or claimed work. Look for tested local patches, fork drafts and offers to implement in the issue body even when the comment count is zero. Flag ambiguous ownership separately.
+- Start with `repo:OWNER/REPO is:issue is:open no:assignee` plus any required labels. Apply the date windows above. Treat `-linked:pr` as a discovery shortcut only. Paginate and report actual scope. Search limits or failed requests mean incomplete coverage.
+- Read the full issue, comments and timeline. Exclude assigned, rejected, deferred, intentional or claimed work. Look for tested local patches, fork drafts and offers to implement in the issue body even when the comment count is zero. Check other repositories mentioned in the thread for the actual implementation and competing work. Exclude reporter offers to implement, even conditional ones. Keep ambiguous ownership out of the verified list.
 - Search all PR states including drafts, merged and closed. Search the issue number, tracking ID, symptoms, function names and alternative descriptions separately. Check cross-references and actual changes. A missing linked PR, an unrelated numeric hit or an automatic stale closure does not settle overlap. Exclude substantive duplicates even if closed unmerged, unless the user relaxes this rule.
 - Check current upstream code, neighboring tests and recent commits on the contribution branch. Compare the reported release with current behavior. Link line ranges pinned to a commit. Distinguish source evidence from a reproduced failure. Skip already fixed cases, major redesigns and work awaiting required approval.
+- For feature requests, check release notes, public APIs, equivalent helpers and underlying libraries for existing solutions under other names. Identify what a contribution adds beyond composing existing functions. Distinguish a missing public option from a missing algorithm. State which layer a local experiment actually verified.
+- If tests explicitly reject a behavior, treat changing it as a feature proposal. Separate repository acceptance from interest in this specific change. When scope is uncertain, identify active reviewers from recent related reviews and suggest one concrete question. Only post with authorization and preserve user-edited comments.
 - Recheck status and competition before recommending. Never infer a maintainer endorsement from silence or a bot label alone.
 
 ## Report
 
-Lead with verified available issues ranked by technical value, scope, testability and evidence of maintainer interest. Include links, a concrete failure example, likely fix boundary, regression test idea and remaining uncertainty. Keep conditional leads separate. If none qualify, say so and give the strongest exclusion reasons with evidence. Avoid invented acceptance percentages or claims of exhaustive coverage.
+List verified issues newest first, showing creation date, issue link, AI impact, a concrete failure or use case, likely code change, local test strategy and remaining uncertainty. Use scope, technical value and maintainer interest to break ties. Separate conditional leads and pending maintainer replies. When only asked to sort an existing list, preserve its membership.
+
+If none qualify, say so and give the strongest exclusion reasons with evidence. Distinguish observed PR competition from speculation about automation. Avoid invented acceptance percentages or claims of exhaustive coverage.

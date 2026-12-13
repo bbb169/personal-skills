@@ -15,7 +15,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - For a requested implementation plan, save and link a standalone Markdown file. Put necessary edits in order and include a small code example for every step.
 - For troubleshooting, reconcile conflicting evidence from the actual environment. Label inferences and give an actionable next step.
 - When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
-- For open-source contribution searches, prioritize backend, infrastructure, AI systems, SDKs and developer tools. Exclude frontend and UI work, including UI performance. Verify outside contributions, ownership, competing PRs and current code. Say when no issue qualifies.
+- For open-source contribution searches, default to AI development issues that can be verified locally, preferably on CPU. Exclude UI, heavy GPU work and previously ruled-out repositories. Use $find-oss-issues to verify external contributions, ownership, competing PRs and current code. Aim for five or more qualified issues, newest by creation date first. Report any shortfall.
 
 ## Research and explanations
 
