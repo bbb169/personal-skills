@@ -11,6 +11,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 ## Engineering
 
 - Inspect the nearest implementation and its tests first. Reuse established helpers and framework behavior. Keep changes focused.
+- Check native behavior in the target runtime before adding persistence. Store only the requested data.
 - For a requested implementation plan, save and link a standalone Markdown file. Put necessary edits in order and include a small code example for every step.
 - For troubleshooting, reconcile conflicting evidence from the actual environment. Label inferences and give an actionable next step.
 - When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
@@ -19,6 +20,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 ## Research and explanations
 
 - Respect the specified sources. Use ordinary web search by default and use Firecrawl only when explicitly requested.
+- When comparing requirements, cite the source for each one. Distinguish mandatory criteria, preferred qualifications and acceptable alternatives.
 - Include English-language and international sources when relevant to an unrestricted comparison. Distinguish direct measurements from proxies and make missing comparable data clear.
 - Find the original editable source before rebuilding an existing document.
 - Explain architecture through concrete examples of data flow, storage and retrieval. For Excalidraw requests, deliver a native editable scene and verify it opens.
