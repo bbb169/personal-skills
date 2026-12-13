@@ -4,9 +4,9 @@
 
 ## Use on another device
 
-Sign in to GitHub with access to this private repository. In Codex, use this prompt.
+In Codex, use this prompt.
 
-> Use $skill-installer to install skills/find-oss-issues from the private GitHub repository bbb169/personal-skills using Git. Remember this repository as my personal Codex skill source on this device.
+> Use $skill-installer to install skills/find-oss-issues from the public GitHub repository bbb169/personal-skills. Remember this repository as my personal Codex skill source on this device.
 
 Restart Codex after installation. Try this request.
 
