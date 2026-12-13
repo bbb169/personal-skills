@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implementation Plan"
+  short_description: "Save a focused Markdown plan with code for each step"
+  default_prompt: "Use $implementation-plan to write a linked Markdown plan with ordered changes and a small code example for each step."
