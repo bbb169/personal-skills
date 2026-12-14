@@ -1,4 +1,4 @@
 interface:
   display_name: "Follow Codebase Patterns"
   short_description: "Match nearby implementations and tests in focused changes"
-  default_prompt: "Use $follow-codebase-patterns to implement this change using existing conventions and focused tests."
+  default_prompt: "Use $follow-codebase-patterns to implement this change using nearby conventions and verify it with existing checks."
