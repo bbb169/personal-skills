@@ -20,11 +20,15 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `agno-agi/agno#12305` | 2026-12-14 | Overlapping PR |
 | `agno-agi/agno#12323` | 2026-12-14 | Overlapping PR |
 | `arize-ai/phoenix#18743` | 2026-12-14 | Reporter patch |
+| `bytedance/deer-flow#7601` | 2026-12-15 | Overlapping PR |
 | `bytedance/deer-flow#7633` | 2026-12-15 | Overlapping PR |
+| `bytedance/deer-flow#7881` | 2026-12-15 | Contributor claim |
 | `bytedance/deer-flow#8035` | 2026-12-15 | Reporter patch |
 | `bytedance/deer-flow#8404` | 2026-12-15 | Reporter patch |
 | `bytedance/deer-flow#8535` | 2026-12-15 | Overlapping PR |
+| `bytedance/deer-flow#8625` | 2026-12-15 | Overlapping PR |
 | `bytedance/deer-flow#8666` | 2026-12-15 | Reporter offer |
+| `bytedance/deer-flow#8837` | 2026-12-15 | Overlapping PR |
 | `bytedance/deer-flow#9008` | 2026-12-15 | Contributor claim |
 | `bytedance/deer-flow#9019` | 2026-12-15 | Overlapping PR |
 | `bytedance/deer-flow#9050` | 2026-12-15 | Fix present upstream |
@@ -242,13 +246,19 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `volcengine/openviking#7322` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7450` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7644` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7732` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8009` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8280` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8341` | 2026-12-15 | Reporter offer |
 | `volcengine/openviking#8548` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8565` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8591` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8622` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8652` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8777` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8860` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8880` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#8906` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#9133` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#9262` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#9273` | 2026-12-15 | Overlapping PR |
