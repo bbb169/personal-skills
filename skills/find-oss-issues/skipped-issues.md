@@ -4,7 +4,19 @@ Reasons reflect the date recorded. Keep one row per public issue.
 
 | Issue | Recorded | Reason |
 | --- | --- | --- |
+| `agno-agi/agno#11240` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#11385` | 2026-12-14 | Reporter patch |
+| `agno-agi/agno#11409` | 2026-12-14 | Reporter patch |
+| `agno-agi/agno#11480` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#11521` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#11580` | 2026-12-14 | Reporter patch |
+| `agno-agi/agno#11608` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#11641` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#11831` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#11959` | 2026-12-14 | Overlapping PR |
 | `agno-agi/agno#12134` | 2026-12-14 | Reporter patch |
+| `agno-agi/agno#12305` | 2026-12-14 | Overlapping PR |
+| `agno-agi/agno#12323` | 2026-12-14 | Overlapping PR |
 | `arize-ai/phoenix#18743` | 2026-12-14 | Reporter patch |
 | `comet-ml/opik#10086` | 2026-12-14 | Prior PR |
 | `comet-ml/opik#10240` | 2026-12-14 | Existing work or claim |
@@ -58,6 +70,19 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `harbor-framework/harbor#4805` | 2026-12-14 | Documentation |
 | `harbor-framework/harbor#4807` | 2026-12-14 | Reporter patch |
 | `harbor-framework/harbor#4818` | 2026-12-14 | Existing work or claim |
+| `langchain-ai/langgraph#10117` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10118` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10121` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10123` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10124` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10149` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10150` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10153` | 2026-12-14 | Reporter patch |
+| `langchain-ai/langgraph#10154` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#9966` | 2026-12-14 | Reporter offer |
+| `langchain4j/langchain4j#6725` | 2026-12-14 | Contributor claim |
+| `langchain4j/langchain4j#7047` | 2026-12-14 | Contributor claim |
+| `langchain4j/langchain4j#7500` | 2026-12-14 | Contributor claim |
 | `lightning-ai/torchmetrics#3231` | 2026-12-14 | Out of scope |
 | `mem0ai/mem0#6998` | 2026-12-14 | Prior PR |
 | `mem0ai/mem0#7117` | 2026-12-14 | Prior PR |
@@ -67,7 +92,13 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `mem0ai/mem0#8254` | 2026-12-14 | Prior PR |
 | `mempalace/mempalace#3154` | 2026-12-14 | Already implemented |
 | `mempalace/mempalace#3157` | 2026-12-14 | Prior PR |
+| `microsoft/agent-framework#10688` | 2026-12-14 | Reporter patch |
+| `microsoft/agent-framework#10740` | 2026-12-14 | Reporter offer |
+| `microsoft/agent-framework#10758` | 2026-12-14 | Reporter patch |
+| `modelcontextprotocol/python-sdk#4073` | 2026-12-14 | Reporter offer |
+| `modelcontextprotocol/typescript-sdk#3304` | 2026-12-14 | Contributor claim |
 | `ollama/ollama#20187` | 2026-12-14 | Large-model benchmarking |
+| `openai/openai-agents-python#6625` | 2026-12-14 | Reporter patch |
 | `openai/openai-agents-python#6710` | 2026-12-14 | Existing patch |
 | `openai/openai-agents-python#6711` | 2026-12-14 | Existing patch |
 | `promptfoo/promptfoo#11920` | 2026-12-14 | Prior PR |
@@ -80,6 +111,16 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `scikit-learn/scikit-learn#17058` | 2026-12-14 | Out of scope |
 | `scikit-learn/scikit-learn#26321` | 2026-12-14 | Out of scope |
 | `sgl-project/sglang#57641` | 2026-12-14 | Multi-GPU testing |
+| `spring-projects/spring-ai#7105` | 2026-12-14 | Overlapping PR |
+| `spring-projects/spring-ai#7204` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7219` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7228` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7254` | 2026-12-14 | Overlapping PR |
+| `spring-projects/spring-ai#7279` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7398` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7399` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7414` | 2026-12-14 | Overlapping PR |
+| `spring-projects/spring-ai#7503` | 2026-12-14 | Overlapping PR |
 | `stanfordnlp/dspy#10911` | 2026-12-14 | Existing work or claim |
 | `stanfordnlp/dspy#10912` | 2026-12-14 | Existing work or claim |
 | `stanfordnlp/dspy#10930` | 2026-12-14 | Existing work or claim |
@@ -93,6 +134,17 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `stanfordnlp/dspy#11056` | 2026-12-14 | Existing work or claim |
 | `stanfordnlp/dspy#11057` | 2026-12-14 | Existing work or claim |
 | `stanfordnlp/dspy#11058` | 2026-12-14 | Existing work or claim |
+| `strands-agents/harness-sdk#4166` | 2026-12-14 | Overlapping PR |
+| `strands-agents/harness-sdk#4425` | 2026-12-14 | Overlapping PR |
+| `strands-agents/harness-sdk#5142` | 2026-12-14 | Contributor claim |
+| `strands-agents/harness-sdk#5236` | 2026-12-14 | Overlapping PR |
+| `strands-agents/harness-sdk#5339` | 2026-12-14 | Contributor claim |
+| `strands-agents/harness-sdk#5670` | 2026-12-14 | Overlapping PR |
+| `strands-agents/harness-sdk#5786` | 2026-12-14 | Contributor claim |
+| `strands-agents/harness-sdk#5993` | 2026-12-14 | Contributor claim |
+| `strands-agents/harness-sdk#6065` | 2026-12-14 | Overlapping PR |
+| `strands-agents/harness-sdk#6091` | 2026-12-14 | Contributor claim |
+| `strands-agents/harness-sdk#7098` | 2026-12-14 | Overlapping PR |
 | `strands-agents/harness-sdk#7126` | 2026-12-14 | Claimed |
 | `strands-agents/harness-sdk#7127` | 2026-12-14 | Claimed |
 | `strands-agents/harness-sdk#7128` | 2026-12-14 | Claimed |
