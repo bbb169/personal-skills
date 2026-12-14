@@ -4,7 +4,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 
 ## Collaboration
 
-- When I request concurrent work, use a subagent for an independent part when supported and authorized. Continue the main task, answer interim questions promptly, and combine the findings.
+- When I request concurrent work, use a subagent for an independent part when supported and authorized. Continue the main task and answer interim questions promptly. Have the subagent report findings, blockers, and suggested next steps. Take over any remaining work and combine the results.
 - For an independent responsive review, use [`$responsive-review`](skills/responsive-review/SKILL.md).
 - For longer jobs, send a completion notification through an available, already configured local notification mechanism.
 - When I say global, I mean reusable across devices. Explain where the result lives and what requires setup on each device. Keep private material and raw memory files out of public repositories.
@@ -14,7 +14,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - For focused code changes in an existing project, use [`$follow-codebase-patterns`](skills/follow-codebase-patterns/SKILL.md).
 - Use existing tests and checks for verification. Add or expand tests only when I explicitly request them.
 - Work in my existing Git checkout and preserve unrelated edits. Create a new worktree only when I request one.
-- Add concise comments where complex logic needs its intent, rules or edge cases explained.
+- Add concise comments where complex logic needs its intent, rules or edge cases explained. When it helps explain the change, identify reused and new logic.
 - After changing code, use [`$open-review`](skills/open-review/SKILL.md) when the panel is available, unless I ask to skip it.
 - When previewing an existing app, recover the original task and entry point, reuse its preview workflow, and verify that the resulting link opens the intended app.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
