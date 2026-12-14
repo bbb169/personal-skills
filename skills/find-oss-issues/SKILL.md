@@ -9,6 +9,8 @@ Keep discovery read-only. Do not claim an issue, comment, publish code or submit
 
 ## Choose the scope
 
+Require at least 500 GitHub stars. Before investigating issues, check the current `stargazers_count` of the canonical repository and skip repositories below 500. If the count is unavailable, leave the repository unverified. Recheck on future searches because star counts change. Do not permanently blacklist individual issues solely for this reason.
+
 Follow the user's latest scope. Default to direct AI development work in agents, memory, retrieval, RAG, evaluation, model training, inference and data processing. For SDKs, backend or infrastructure, identify the specific model or agent behavior affected. Exclude frontend and UI work, including performance, and keep documentation separate.
 
 Continue from prior exclusions. Skip repositories already ruled out and issues already presented unless the user asks to revisit them. Expand into fresh relevant repositories when needed. For a fresh search without a specified repository, possible starting points include MemPalace/mempalace, getzep/graphiti, mem0ai/mem0, MemTensor/MemOS, harbor-framework/harbor, UKGovernmentBEIS/inspect_ai, comet-ml/opik and promptfoo/promptfoo. Apply exclusions first. Use ordinary web search and GitHub APIs or CLI. Use Firecrawl only on explicit request.
