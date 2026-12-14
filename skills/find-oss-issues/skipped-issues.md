@@ -20,6 +20,16 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `agno-agi/agno#12305` | 2026-12-14 | Overlapping PR |
 | `agno-agi/agno#12323` | 2026-12-14 | Overlapping PR |
 | `arize-ai/phoenix#18743` | 2026-12-14 | Reporter patch |
+| `bytedance/deer-flow#7633` | 2026-12-15 | Overlapping PR |
+| `bytedance/deer-flow#8035` | 2026-12-15 | Reporter patch |
+| `bytedance/deer-flow#8404` | 2026-12-15 | Reporter patch |
+| `bytedance/deer-flow#8535` | 2026-12-15 | Overlapping PR |
+| `bytedance/deer-flow#8666` | 2026-12-15 | Reporter offer |
+| `bytedance/deer-flow#9008` | 2026-12-15 | Contributor claim |
+| `bytedance/deer-flow#9019` | 2026-12-15 | Overlapping PR |
+| `bytedance/deer-flow#9050` | 2026-12-15 | Fix present upstream |
+| `bytedance/deer-flow#9127` | 2026-12-15 | Contributor claim |
+| `bytedance/deer-flow#9128` | 2026-12-15 | Contributor claim |
 | `cloudwego/eino#1288` | 2026-12-14 | Overlapping PR |
 | `cloudwego/eino#1289` | 2026-12-14 | Overlapping PR |
 | `cloudwego/eino#1325` | 2026-12-14 | Overlapping PR |
@@ -91,6 +101,7 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `harbor-framework/harbor#4805` | 2026-12-14 | Documentation |
 | `harbor-framework/harbor#4807` | 2026-12-14 | Reporter patch |
 | `harbor-framework/harbor#4818` | 2026-12-14 | Existing work or claim |
+| `hkuds/nanobot#7314` | 2026-12-15 | Reporter patch |
 | `langchain-ai/langgraph#10117` | 2026-12-14 | Reporter offer |
 | `langchain-ai/langgraph#10118` | 2026-12-14 | Reporter offer |
 | `langchain-ai/langgraph#10121` | 2026-12-14 | Reporter offer |
@@ -124,6 +135,7 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `openai/openai-agents-python#6625` | 2026-12-14 | Reporter patch |
 | `openai/openai-agents-python#6710` | 2026-12-14 | Existing patch |
 | `openai/openai-agents-python#6711` | 2026-12-14 | Existing patch |
+| `openhands/openhands#20618` | 2026-12-15 | Overlapping SDK work |
 | `promptfoo/promptfoo#11920` | 2026-12-14 | Prior PR |
 | `promptfoo/promptfoo#11921` | 2026-12-14 | Prior PR |
 | `promptfoo/promptfoo#12173` | 2026-12-14 | Prior PR |
@@ -202,5 +214,31 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `vibrantlabsai/ragas#3236` | 2026-12-14 | Existing work or claim |
 | `vllm-project/vllm#73857` | 2026-12-14 | GPU testing |
 | `vllm-project/vllm#73898` | 2026-12-14 | GPU testing |
+| `volcengine/openviking#5613` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#5745` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#6411` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6520` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6656` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6808` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6831` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6858` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7269` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7320` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7321` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7322` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7644` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8280` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8341` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#8548` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8565` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8591` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8860` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#8880` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#9133` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#9262` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#9273` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#9329` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#9359` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#9360` | 2026-12-15 | Partial overlap on queue backoff |
 | `voltagent/voltagent#1536` | 2026-12-14 | Overlapping PR |
 | `voltagent/voltagent#1542` | 2026-12-14 | Overlapping PR |
