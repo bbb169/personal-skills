@@ -5,7 +5,7 @@
 | Skill | When to use it |
 | --- | --- |
 | [Find open source issues](skills/find-oss-issues/SKILL.md) | Check external PR acceptance, issue ownership, duplicate work and current code. |
-| [Implementation plan](skills/implementation-plan/SKILL.md) | Save a linked Markdown plan with a small code example for each required change. |
+| [Implementation plan](skills/implementation-plan/SKILL.md) | Save a linked Markdown plan with ordered changes and verified samples of the core logic. |
 | [Follow codebase patterns](skills/follow-codebase-patterns/SKILL.md) | Extend existing code using nearby conventions and focused regression tests. |
 | [Diagnose from evidence](skills/diagnose-from-evidence/SKILL.md) | Reconcile conflicting observations and choose a useful verification step. |
 | [Open review](skills/open-review/SKILL.md) | Open the native Codex review panel for the intended changes. |
