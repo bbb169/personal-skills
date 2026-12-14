@@ -214,18 +214,33 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `vibrantlabsai/ragas#3236` | 2026-12-14 | Existing work or claim |
 | `vllm-project/vllm#73857` | 2026-12-14 | GPU testing |
 | `vllm-project/vllm#73898` | 2026-12-14 | GPU testing |
+| `volcengine/openviking#4377` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#4482` | 2026-12-15 | Contributor claim |
+| `volcengine/openviking#4842` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#5382` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#5385` | 2026-12-15 | Partial overlap on reindex behavior |
+| `volcengine/openviking#5443` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#5613` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#5667` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#5693` | 2026-12-15 | Contributor claim |
 | `volcengine/openviking#5745` | 2026-12-15 | Reporter offer |
+| `volcengine/openviking#5760` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6176` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6357` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#6411` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6418` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#6428` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#6520` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#6656` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#6808` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#6831` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#6858` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7061` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7269` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7320` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7321` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7322` | 2026-12-15 | Overlapping PR |
+| `volcengine/openviking#7450` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#7644` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8280` | 2026-12-15 | Overlapping PR |
 | `volcengine/openviking#8341` | 2026-12-15 | Reporter offer |
