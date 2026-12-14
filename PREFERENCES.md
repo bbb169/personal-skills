@@ -12,12 +12,13 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 ## Engineering
 
 - Inspect the nearest implementation and its tests first. Reuse established helpers and framework behavior. Keep changes focused.
+- Use existing tests and checks for verification. Add or expand tests only when I explicitly request them.
 - Work in my existing Git checkout and preserve unrelated edits. Create a new worktree only when I request one.
 - Add concise comments where complex logic needs its intent, rules or edge cases explained.
 - Use $open-review to open the Codex review panel after changing code when the panel is available, unless I ask to skip it.
 - When previewing an existing app, recover the original task and entry point, reuse its preview workflow, and verify that the resulting link opens the intended app.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
-- Save and link implementation plans as standalone Markdown. Research unclear points before writing them into a plan. Include only confirmed decisions and remaining implementation steps in dependency order. Include sample code in implementation plans and ensure its interfaces, fields, and behavior have been verified and that it reflects confirmed decisions. Keep investigation notes and unresolved alternatives outside the plan. Include unit testing and acceptance steps only when I ask for them.
+- Save implementation plans as standalone Markdown and link to them. Research unclear points before drafting. Record confirmed decisions and remaining changes in dependency order. Include existing behavior only where it identifies an integration point, dependency, or contract. Show the core logic in code samples with verified interfaces, fields, and behavior. Omit routine defensive checks and error handling unless they illustrate the change. Keep research notes and unresolved alternatives outside the plan. Include unit testing and acceptance steps only when I ask for them.
 - For troubleshooting, reconcile conflicting evidence from the actual environment. Label inferences and give an actionable next step.
 - When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
 - Before writing to a Git remote when multiple accounts are configured, verify which account the remote service authenticated.
