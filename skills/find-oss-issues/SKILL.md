@@ -15,6 +15,13 @@ Continue from prior exclusions. Skip repositories already ruled out and issues a
 
 Prefer CPU regression tests with tiny local datasets, synthetic tensors or mocked model responses. Exclude changes whose meaningful verification requires substantial GPU compute, multiple GPUs, special hardware or unavailable services. Check whether mocks exercise the actual failure. A CPU smoke test alone cannot validate GPU-specific behavior.
 
+## Reuse prior work and pace GitHub requests
+
+- Load the user's private skip list across chats and projects. Before fetching issue details, resolve repository renames, deduplicate results by lowercase `owner/repo#number`, and filter out saved skips unless explicitly revisiting them.
+- Save each confirmed exclusion with its key, date and reason in private user-level storage. Keep pending maintainer replies and incomplete checks separate. Never publish the list or search checkpoints. If persistent storage is unavailable, report that limitation.
+- Share one request queue across workers. Process small batches, spacing calls according to each resource's `X-RateLimit-Remaining` and `X-RateLimit-Reset`. Reuse results within a run and reserve requests for final verification.
+- Checkpoint the query, page and remaining checks after each batch and on throttling. Honor `Retry-After`, wait for reset when quota is exhausted, and back off exponentially on repeated secondary limits. Resume at the first unfinished check without restarting the search.
+
 ## Search newest first
 
 For a broad shortlist aim for at least five verified options. Widen the repository pool before relaxing recency. Return fewer when necessary and explain the shortfall. Never fill slots with claimed work or unrelated tasks.
