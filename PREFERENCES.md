@@ -16,7 +16,12 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - Work in my existing Git checkout and preserve unrelated edits. Create a new worktree only when I request one.
 - Add concise comments where complex logic needs its intent, rules or edge cases explained. When it helps explain the change, identify reused and new logic.
 - After changing code, use [`$open-review`](skills/open-review/SKILL.md) when the panel is available, unless I ask to skip it.
+- When I ask for an overall diff in VS Code, open one native Changes tab in my current workspace window. Compare the base before the first requested commit with the final revision. Pass all files to `vscode.changes` in a single call as `[resourceUri, originalUri, modifiedUri]` triples. Use read-only snapshots for committed revisions. Verify the target workspace, active tab and file count. If a temporary extension is needed, scope it to that workspace and remove it after verification.
+- When moving transformation logic, preserve the live data source and refresh behavior. Check the source of the displayed values as well as the rendered result.
+- Verify how records map across systems before assigning an identifier. Use the interface contract for field availability and check uniqueness separately. Ask for the attribution rule when several records match.
 - When previewing an existing app, recover the original task and entry point, reuse its preview workflow, and verify that the resulting link opens the intended app.
+- For analytics, exercise the delivered preview in one session. Count tracking callbacks after each interaction, inspect their payloads and distinguish SDK traces from callbacks. Report backend receipt only when verified downstream.
+- For an environment failure, check routing, version and available instances before proposing a deployment of an unchanged dependency. Request the narrowest access needed for the task.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
 - For coding implementation plans, use [`$implementation-plan`](skills/implementation-plan/SKILL.md).
 - For troubleshooting with conflicting evidence, use [`$diagnose-from-evidence`](skills/diagnose-from-evidence/SKILL.md).
