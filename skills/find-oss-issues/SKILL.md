@@ -25,16 +25,11 @@ Prefer CPU regression tests with tiny local datasets, synthetic tensors or mocke
 - Share one request queue across workers. Process small batches, spacing calls according to each resource's `X-RateLimit-Remaining` and `X-RateLimit-Reset`. Reuse results within a run and reserve requests for final verification.
 - Checkpoint the query, page and remaining checks after each batch and on throttling. Honor `Retry-After`, wait for reset when quota is exhausted, and back off exponentially on repeated secondary limits. Resume at the first unfinished check without restarting the search.
 
-## Search newest first
+## Search the full six-month window
 
-For a broad shortlist aim for at least five verified options. Widen the repository pool before relaxing recency. Return fewer when necessary and explain the shortfall. Never fill slots with claimed work or unrelated tasks.
+Start with all issues created in the last six calendar months, inclusive. Compute the cutoff from today's date on each run, clamping to the last valid day of the target month. Use `created:>=YYYY-MM-DD sort:created-desc` with that cutoff. Use creation time for ordering only within the window. Cover the entire window even when the first page contains enough recent issues. Split large searches into non-overlapping date ranges if needed to avoid GitHub's result cap.
 
-Use GitHub `created_at` and `sort:created-desc`. Search by creation date relative to today in this order, assigning boundary dates to the first matching tier.
-
-- Within 30 days — highest priority.
-- Over 30 days through 3 months — preferred.
-- Over 3 through 6 months — secondary.
-- Over 6 months — deprioritize unless a maintainer recently confirmed interest. Show older leads separately when interest is stale and link any renewed invitation with its date.
+For a broad shortlist aim for at least five verified options. Widen the repository pool when needed. Return fewer when necessary and explain the shortfall. Never fill slots with claimed work or unrelated tasks.
 
 A bot bump, recent contributor comment or our own outreach can change `updated_at` without renewing maintainer interest. Keep the original creation date visible.
 
@@ -46,7 +41,7 @@ A bot bump, recent contributor comment or our own outreach can change `updated_a
 
 ## Verify each candidate
 
-- Start with `repo:OWNER/REPO is:issue is:open no:assignee` plus any required labels. Apply the date windows above. Treat `-linked:pr` as a discovery shortcut only. Paginate and report actual scope. Search limits or failed requests mean incomplete coverage.
+- Start with `repo:OWNER/REPO is:issue is:open no:assignee` plus any required labels. Apply the full six-month window above. Treat `-linked:pr` as a discovery shortcut only. Paginate and report actual scope. Search limits or failed requests mean incomplete coverage.
 - Read the full issue, comments and timeline. Exclude assigned, rejected, deferred, intentional or claimed work. Look for tested local patches, fork drafts and offers to implement in the issue body even when the comment count is zero. Check other repositories mentioned in the thread for the actual implementation and competing work. Exclude reporter offers to implement, even conditional ones. Keep ambiguous ownership out of the verified list.
 - Search all PR states including drafts, merged and closed. Search the issue number, tracking ID, symptoms, function names and alternative descriptions separately. Check cross-references and actual changes. A missing linked PR, an unrelated numeric hit or an automatic stale closure does not settle overlap. Exclude substantive duplicates even if closed unmerged, unless the user relaxes this rule.
 - Check current upstream code, neighboring tests and recent commits on the contribution branch. Compare the reported release with current behavior. Link line ranges pinned to a commit. Distinguish source evidence from a reproduced failure. Skip already fixed cases, major redesigns and work awaiting required approval.
@@ -56,6 +51,6 @@ A bot bump, recent contributor comment or our own outreach can change `updated_a
 
 ## Report
 
-List verified issues newest first, showing creation date, issue link, AI impact, a concrete failure or use case, likely code change, local test strategy and remaining uncertainty. Use scope, technical value and maintainer interest to break ties. Separate conditional leads and pending maintainer replies. When only asked to sort an existing list, preserve its membership.
+List verified issues newest first, showing creation date, issue link, AI impact, a concrete failure or use case, likely code change, local test strategy and remaining uncertainty. Select candidates by scope, technical value and maintainer interest. Separate conditional leads and pending maintainer replies. When only asked to sort an existing list, preserve its membership.
 
 If none qualify, say so and give the strongest exclusion reasons with evidence. Distinguish observed PR competition from speculation about automation. Avoid invented acceptance percentages or claims of exhaustive coverage.
