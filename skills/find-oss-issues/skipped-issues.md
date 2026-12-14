@@ -4,6 +4,8 @@ Reasons reflect the date recorded. Keep one row per public issue.
 
 | Issue | Recorded | Reason |
 | --- | --- | --- |
+| `agentscope-ai/agentscope#4290` | 2026-12-14 | Reporter offer |
+| `agentscope-ai/agentscope#4701` | 2026-12-14 | Reporter offer |
 | `agno-agi/agno#11240` | 2026-12-14 | Overlapping PR |
 | `agno-agi/agno#11385` | 2026-12-14 | Reporter patch |
 | `agno-agi/agno#11409` | 2026-12-14 | Reporter patch |
@@ -18,6 +20,21 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `agno-agi/agno#12305` | 2026-12-14 | Overlapping PR |
 | `agno-agi/agno#12323` | 2026-12-14 | Overlapping PR |
 | `arize-ai/phoenix#18743` | 2026-12-14 | Reporter patch |
+| `cloudwego/eino#1288` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1289` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1325` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1330` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1332` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1334` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1351` | 2026-12-14 | Reporter patch |
+| `cloudwego/eino#1364` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1365` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1392` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1479` | 2026-12-14 | Overlapping PR |
+| `cloudwego/eino#1501` | 2026-12-14 | Reporter patch |
+| `cloudwego/eino#1504` | 2026-12-14 | Reporter patch |
+| `cloudwego/eino#1521` | 2026-12-14 | Contributor claim |
+| `cloudwego/eino#1524` | 2026-12-14 | Reporter offer |
 | `comet-ml/opik#10086` | 2026-12-14 | Prior PR |
 | `comet-ml/opik#10240` | 2026-12-14 | Existing work or claim |
 | `comet-ml/opik#1567` | 2026-12-14 | Frontend |
@@ -58,6 +75,10 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `getzep/graphiti#2087` | 2026-12-14 | Existing branch |
 | `getzep/graphiti#2216` | 2026-12-14 | Prior PR |
 | `getzep/graphiti#2223` | 2026-12-14 | Prior PR |
+| `google/adk-go#2159` | 2026-12-14 | Reporter offer |
+| `google/adk-go#2591` | 2026-12-14 | Overlapping PR |
+| `google/adk-go#2747` | 2026-12-14 | Reporter offer |
+| `google/adk-go#2769` | 2026-12-14 | Overlapping PR |
 | `harbor-framework/harbor#3850` | 2026-12-14 | Prior PR |
 | `harbor-framework/harbor#3851` | 2026-12-14 | Prior PR |
 | `harbor-framework/harbor#4437` | 2026-12-14 | Existing work or claim |
@@ -95,6 +116,8 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `microsoft/agent-framework#10688` | 2026-12-14 | Reporter patch |
 | `microsoft/agent-framework#10740` | 2026-12-14 | Reporter offer |
 | `microsoft/agent-framework#10758` | 2026-12-14 | Reporter patch |
+| `modelcontextprotocol/go-sdk#1559` | 2026-12-14 | Contributor claim |
+| `modelcontextprotocol/go-sdk#1591` | 2026-12-14 | Contributor claim |
 | `modelcontextprotocol/python-sdk#4073` | 2026-12-14 | Reporter offer |
 | `modelcontextprotocol/typescript-sdk#3304` | 2026-12-14 | Contributor claim |
 | `ollama/ollama#20187` | 2026-12-14 | Large-model benchmarking |
@@ -179,3 +202,5 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `vibrantlabsai/ragas#3236` | 2026-12-14 | Existing work or claim |
 | `vllm-project/vllm#73857` | 2026-12-14 | GPU testing |
 | `vllm-project/vllm#73898` | 2026-12-14 | GPU testing |
+| `voltagent/voltagent#1536` | 2026-12-14 | Overlapping PR |
+| `voltagent/voltagent#1542` | 2026-12-14 | Overlapping PR |
