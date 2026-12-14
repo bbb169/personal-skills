@@ -117,6 +117,7 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `spring-projects/spring-ai#7228` | 2026-12-14 | Contributor claim |
 | `spring-projects/spring-ai#7254` | 2026-12-14 | Overlapping PR |
 | `spring-projects/spring-ai#7279` | 2026-12-14 | Contributor claim |
+| `spring-projects/spring-ai#7381` | 2026-12-14 | Partial implementation offer |
 | `spring-projects/spring-ai#7398` | 2026-12-14 | Contributor claim |
 | `spring-projects/spring-ai#7399` | 2026-12-14 | Contributor claim |
 | `spring-projects/spring-ai#7414` | 2026-12-14 | Overlapping PR |
