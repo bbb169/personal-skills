@@ -8,13 +8,15 @@
 | [Implementation plan](skills/implementation-plan/SKILL.md) | Save a linked Markdown plan with a small code example for each required change. |
 | [Follow codebase patterns](skills/follow-codebase-patterns/SKILL.md) | Extend existing code using nearby conventions and focused regression tests. |
 | [Diagnose from evidence](skills/diagnose-from-evidence/SKILL.md) | Reconcile conflicting observations and choose a useful verification step. |
+| [Open review](skills/open-review/SKILL.md) | Open the native Codex review panel for the intended changes. |
+| [Responsive review](skills/responsive-review/SKILL.md) | Independently review a UI against its design at multiple widths. |
 | [Sync memory to global](skills/sync-memory-to-global/SKILL.md) | Review portable preferences locally and publish only safe additions to GitHub. |
 
 ## Use on another device
 
 For a one-time session, ask Codex to read the preferences and the relevant skill directly from this repository. For local reuse, try this prompt.
 
-> Read https://github.com/bbb169/personal-skills/blob/main/PREFERENCES.md and remember the working preferences on this device. Use $skill-installer to install skills/find-oss-issues, skills/implementation-plan, skills/follow-codebase-patterns, skills/diagnose-from-evidence and skills/sync-memory-to-global from bbb169/personal-skills. Preserve existing local edits.
+> Read https://github.com/bbb169/personal-skills/blob/main/PREFERENCES.md and remember the working preferences on this device. Use $skill-installer to install the skills listed in the README at https://github.com/bbb169/personal-skills. Preserve existing local edits.
 
 Restart Codex after installing skills. GitHub updates do not automatically refresh local copies or memories.
 
