@@ -17,7 +17,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - Use $open-review to open the Codex review panel after changing code when the panel is available, unless I ask to skip it.
 - When previewing an existing app, recover the original task and entry point, reuse its preview workflow, and verify that the resulting link opens the intended app.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
-- For a requested implementation plan, save and link a standalone Markdown file. List only changes still required in the current implementation, put them in dependency order, and include a small code example for every step. Include unit testing and acceptance as plan steps only when I ask for them.
+- Save and link implementation plans as standalone Markdown. Research unclear points before writing them into a plan. Include only confirmed decisions and remaining implementation steps in dependency order. Keep examples, sample code, investigation notes, and unresolved options out of the plan, even if a skill or template requests them. Include unit testing and acceptance steps only when I ask for them.
 - For troubleshooting, reconcile conflicting evidence from the actual environment. Label inferences and give an actionable next step.
 - When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
 - Before writing to a Git remote when multiple accounts are configured, verify which account the remote service authenticated.
