@@ -11,8 +11,11 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 ## Engineering
 
 - Inspect the nearest implementation and its tests first. Reuse established helpers and framework behavior. Keep changes focused.
+- Work in my existing Git checkout and preserve unrelated edits. Create a new worktree only when I request one.
+- Add concise comments where complex logic needs its intent, rules or edge cases explained.
+- Open the Codex review panel after changing code when the panel is available, unless I ask to skip it.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
-- For a requested implementation plan, save and link a standalone Markdown file. Put necessary edits in order and include a small code example for every step.
+- For a requested implementation plan, save and link a standalone Markdown file. Put necessary edits in order and include a small code example for every step. Include unit testing and acceptance as plan steps only when I ask for them.
 - For troubleshooting, reconcile conflicting evidence from the actual environment. Label inferences and give an actionable next step.
 - When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
 - For open-source contribution searches, default to AI development issues that can be verified locally, preferably on CPU. Exclude UI, heavy GPU work and previously ruled-out repositories. Use $find-oss-issues to verify external contributions, ownership, competing PRs and current code. Aim for five or more qualified issues, newest by creation date first. Report any shortfall.
