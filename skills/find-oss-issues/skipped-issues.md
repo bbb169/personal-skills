@@ -58,6 +58,7 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `comet-ml/opik#9770` | 2026-12-14 | Prior PR |
 | `comet-ml/opik#9778` | 2026-12-14 | Existing work or claim |
 | `comet-ml/opik#9877` | 2026-12-14 | Prior PR |
+| `confident-ai/deepeval#3175` | 2026-12-15 | Already reported tool repetition bug |
 | `crewaiinc/crewai#9799` | 2026-12-14 | Claimed |
 | `deepset-ai/haystack#13917` | 2026-12-14 | Handled internally |
 | `deepset-ai/haystack#13924` | 2026-12-14 | Handled internally |

@@ -25,6 +25,12 @@ Prefer CPU regression tests with tiny local datasets, synthetic tensors or mocke
 - Share one request queue across workers. Process small batches, spacing calls according to each resource's `X-RateLimit-Remaining` and `X-RateLimit-Reset`. Reuse results within a run and reserve requests for final verification.
 - Checkpoint the query, page and remaining checks after each batch and on throttling. Honor `Retry-After`, wait for reset when quota is exhausted, and back off exponentially on repeated secondary limits. Resume at the first unfinished check without restarting the search.
 
+## Screen independently discovered bugs
+
+Before presenting or handing off a bug as new, search the upstream repository for existing issues across all dates and states, including closed and assigned issues. Do this even on a discovery-only pass. Search separately by affected symbol, symptoms, and alternative wording. Read likely matches and compare the failing behavior and root cause. A different reproducer can describe the same bug.
+
+Exclude confirmed matches from new findings and record them in the skip list. If verification is incomplete, keep the finding pending. When the user asks for existing issues to contribute to, apply the usual availability checks below.
+
 ## Search the full six-month window
 
 Start with all issues created in the last six calendar months, inclusive. Compute the cutoff from today's date on each run, clamping to the last valid day of the target month. Use `created:>=YYYY-MM-DD sort:created-desc` with that cutoff. Use creation time for ordering only within the window. Cover the entire window even when the first page contains enough recent issues. Split large searches into non-overlapping date ranges if needed to avoid GitHub's result cap.
