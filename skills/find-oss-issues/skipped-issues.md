@@ -191,8 +191,11 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `strands-agents/harness-sdk#7128` | 2026-12-14 | Claimed |
 | `strands-agents/harness-sdk#7130` | 2026-12-14 | Claimed |
 | `strands-agents/harness-sdk#7133` | 2026-12-14 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5243` | 2026-12-15 | Already reported |
 | `ukgovernmentbeis/inspect_ai#5616` | 2026-12-14 | Reported fixed |
+| `ukgovernmentbeis/inspect_ai#5755` | 2026-12-15 | Already reported |
 | `ukgovernmentbeis/inspect_ai#5970` | 2026-12-14 | Existing work or claim |
+| `ukgovernmentbeis/inspect_ai#6335` | 2026-12-15 | Already reported |
 | `ukgovernmentbeis/inspect_ai#6536` | 2026-12-14 | Existing work or claim |
 | `ukgovernmentbeis/inspect_ai#6560` | 2026-12-14 | Existing work or claim |
 | `ukgovernmentbeis/inspect_ai#6611` | 2026-12-14 | Existing work or claim |
