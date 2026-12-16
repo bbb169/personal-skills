@@ -50,7 +50,9 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `cloudwego/eino#1521` | 2026-12-14 | Contributor claim |
 | `cloudwego/eino#1524` | 2026-12-14 | Reporter offer |
 | `comet-ml/opik#10086` | 2026-12-14 | Prior PR |
+| `comet-ml/opik#10197` | 2026-12-17 | Reporter offer |
 | `comet-ml/opik#10240` | 2026-12-14 | Existing work or claim |
+| `comet-ml/opik#10463` | 2026-12-17 | Reporter offer |
 | `comet-ml/opik#1567` | 2026-12-14 | Frontend |
 | `comet-ml/opik#3447` | 2026-12-14 | Prior PR |
 | `comet-ml/opik#6182` | 2026-12-14 | Existing work or claim |
@@ -58,21 +60,29 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `comet-ml/opik#9770` | 2026-12-14 | Prior PR |
 | `comet-ml/opik#9778` | 2026-12-14 | Existing work or claim |
 | `comet-ml/opik#9877` | 2026-12-14 | Prior PR |
+| `confident-ai/deepeval#2817` | 2026-12-17 | Existing work or claim |
 | `confident-ai/deepeval#3175` | 2026-12-15 | Already reported tool repetition bug |
+| `confident-ai/deepeval#3930` | 2026-12-17 | Existing work or claim |
+| `confident-ai/deepeval#4152` | 2026-12-17 | Existing work or claim |
 | `crewaiinc/crewai#9799` | 2026-12-14 | Claimed |
 | `deepset-ai/haystack#13917` | 2026-12-14 | Handled internally |
 | `deepset-ai/haystack#13924` | 2026-12-14 | Handled internally |
 | `deepset-ai/haystack#13925` | 2026-12-14 | Handled internally |
 | `deepset-ai/haystack#13991` | 2026-12-14 | Handled internally |
+| `deepset-ai/haystack#14231` | 2026-12-17 | Contributor claim |
+| `deepset-ai/haystack#14270` | 2026-12-17 | Contributor claim |
+| `deepset-ai/haystack#14273` | 2026-12-17 | Contributor claim |
 | `eleutherai/lm-evaluation-harness#4158` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4159` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4255` | 2026-12-14 | Existing work or claim |
+| `eleutherai/lm-evaluation-harness#4272` | 2026-12-17 | Reporter offer |
 | `eleutherai/lm-evaluation-harness#4380` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4508` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4602` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4618` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4623` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4633` | 2026-12-14 | Existing work or claim |
+| `eleutherai/lm-evaluation-harness#4652` | 2026-12-17 | Reporter offer |
 | `eleutherai/lm-evaluation-harness#4785` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4786` | 2026-12-14 | Existing work or claim |
 | `eleutherai/lm-evaluation-harness#4790` | 2026-12-14 | Existing work or claim |
@@ -94,18 +104,32 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `google/adk-go#2591` | 2026-12-14 | Overlapping PR |
 | `google/adk-go#2747` | 2026-12-14 | Reporter offer |
 | `google/adk-go#2769` | 2026-12-14 | Overlapping PR |
+| `harbor-framework/harbor#2382` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#2954` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#3496` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#3512` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#3725` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#3850` | 2026-12-14 | Prior PR |
 | `harbor-framework/harbor#3851` | 2026-12-14 | Prior PR |
+| `harbor-framework/harbor#3967` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#3993` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#4219` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#4352` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#4407` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#4437` | 2026-12-14 | Existing work or claim |
+| `harbor-framework/harbor#4456` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#4457` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#4494` | 2026-12-14 | Existing work or claim |
 | `harbor-framework/harbor#4652` | 2026-12-14 | Existing work or claim |
 | `harbor-framework/harbor#4671` | 2026-12-14 | Frontend |
+| `harbor-framework/harbor#4694` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#4784` | 2026-12-14 | Reporter patch |
 | `harbor-framework/harbor#4785` | 2026-12-14 | Reporter patch |
 | `harbor-framework/harbor#4791` | 2026-12-14 | Existing work or claim |
 | `harbor-framework/harbor#4805` | 2026-12-14 | Documentation |
 | `harbor-framework/harbor#4807` | 2026-12-14 | Reporter patch |
 | `harbor-framework/harbor#4818` | 2026-12-14 | Existing work or claim |
+| `harbor-framework/harbor#4862` | 2026-12-17 | Existing work or claim |
 | `hkuds/nanobot#7314` | 2026-12-15 | Reporter patch |
 | `langchain-ai/langgraph#10117` | 2026-12-14 | Reporter offer |
 | `langchain-ai/langgraph#10118` | 2026-12-14 | Reporter offer |
@@ -191,6 +215,10 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `strands-agents/harness-sdk#7128` | 2026-12-14 | Claimed |
 | `strands-agents/harness-sdk#7130` | 2026-12-14 | Claimed |
 | `strands-agents/harness-sdk#7133` | 2026-12-14 | Reporter offer |
+| `strands-agents/harness-sdk#7216` | 2026-12-17 | Contributor claim |
+| `strands-agents/harness-sdk#7220` | 2026-12-17 | Contributor claim |
+| `ukgovernmentbeis/inspect_ai#5108` | 2026-12-17 | Existing work or claim |
+| `ukgovernmentbeis/inspect_ai#5239` | 2026-12-17 | Existing work or claim |
 | `ukgovernmentbeis/inspect_ai#5243` | 2026-12-15 | Already reported |
 | `ukgovernmentbeis/inspect_ai#5616` | 2026-12-14 | Reported fixed |
 | `ukgovernmentbeis/inspect_ai#5755` | 2026-12-15 | Already reported |
@@ -215,6 +243,10 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `ukgovernmentbeis/inspect_ai#7180` | 2026-12-14 | Existing work or claim |
 | `ukgovernmentbeis/inspect_ai#7189` | 2026-12-14 | Deferred |
 | `ukgovernmentbeis/inspect_ai#7190` | 2026-12-14 | Deferred |
+| `ukgovernmentbeis/inspect_ai#7339` | 2026-12-17 | Existing work or claim |
+| `ukgovernmentbeis/inspect_ai#7343` | 2026-12-17 | Existing work or claim |
+| `ukgovernmentbeis/inspect_ai#7345` | 2026-12-17 | Existing work or claim |
+| `ukgovernmentbeis/inspect_ai#7371` | 2026-12-17 | Existing work or claim |
 | `vibrantlabsai/ragas#3163` | 2026-12-14 | Existing work or claim |
 | `vibrantlabsai/ragas#3176` | 2026-12-14 | Existing work or claim |
 | `vibrantlabsai/ragas#3181` | 2026-12-14 | Existing work or claim |
