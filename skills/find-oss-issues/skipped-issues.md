@@ -131,6 +131,9 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `harbor-framework/harbor#4818` | 2026-12-14 | Existing work or claim |
 | `harbor-framework/harbor#4862` | 2026-12-17 | Existing work or claim |
 | `hkuds/nanobot#7314` | 2026-12-15 | Reporter patch |
+| `langchain-ai/langgraph#10011` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#10040` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#10093` | 2026-12-17 | Existing work or claim |
 | `langchain-ai/langgraph#10117` | 2026-12-14 | Reporter offer |
 | `langchain-ai/langgraph#10118` | 2026-12-14 | Reporter offer |
 | `langchain-ai/langgraph#10121` | 2026-12-14 | Reporter offer |
@@ -140,6 +143,18 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `langchain-ai/langgraph#10150` | 2026-12-14 | Reporter offer |
 | `langchain-ai/langgraph#10153` | 2026-12-14 | Reporter patch |
 | `langchain-ai/langgraph#10154` | 2026-12-14 | Reporter offer |
+| `langchain-ai/langgraph#10159` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#10160` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#10176` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#8693` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9002` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9475` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9484` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9622` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9678` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9781` | 2026-12-17 | Outside public implementation |
+| `langchain-ai/langgraph#9931` | 2026-12-17 | Existing work or claim |
+| `langchain-ai/langgraph#9933` | 2026-12-17 | Outside public implementation |
 | `langchain-ai/langgraph#9966` | 2026-12-14 | Reporter offer |
 | `langchain4j/langchain4j#6725` | 2026-12-14 | Contributor claim |
 | `langchain4j/langchain4j#7047` | 2026-12-14 | Contributor claim |
@@ -186,6 +201,7 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `spring-projects/spring-ai#7399` | 2026-12-14 | Contributor claim |
 | `spring-projects/spring-ai#7414` | 2026-12-14 | Overlapping PR |
 | `spring-projects/spring-ai#7503` | 2026-12-14 | Overlapping PR |
+| `stanfordnlp/dspy#10236` | 2026-12-17 | Existing work or claim |
 | `stanfordnlp/dspy#10911` | 2026-12-14 | Existing work or claim |
 | `stanfordnlp/dspy#10912` | 2026-12-14 | Existing work or claim |
 | `stanfordnlp/dspy#10930` | 2026-12-14 | Existing work or claim |
