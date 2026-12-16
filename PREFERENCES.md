@@ -21,6 +21,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - Verify how records map across systems before assigning an identifier. Use the interface contract for field availability and check uniqueness separately. Ask for the attribution rule when several records match.
 - When previewing an existing app, recover the original task and entry point, reuse its preview workflow, and verify that the resulting link opens the intended app.
 - For analytics, exercise the delivered preview in one session. Count tracking callbacks after each interaction, inspect their payloads and distinguish SDK traces from callbacks. Report backend receipt only when verified downstream.
+- When testing an experiment, verify the effective settings and the decision taken on a fresh request. If a test override appears stale, refresh the test assignment and republish the configuration within the authorized scope. Measure exposure and clicks separately for forced and ordinary traffic.
 - For an environment failure, check routing, version and available instances before proposing a deployment of an unchanged dependency. Request the narrowest access needed for the task.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
 - For coding implementation plans, use [`$implementation-plan`](skills/implementation-plan/SKILL.md).
