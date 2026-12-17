@@ -67,9 +67,15 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `comet-ml/opik#9778` | 2026-12-14 | Existing work or claim |
 | `comet-ml/opik#9877` | 2026-12-14 | Prior PR |
 | `confident-ai/deepeval#2817` | 2026-12-17 | Existing work or claim |
+| `confident-ai/deepeval#3025` | 2026-12-17 | Overlapping PR |
+| `confident-ai/deepeval#3088` | 2026-12-17 | Overlapping PR |
 | `confident-ai/deepeval#3175` | 2026-12-15 | Already reported tool repetition bug |
+| `confident-ai/deepeval#3338` | 2026-12-17 | Overlapping PR |
 | `confident-ai/deepeval#3930` | 2026-12-17 | Existing work or claim |
+| `confident-ai/deepeval#4144` | 2026-12-17 | Overlapping PR |
 | `confident-ai/deepeval#4152` | 2026-12-17 | Existing work or claim |
+| `confident-ai/deepeval#4162` | 2026-12-17 | Overlapping PR |
+| `confident-ai/deepeval#4171` | 2026-12-17 | Overlapping PR |
 | `crewaiinc/crewai#9799` | 2026-12-14 | Claimed |
 | `deepset-ai/haystack#13917` | 2026-12-14 | Handled internally |
 | `deepset-ai/haystack#13924` | 2026-12-14 | Handled internally |
@@ -111,7 +117,9 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `google/adk-go#2747` | 2026-12-14 | Reporter offer |
 | `google/adk-go#2769` | 2026-12-14 | Overlapping PR |
 | `harbor-framework/harbor#2382` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#2691` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#2954` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#3355` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#3496` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#3512` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#3725` | 2026-12-17 | Existing work or claim |
@@ -119,13 +127,18 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `harbor-framework/harbor#3851` | 2026-12-14 | Prior PR |
 | `harbor-framework/harbor#3967` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#3993` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#3996` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#4219` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#4233` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#4352` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#4407` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#4437` | 2026-12-14 | Existing work or claim |
 | `harbor-framework/harbor#4456` | 2026-12-17 | Existing work or claim |
 | `harbor-framework/harbor#4457` | 2026-12-17 | Existing work or claim |
+| `harbor-framework/harbor#4470` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#4494` | 2026-12-14 | Existing work or claim |
+| `harbor-framework/harbor#4596` | 2026-12-17 | Overlapping PR |
+| `harbor-framework/harbor#4597` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#4652` | 2026-12-14 | Existing work or claim |
 | `harbor-framework/harbor#4671` | 2026-12-14 | Frontend |
 | `harbor-framework/harbor#4694` | 2026-12-17 | Existing work or claim |
@@ -135,6 +148,8 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `harbor-framework/harbor#4805` | 2026-12-14 | Documentation |
 | `harbor-framework/harbor#4807` | 2026-12-14 | Reporter patch |
 | `harbor-framework/harbor#4818` | 2026-12-14 | Existing work or claim |
+| `harbor-framework/harbor#4852` | 2026-12-17 | Overlapping PR |
+| `harbor-framework/harbor#4853` | 2026-12-17 | Overlapping PR |
 | `harbor-framework/harbor#4862` | 2026-12-17 | Existing work or claim |
 | `hkuds/nanobot#7314` | 2026-12-15 | Reporter patch |
 | `langchain-ai/langgraph#10011` | 2026-12-17 | Existing work or claim |
