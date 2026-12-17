@@ -4,6 +4,12 @@ Reasons reflect the date recorded. Keep one row per public issue.
 
 | Issue | Recorded | Reason |
 | --- | --- | --- |
+| `ag2ai/ag2#3450` | 2026-12-17 | Overlapping PR |
+| `ag2ai/ag2#3482` | 2026-12-17 | Overlapping PR |
+| `ag2ai/ag2#3755` | 2026-12-17 | Overlapping PR |
+| `ag2ai/ag2#3824` | 2026-12-17 | Overlapping PR |
+| `ag2ai/ag2#3848` | 2026-12-17 | Overlapping PR |
+| `ag2ai/ag2#3872` | 2026-12-17 | Reporter offer |
 | `agentscope-ai/agentscope#4290` | 2026-12-14 | Reporter offer |
 | `agentscope-ai/agentscope#4701` | 2026-12-14 | Reporter offer |
 | `agno-agi/agno#11240` | 2026-12-14 | Overlapping PR |
@@ -171,6 +177,9 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `microsoft/agent-framework#10688` | 2026-12-14 | Reporter patch |
 | `microsoft/agent-framework#10740` | 2026-12-14 | Reporter offer |
 | `microsoft/agent-framework#10758` | 2026-12-14 | Reporter patch |
+| `microsoft/semantic-kernel#15025` | 2026-12-17 | Overlapping PR |
+| `microsoft/semantic-kernel#15076` | 2026-12-17 | Reporter offer |
+| `microsoft/semantic-kernel#15079` | 2026-12-17 | Overlapping PR |
 | `modelcontextprotocol/go-sdk#1559` | 2026-12-14 | Contributor claim |
 | `modelcontextprotocol/go-sdk#1591` | 2026-12-14 | Contributor claim |
 | `modelcontextprotocol/python-sdk#4073` | 2026-12-14 | Reporter offer |
@@ -187,6 +196,9 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `promptfoo/promptfoo#13152` | 2026-12-14 | Prior PR |
 | `promptfoo/promptfoo#13282` | 2026-12-14 | Prior PR |
 | `promptfoo/promptfoo#992` | 2026-12-14 | Prior PR |
+| `pydantic/pydantic-ai#18434` | 2026-12-17 | Overlapping PR |
+| `pydantic/pydantic-ai#18493` | 2026-12-17 | Work in progress |
+| `pydantic/pydantic-ai#18495` | 2026-12-17 | Work in progress |
 | `scikit-learn/scikit-learn#17058` | 2026-12-14 | Out of scope |
 | `scikit-learn/scikit-learn#26321` | 2026-12-14 | Out of scope |
 | `sgl-project/sglang#57641` | 2026-12-14 | Multi-GPU testing |
