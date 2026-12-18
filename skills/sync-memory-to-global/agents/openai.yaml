@@ -1,4 +1,4 @@
 interface:
   display_name: "Sync Memory to Global"
-  short_description: "Curate portable preferences for a public GitHub repository"
-  default_prompt: "Use $sync-memory-to-global to publish safe, reusable preferences to my personal-skills repository and summarize exclusions by category."
+  short_description: "Extract portable lessons and skills from recent chats"
+  default_prompt: "Use $sync-memory-to-global to review recent chats and publish safe preferences and original skills to my personal-skills repository and summarize exclusions by category."

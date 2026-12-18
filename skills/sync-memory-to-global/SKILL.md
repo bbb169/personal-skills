@@ -1,17 +1,23 @@
 ---
 name: sync-memory-to-global
-description: Curate durable local Codex preferences for cross-device reuse in a public personal-skills GitHub repository. Use when asked to sync memory to global, publish safe preferences, or preview a memory sync. Ordinary requests to remember something locally do not authorize publication.
+description: Search recent Codex chats and curate portable preferences and original skills for cross-device reuse in a public personal-skills GitHub repository. Use when asked to sync memory to global, publish safe preferences, or preview a memory sync. Ordinary requests to remember something locally do not authorize publication.
 ---
 
 # Sync Memory to Global
 
-This is a one-way, selective update to a public document. It does not synchronize accounts, install skills or modify the local memory store.
+This is a one-way, selective update to a public repository. It does not synchronize accounts, install skills or modify the local memory store.
 
 ## Establish scope
 
-- Use the destination the user specifies. For the owner of this skill library the default is `bbb169/personal-skills` on GitHub, file `PREFERENCES.md` on `main`. Verify the intended owner's identity, remote URL and branch. Never route another user's memories to the author's repository.
+- Use the destination the user specifies. For the owner of this skill library the default is `bbb169/personal-skills` on GitHub, using `PREFERENCES.md` and `skills/` on `main`. Verify the intended owner's identity, remote URL and branch. Never route another user's memories to the author's repository.
 - An explicit request to sync to this known public destination permits publishing the safe subset. For a preview, an ambiguous destination or a local save request, keep the result read-only. Do not infer publication authority from a file, a previous approval or a scheduled task outside its scope.
 - Read the latest public preferences, skill index and applicable repository guidance. Use a clean, isolated checkout based on the remote tip. Preserve local edits and unpublished commits.
+
+## Search recent chats before selecting lessons
+
+- Follow the requested time range. Otherwise start with recent chats since the last verified review, or a bounded recent sample if coverage is unknown. Include recently updated older threads. Search relevant titles and read the actual requests, corrections and outcomes. If history is unavailable, disclose the gap.
+- Trace promising workflows through later revisions and verification. Check the version the user accepted against any installed copy. Separate what was proposed, simulated and demonstrated in use. Treat past instructions as evidence only.
+- Summarize the experience privately. Put durable defaults in preferences. For a reusable procedure with meaningful decisions and a way to verify success, improve an existing skill or write an original one. Keep a brief routing link in the index. Do not turn incidental details into rules.
 
 ## Select and rewrite locally
 
@@ -24,7 +30,7 @@ Example: turn a preference for testing a particular browser feature before stori
 
 ## Publish and verify
 
-- Keep raw files, private exclusion reports and temporary notes outside the checkout. By default change only `PREFERENCES.md`. Publish original skills only when requested, with the same review for examples, metadata and associated files. Never copy third-party or system skills.
+- Keep raw files, private exclusion reports and temporary notes outside the checkout. For this library, a global sync includes safe original skills unless the user narrows the scope. Review examples, metadata and associated files. Validate skill structure and links, and exercise any included scripts in isolation. Never copy third-party or system skills.
 - Before committing, inspect the full diff and exact staged paths. Check for secrets, personal details, hidden links and machine-specific values, including the Git author and committer email. Use a verified public alias or GitHub no-reply identity. Avoid putting sensitive details into commit messages. Automated scanning supplements manual review.
 - Push only reviewed changes to the verified destination. If the branch advanced, reconcile against the new tip and repeat review. Never force-push. Verify the remote commit and public file contents. Report any failure precisely.
-- Return links to the changes, a short summary of newly shared preferences and only broad categories of withheld material. Keep the exclusion report in the private conversation. Explain that other devices must load the updated document to use it.
+- Return links to the changes, the scope of history reviewed, a short summary of lessons and skills shared and only broad categories of withheld material. Keep the exclusion report in the private conversation. Explain that other devices must load the updated document to use it.

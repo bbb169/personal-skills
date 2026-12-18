@@ -10,7 +10,9 @@
 | [Diagnose from evidence](skills/diagnose-from-evidence/SKILL.md) | Reconcile conflicting observations and choose a useful verification step. |
 | [Open review](skills/open-review/SKILL.md) | Open the native Codex review panel for the intended changes. |
 | [Responsive review](skills/responsive-review/SKILL.md) | Independently review a UI against its design at multiple widths. |
-| [Sync memory to global](skills/sync-memory-to-global/SKILL.md) | Review portable preferences locally and publish only safe additions to GitHub. |
+| [Install automatic review hooks](skills/prove-it-review/SKILL.md) | Set up and verify one independent review when any file reaches the change threshold. |
+| [Check architecture diagrams](skills/check-architecture-diagrams/SKILL.md) | Trace a request and check call direction, ownership and consistency across diagrams. |
+| [Sync memory to global](skills/sync-memory-to-global/SKILL.md) | Search recent chats and publish safe preferences and original skills. |
 
 ## Use on another device
 
@@ -27,4 +29,4 @@ Restart Codex after installing skills. GitHub remains the source for shared guid
 - Use $diagnose-from-evidence to explain why the regression test passes while the service still fails.
 - Use $find-oss-issues to find unclaimed retrieval bugs in Graphiti and MemPalace.
 - Use $sync-memory-to-global to preview new portable preferences without publishing them.
-- Use $sync-memory-to-global to publish safe preferences to bbb169/personal-skills.
+- Use $sync-memory-to-global to extract reusable lessons and skills from recent chats and publish safe additions to bbb169/personal-skills.
