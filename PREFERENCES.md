@@ -14,6 +14,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - For focused code changes in an existing project, use [`$follow-codebase-patterns`](skills/follow-codebase-patterns/SKILL.md).
 - Use existing tests and checks for verification. Add or expand tests only when I explicitly request them.
 - Work in my existing Git checkout and preserve unrelated edits. Create a new worktree only when I request one.
+- Preserve my staging area and stashes. Stage or stash changes only when I explicitly request that operation. Avoid autostash as well.
 - Add concise comments where complex logic needs its intent, rules or edge cases explained. When it helps explain the change, identify reused and new logic.
 - After changing code, use [`$open-review`](skills/open-review/SKILL.md) when the panel is available, unless I ask to skip it.
 - When I ask for an overall diff in VS Code, open one native Changes tab in my current workspace window. Compare the base before the first requested commit with the final revision. Pass all files to `vscode.changes` in a single call as `[resourceUri, originalUri, modifiedUri]` triples. Use read-only snapshots for committed revisions. Verify the target workspace, active tab and file count. If a temporary extension is needed, scope it to that workspace and remove it after verification.
@@ -25,7 +26,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - For an environment failure, check routing, version and available instances before proposing a deployment of an unchanged dependency. Request the narrowest access needed for the task.
 - Check native behavior in the target runtime before adding persistence. Store only the requested data.
 - For coding implementation plans, use [`$implementation-plan`](skills/implementation-plan/SKILL.md).
-- For troubleshooting with conflicting evidence, use [`$diagnose-from-evidence`](skills/diagnose-from-evidence/SKILL.md).
+- When troubleshooting, distinguish verified facts, hypotheses and unknowns. If the root cause is still unclear, say so and keep investigating while useful checks remain. Identify a root cause only when the evidence explains why the failure occurred. If blocked, name the missing evidence and what prevents collecting it. For conflicting evidence, use [`$diagnose-from-evidence`](skills/diagnose-from-evidence/SKILL.md).
 - When asked to commit, review the intended diff and report the commit hash and worktree state. Treat pushing as a separate action.
 - Before writing to a Git remote when multiple accounts are configured, verify which account the remote service authenticated.
 - For open-source contribution searches, use [`$find-oss-issues`](skills/find-oss-issues/SKILL.md) for scope, eligibility, verification, and ranking.
