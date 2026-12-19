@@ -27,6 +27,7 @@ getzep/graphiti
 go-skynet/LocalAI
 google-gemini/gemini-cli
 google/adk-go
+google/adk-java
 google/adk-js
 google/adk-python
 google/ax
@@ -59,12 +60,14 @@ microsoft/agent-framework
 microsoft/agent-lightning
 microsoft/autogen
 microsoft/semantic-kernel
+microsoft/waza
 mlflow/mlflow
 modelcontextprotocol/go-sdk
 modelcontextprotocol/python-sdk
 modelcontextprotocol/servers
 modelcontextprotocol/typescript-sdk
 NevaMind-AI/memU
+nvidia-nemo/gym
 NVIDIA/NeMo-Agent-Toolkit
 NVIDIA/SkillEvaluator
 ollama/ollama
@@ -92,6 +95,7 @@ strands-agents/harness-sdk
 strands-agents/sdk-typescript
 supermemoryai/supermemory
 topoteretes/cognee
+trpc-group/trpc-agent-go
 truera/trulens
 ukgovernmentbeis/inspect_ai
 vibrantlabsai/ragas
