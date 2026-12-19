@@ -3,6 +3,62 @@
 Reasons reflect the date recorded. Keep one row per public issue.
 
 | Issue | Recorded | Reason |
+| --- | --- | --- |
+| `confident-ai/deepeval#3928` | 2026-12-19 | Previously reported |
+| `ukgovernmentbeis/inspect_ai#5002` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5207` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5314` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5474` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5576` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5604` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5612` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5733` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5780` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5797` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5840` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5907` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#5951` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6052` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6093` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6358` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6395` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6451` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6473` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6505` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6534` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6535` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6562` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6570` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6698` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6702` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6717` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6729` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6752` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6963` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7000` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7039` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7330` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7382` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7418` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7419` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7420` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7445` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#7446` | 2026-12-19 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6999` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5334` | 2026-12-19 | Existing patch |
+| `ukgovernmentbeis/inspect_ai#4759` | 2026-12-19 | Existing patch |
+| `ukgovernmentbeis/inspect_ai#6599` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5452` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5997` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5809` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#6178` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5689` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#6448` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5815` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#6077` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5055` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5364` | 2026-12-19 | Open PR |
+| `ukgovernmentbeis/inspect_ai#5211` | 2026-12-19 | Open PR |
 | `ag2ai/ag2#3062` | 2026-12-18 | Reporter offer |
 | `ag2ai/ag2#3327` | 2026-12-18 | Existing claim |
 | `ag2ai/ag2#3615` | 2026-12-18 | Reporter offer |
@@ -79,7 +135,6 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `eleutherai/lm-evaluation-harness#4737` | 2026-12-18 | Overlapping PR |
 | `eleutherai/lm-evaluation-harness#4738` | 2026-12-18 | Overlapping PR |
 | `eleutherai/lm-evaluation-harness#4894` | 2026-12-18 | Reporter offer |
-| --- | --- | --- |
 | `ag2ai/ag2#3450` | 2026-12-17 | Overlapping PR |
 | `ag2ai/ag2#3482` | 2026-12-17 | Overlapping PR |
 | `ag2ai/ag2#3755` | 2026-12-17 | Overlapping PR |
