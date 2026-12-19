@@ -1,11 +1,13 @@
 ---
 name: find-oss-issues
-description: Find available GitHub issues for external contributions, verify whether repositories merge outside PRs, or recheck a shortlist for competing work. Use for open-source contribution research and issue selection.
+description: Find available GitHub issues for external contributions, verify whether repositories merge outside PRs, or recheck a shortlist for competing work. Use for contribution research, issue selection and daily agent bug hunts.
 ---
 
 # Find open-source issues
 
 Keep discovery read-only. Do not claim an issue, comment, publish code or submit a PR without explicit authorization. For a repository-only question, stop after verifying the repository.
+
+For the daily agent bug hunt and OSS search, read [Daily workflow](references/daily.md) before starting. Apply the checks below to both workers where relevant.
 
 ## Choose the scope
 
@@ -13,7 +15,7 @@ Require at least 500 GitHub stars. Before investigating issues, check the curren
 
 Follow the user's latest scope. Default to direct AI development work in agents, memory, retrieval, RAG, evaluation, model training, inference and data processing. For SDKs, backend or infrastructure, identify the specific model or agent behavior affected. Exclude frontend and UI work, including performance, and keep documentation separate.
 
-Continue from prior exclusions. Skip repositories already ruled out and issues already presented unless the user asks to revisit them. Expand into fresh relevant repositories when needed. For a fresh search without a specified repository, possible starting points include MemPalace/mempalace, getzep/graphiti, mem0ai/mem0, MemTensor/MemOS, harbor-framework/harbor, UKGovernmentBEIS/inspect_ai, comet-ml/opik and promptfoo/promptfoo. Apply exclusions first. Use ordinary web search and GitHub APIs or CLI. Use Firecrawl only on explicit request.
+Continue from prior exclusions. Skip repositories already ruled out and issues already presented unless the user asks to revisit them. For broad searches, rank projects by direct relevance, recent outside fixes and stars. Compare the count and share of outside merges and distinct contributors over comparable periods. State the sample size and flag uncertain affiliations. When a batch yields too few verified options, keep discovering fresh relevant repositories in the same run. Apply exclusions first. Use ordinary web search and GitHub APIs or CLI. Use Firecrawl only on explicit request.
 
 Prefer CPU regression tests with tiny local datasets, synthetic tensors or mocked model responses. Exclude changes whose meaningful verification requires substantial GPU compute, multiple GPUs, special hardware or unavailable services. Check whether mocks exercise the actual failure. A CPU smoke test alone cannot validate GPU-specific behavior.
 
