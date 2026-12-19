@@ -1,0 +1,13 @@
+date,repository,activity,results,coverage
+2026-12-17,ag2ai/ag2,issue search,25,first page
+2026-12-17,pydantic/pydantic-ai,issue search,40,first page
+2026-12-17,microsoft/semantic-kernel,issue search,35,first page
+2026-12-17,confident-ai/deepeval,issue search,194,selected candidates
+2026-12-17,harbor-framework/harbor,issue search,345,selected candidates
+2026-12-17,ukgovernmentbeis/inspect_ai,local tests,,partial
+2026-12-17,confident-ai/deepeval,local tests,,partial
+2026-12-18,ag2ai/ag2,issue search,34,selected candidates
+2026-12-18,eleutherai/lm-evaluation-harness,issue search,163,selected candidates
+2026-12-18,confident-ai/deepeval,local tests,,partial
+2026-12-19,ukgovernmentbeis/inspect_ai,issue search,106,selected candidates
+2026-12-19,confident-ai/deepeval,local tests,,partial

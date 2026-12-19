@@ -4,10 +4,10 @@ Use the parent skill for acceptance, six-month issue coverage, verification, req
 
 ## Start broad and expand
 
-- Load the public skip list and private run history first. Combine the [repository seeds](repositories.txt) with prior discoveries. Check the entire pool in batches for canonical names, archive status, at least 500 stars and recent outside merges. Verify contribution rules before investigating issues.
+- Load the [shared search history](../history/README.md), public skip list and private checkpoints first. Combine the [repository seeds](repositories.txt) with prior discoveries. Check the entire pool in batches for canonical names, archive status, at least 500 stars and recent outside merges. Verify contribution rules before investigating issues.
 - Discover additional projects every run. Vary GitHub searches across the focus areas, descriptions and topics. Prioritize relevant evaluation projects with active outside participation. Recheck low-yield projects for changes while giving fresh and previously missed projects priority.
 - Keep expanding in the same run when batches yield too few verified opportunities. Stop when the shortlist is met, varied searches produce no distinct eligible projects, or a genuine blocker prevents further progress. Avoid arbitrary time cutoffs.
-- Keep a private record per repository of eligibility, consecutive searches without results, pages covered, tests run and pending checks. Resume unfinished pages before repeating completed work.
+- Record public screening and coverage in the shared indexes. Keep detailed test evidence and pending checks private. Resume unfinished pages before repeating completed work.
 
 ## Run two independent workers concurrently
 
@@ -20,4 +20,4 @@ Use exactly two subagents with separate local folders and a shared quota-aware G
 
 Report only new verified results in two sections with evidence, links, caveats and a recommended first pick if available. Say when none qualify. Count distinct repositories screened, searched for issues and tested locally separately. Identify fresh discoveries, missed projects and blockers. Keep incomplete checks private and resumable.
 
-Do not post issues, comments or PRs or modify target projects. The coordinator alone syncs confirmed exclusions to the authorized public skip list following the parent skill. Keep all other run data private.
+Do not post issues, comments or PRs or modify target projects. The coordinator alone syncs the shared history, eligible seeds and confirmed exclusions to the public skill repository following the parent skill. Keep all other run data private.
