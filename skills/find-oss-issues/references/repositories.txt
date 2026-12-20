@@ -102,3 +102,12 @@ vibrantlabsai/ragas
 vllm-project/vllm
 volcengine/openviking
 voltagent/voltagent
+oumi-ai/oumi
+gepa-ai/gepa
+Giskard-AI/giskard-oss
+rohitg00/agentmemory
+sierra-research/tau2-bench
+ibm-foundation/AssetOpsBench
+zilliztech/memsearch
+EverMind-AI/EverOS
+harveyai/harvey-labs

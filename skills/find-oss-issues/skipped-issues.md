@@ -511,3 +511,14 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `mempalace/mempalace#2470` | 2026-12-19 | Overlapping PR |
 | `mempalace/mempalace#2939` | 2026-12-19 | Overlapping PR |
 | `mempalace/mempalace#2684` | 2026-12-19 | Overlapping PR |
+| `huggingface/smolagents#3555` | 2026-12-20 | Previously reported |
+| `huggingface/smolagents#3071` | 2026-12-20 | Previously reported |
+| `truera/trulens#3079` | 2026-12-20 | Reporter offer |
+| `truera/trulens#3018` | 2026-12-20 | Reporter offer |
+| `strands-agents/harness-sdk#7413` | 2026-12-20 | Reporter offer |
+| `harbor-framework/harbor#4946` | 2026-12-20 | Reporter offer |
+| `harbor-framework/harbor#4931` | 2026-12-20 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6378` | 2026-12-20 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#4859` | 2026-12-20 | Claimed |
+| `strands-agents/harness-sdk#7129` | 2026-12-20 | Claimed |
+| `strands-agents/harness-sdk#7301` | 2026-12-20 | Claimed |
