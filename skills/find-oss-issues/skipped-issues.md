@@ -522,3 +522,22 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `ukgovernmentbeis/inspect_ai#4859` | 2026-12-20 | Claimed |
 | `strands-agents/harness-sdk#7129` | 2026-12-20 | Claimed |
 | `strands-agents/harness-sdk#7301` | 2026-12-20 | Claimed |
+| `agentscope-ai/reme#786` | 2026-12-21 | Reporter offer |
+| `agentscope-ai/reme#730` | 2026-12-21 | Existing PR |
+| `apache/burr#910` | 2026-12-21 | Existing PR |
+| `apache/burr#909` | 2026-12-21 | Existing PR |
+| `facebookresearch/meta-agents-research-environments#131` | 2026-12-21 | Reporter offer |
+| `pydantic/logfire#2549` | 2026-12-21 | Reporter offer |
+| `open-compass/opencompass#2737` | 2026-12-21 | Claimed |
+| `gepa-ai/gepa#615` | 2026-12-21 | Reporter offer |
+| `sierra-research/tau2-bench#813` | 2026-12-21 | Claimed |
+| `sierra-research/tau2-bench#882` | 2026-12-21 | Reporter offer |
+| `sierra-research/tau2-bench#486` | 2026-12-21 | Reporter offer |
+| `sierra-research/tau2-bench#917` | 2026-12-21 | Reporter offer |
+| `sierra-research/tau2-bench#514` | 2026-12-21 | Overlapping PR |
+| `sierra-research/tau2-bench#541` | 2026-12-21 | Overlapping PR |
+| `microsoft/waza#1235` | 2026-12-21 | Claimed |
+| `microsoft/waza#1241` | 2026-12-21 | Deferred |
+| `traccia-ai/traccia-py#46` | 2026-12-21 | Reporter offer |
+| `traccia-ai/traccia-py#88` | 2026-12-21 | Overlapping PR |
+| `tiger-ai-lab/clawbench#300` | 2026-12-21 | Reporter offer |
