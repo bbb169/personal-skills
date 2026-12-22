@@ -541,3 +541,13 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `traccia-ai/traccia-py#46` | 2026-12-21 | Reporter offer |
 | `traccia-ai/traccia-py#88` | 2026-12-21 | Overlapping PR |
 | `tiger-ai-lab/clawbench#300` | 2026-12-21 | Reporter offer |
+| `microsoft/waza#1518` | 2026-12-22 | Claimed |
+| `confident-ai/deepeval#4238` | 2026-12-22 | Reporter offer |
+| `ukgovernmentbeis/inspect_ai#6219` | 2026-12-22 | Existing report |
+| `agentscope-ai/openjudge#199` | 2026-12-22 | Competing PR |
+| `huggingface/repo2rlenv#354` | 2026-12-22 | Competing PR |
+| `huggingface/repo2rlenv#320` | 2026-12-22 | Reporter offer |
+| `microsoft/skillopt#537` | 2026-12-22 | Competing PR |
+| `microsoft/skillopt#319` | 2026-12-22 | Overlapping PR |
+| `microsoft/skillopt#312` | 2026-12-22 | Overlapping PR |
+| `microsoft/skillopt#286` | 2026-12-22 | Overlapping PR |
