@@ -17,4 +17,6 @@ Before saving, map each confirmed requirement to a planned change. Check that pa
 
 [Superpowers writing-plans self-review](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md#self-review) is a supplementary reference. Follow the user's instructions and this skill wherever the reference conflicts with them.
 
+After saving or revising the plan, reread the entire saved file before sharing it. For each item, ask what still needs to change. Remove reminders to leave things unchanged, descriptions of completed work, and unrelated future tasks. Keep only the context needed to locate or explain a required edit. Save any corrections and repeat this check until every item supports a remaining change.
+
 Verify the local link resolves and include it in the reply. A plan request authorizes writing the plan. Follow the user's instructions for any subsequent implementation.
