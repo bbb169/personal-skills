@@ -5,20 +5,7 @@ description: Write or revise a standalone Markdown plan for a coding change, wit
 
 # Implementation plan
 
-## Planning workflow
-
-**Investigate → Choose the plan structure → Write the edits → Check coverage → Save and share**
-
-| Situation | Where to start | When to proceed |
-| --- | --- | --- |
-| Discussion only | Clarify the problem and trade-offs | Wait for a plan request before drafting. |
-| New plan | [Investigate the requirements](#1-investigate) | Every affected scenario and design decision is understood. |
-| Existing plan | [Recheck the saved plan](#revisions) | You know which edits remain valid and which dependencies changed. |
-| Conflicting evidence | [Resolve the discrepancy](#conflicting-evidence) | The evidence explains the observed behavior. |
-| Missing access or decision | [Report the blocker](#open-decisions) | The missing evidence or decision is available. |
-| Investigation complete | [Choose the outline](#2-choose-the-plan-structure) | The reader can locate every requirement from the headings alone. |
-
-A plan request authorizes saving and linking a standalone Markdown plan. Stop there unless the user also requests implementation. A plan request alone does not authorize staging or committing changes.
+If the user asks to discuss first, wait for a plan request before drafting. For a plan-only request, save and link the standalone Markdown plan. Stop before implementing, staging or committing changes.
 
 ## 1. Investigate
 
@@ -46,17 +33,7 @@ Use available sources first. If missing evidence or a user decision still affect
 
 ## 2. Choose the plan structure
 
-Start the saved plan with the intended outcome. Choose the outline that best explains the work. Each row shows the section order for that situation. Give each requirement a descriptive heading. When outcomes vary, use a subheading for each trigger and its required behavior.
-
-| When the work involves | Suggested section order |
-| --- | --- |
-| One localized change | Expected behavior → Edit at the affected entry point |
-| A defect | Failing condition → Verified cause → Correction at the failure point |
-| Different outcomes for different inputs | Shared rules → One subsection per trigger and outcome |
-| A contract crossing components | Contract → Producer → Mapping → Consumer → Changed failure behavior |
-| Several independent deliverables | Shared dependencies → One section per deliverable → Integration points |
-
-Combine outlines where needed. For example, a multi-component feature can have separate scenarios within the consumer section. Omit sections that require no change. A revision follows the outline of the remaining work.
+Start with the intended outcome. Give each requirement a descriptive heading. When outcomes vary, use a subheading for each trigger and its required behavior. Omit sections that require no change.
 
 ### Example outline for a search feature
 
