@@ -31,28 +31,9 @@ Identify which observation would distinguish the possible explanations. Check th
 
 Use available sources first. If missing evidence or a user decision still affects the design, pause. Explain what remains unknown, why it matters and what would resolve it. Ask only for the missing information or decision.
 
-## 2. Choose the plan structure
+## 2. Write the plan
 
-Start with the intended outcome. Give each requirement a descriptive heading. When outcomes vary, use a subheading for each trigger and its required behavior. Omit sections that require no change.
-
-### Example outline for a search feature
-
-The request changes both the API contract and how the results screen handles pagination. The headings alone should show where each decision belongs.
-
-```markdown
-# Keep search results consistent when filters change
-## Return a cursor with each results page
-## Apply the cursor on the results screen
-### Filters changed — clear the cursor and replace results
-### Load more — reuse the filters and append results
-### Late response — discard results for the previous filters
-```
-
-## 3. Write the edits
-
-### Dependencies across components
-
-Order edits by dependency. Put shared changes before the scenarios that depend on them. Show how one component’s output becomes the next component’s input, including any mapping or failure behavior that changes.
+Start with the intended behavior. Organize the remaining changes in dependency order. For work spanning several components, show how the output of one becomes the input to the next.
 
 ### Details for each substantive edit
 
@@ -66,13 +47,13 @@ Cover every significant piece of logic in the edits and verified examples. Let c
 
 Include tests or acceptance steps only when explicitly requested. A request for unit tests does not imply acceptance steps, or vice versa.
 
-## 4. Check coverage
+## 3. Check coverage before saving
 
-- Read the headings alone. Can a reader find each requirement and tell which scenario it covers? Then map every requirement to the concrete edits beneath its heading.
+- Map every confirmed requirement to a concrete edit.
 - Review each deliverable independently against the source, including delegated work. Follow each changed contract through its callers to the final output. Check shared contracts across deliverables.
 - Make sure paths, symbols, signatures and field names agree across steps and examples.
 
-## 5. Save and share
+## 4. Save and share
 
 ### Choose the plan location
 
