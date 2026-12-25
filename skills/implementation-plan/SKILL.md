@@ -9,15 +9,29 @@ Give the reader enough detail to implement each remaining change without guessin
 
 If the user asks to discuss first, stay in discussion. A plan request authorizes saving and linking the plan. Stop there unless the user also asks for implementation. A plan request alone does not authorize staging or committing changes.
 
-## 1. Establish what needs to change
+## 1. Investigate every issue before drafting
 
-- Read the applicable repository guidance and trace the closest implementation from the entry point through calls and transformations to the result. Identify existing helpers to reuse and any failure behavior the change affects.
-- Resolve questions the available sources can answer. Report decisions that still need confirmation separately. Keep investigation notes and unresolved alternatives out of the plan.
-- When revising, read the latest saved plan before editing. Compare it with current code and the latest decisions. Preserve valid edits and verified examples, remove superseded work and update dependent steps and samples together.
+Complete the investigation for every requested change before writing or presenting the plan. When revising, start from the latest saved plan and check it against current code and confirmed decisions.
+
+- Identify each requirement, the scenarios where it applies and the expected outcome in each scenario. For a reported defect, establish what causes the observed behavior.
+- Read the repository guidance. Trace each affected path from its entry point through calls, transformations and failure handling to the result. Verify contracts, existing helpers and integration points against the source.
+- Follow up on gaps and conflicting evidence until you can explain what happens today, what must change and why for every scenario. Check available sources before asking the user.
+- If missing evidence or a user decision still affects the design, pause before drafting. Report what remains unknown, why it matters and what would resolve it. Ask only for the missing information or decision. Resume once it is resolved.
+
+Keep investigation notes and unresolved alternatives out of the plan.
 
 ## 2. Write the plan
 
-Start with the intended behavior. Organize the remaining changes in dependency order. For work spanning several components, show how the output of one becomes the input to the next.
+Start with the intended behavior. Use a descriptive subheading for each requirement that names the scenario and the required behavior. When a requirement varies by scenario, give each distinct behavior its own subheading.
+
+For example, a search plan might use these subheadings under **Search results**.
+
+- `### When filters change, restart at the first page`
+- `### When the user loads more, keep the filters and append results`
+
+Order the edits by dependency. Put shared changes before the scenarios that depend on them and refer back to those changes where needed. For work spanning several components, show how the output of one becomes the input to the next.
+
+When revising, preserve valid edits and verified examples, remove superseded work and update dependent steps and samples together.
 
 For each substantive step, keep these details together.
 
@@ -31,7 +45,7 @@ Include unit testing or acceptance steps only when the user explicitly requests 
 
 ## 3. Check coverage before saving
 
-- Map every confirmed requirement to a concrete edit. Check each deliverable independently, then check shared contracts across them.
+- Map every confirmed requirement to a scenario subheading and concrete edits. Verify each deliverable independently, then check the contracts they share.
 - Make sure paths, symbols, signatures and field names agree across steps and examples.
 
 ## 4. Save, reread and share
