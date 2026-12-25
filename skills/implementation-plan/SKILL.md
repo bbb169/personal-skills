@@ -5,52 +5,79 @@ description: Write or revise a standalone Markdown plan for a coding change, wit
 
 # Implementation plan
 
-Give the reader enough detail to implement each remaining change without guessing at a contract or revisiting a settled decision.
+## Planning workflow
 
-If the user asks to discuss first, stay in discussion. A plan request authorizes saving and linking the plan. Stop there unless the user also asks for implementation. A plan request alone does not authorize staging or committing changes.
+**Investigate → Choose the plan structure → Write the edits → Check coverage → Save and share**
 
-## 1. Investigate every issue before drafting
+| Situation | Where to start | When to proceed |
+| --- | --- | --- |
+| Discussion only | Clarify the problem and trade-offs | Wait for a plan request before drafting. |
+| New plan | [Investigate the requirements](#1-investigate) | Every affected scenario and design decision is understood. |
+| Existing plan | [Recheck the saved plan](#revisions) | You know which edits remain valid and which dependencies changed. |
+| Conflicting evidence | [Resolve the discrepancy](#conflicting-evidence) | The evidence explains the observed behavior. |
+| Missing access or decision | [Report the blocker](#open-decisions) | The missing evidence or decision is available. |
+| Investigation complete | [Choose the outline](#2-choose-the-plan-structure) | The reader can locate every requirement from the headings alone. |
 
-Do not draft or present the plan until you can explain the current behavior, the required change and the reason for it in every affected scenario.
+A plan request authorizes saving and linking a standalone Markdown plan. Stop there unless the user also requests implementation. A plan request alone does not authorize staging or committing changes.
 
-### For each requirement, define the expected behavior
+## 1. Investigate
 
-Identify the scenarios where the requirement applies and the expected outcome in each. For a reported defect, reproduce or trace the failure until the evidence explains its cause.
+Do not draft or present the plan until you can explain the current behavior, the required change and the reason for it in every affected scenario. Keep investigation notes and unresolved alternatives out of the plan.
 
-### For each affected path, trace the current implementation
+### Revisions
 
-Read the repository guidance. Follow the entry point through calls, transformations and failure handling to the final output. Verify contracts, reusable helpers and integration points against the source.
+Start with the latest saved plan. Compare it with current code and confirmed decisions. Preserve valid edits and verified examples, remove superseded work and update dependent steps and samples together.
 
-### When evidence conflicts or is incomplete, investigate further
+### Requirements
+
+Identify the triggering conditions and expected outcome for each requirement. For a defect, reproduce or trace the failure until the evidence explains its cause.
+
+### Current implementation
+
+Read the repository guidance. Follow each affected path from its entry point through calls, transformations and failure handling to the final output. Verify contracts, reusable helpers and integration points against the source.
+
+### Conflicting evidence
 
 Identify which observation would distinguish the possible explanations. Check the relevant source, runtime evidence or a focused reproduction. Resolve contradictions before choosing an approach.
 
-### When a design question remains open, pause before drafting
+### Open decisions
 
-Exhaust the available checks first. If evidence is inaccessible or a decision belongs to the user, explain what remains unknown, why it affects the design and what would resolve it. Ask only for the missing information or decision. Begin drafting once it is resolved.
+Use available sources first. If missing evidence or a user decision still affects the design, pause. Explain what remains unknown, why it matters and what would resolve it. Ask only for the missing information or decision.
 
-Keep investigation notes and unresolved alternatives out of the plan.
+## 2. Choose the plan structure
 
-### When revising a plan, recheck the latest version
+Start the saved plan with the intended outcome. Choose the outline that best explains the work. Each row shows the section order for that situation. Give each requirement a descriptive heading. When outcomes vary, use a subheading for each trigger and its required behavior.
 
-Read the latest saved plan before editing. Compare it with current code and confirmed decisions. Preserve valid edits and verified examples, remove superseded work and update dependent steps and samples together.
+| When the work involves | Suggested section order |
+| --- | --- |
+| One localized change | Expected behavior → Edit at the affected entry point |
+| A defect | Failing condition → Verified cause → Correction at the failure point |
+| Different outcomes for different inputs | Shared rules → One subsection per trigger and outcome |
+| A contract crossing components | Contract → Producer → Mapping → Consumer → Changed failure behavior |
+| Several independent deliverables | Shared dependencies → One section per deliverable → Integration points |
 
-## 2. Write the plan
+Combine outlines where needed. For example, a multi-component feature can have separate scenarios within the consumer section. Omit sections that require no change. A revision follows the outline of the remaining work.
 
-### When behavior varies by scenario, give each outcome a heading
+### Example outline for a search feature
 
-Start with the intended behavior. Use a descriptive subheading for each requirement. If the same requirement has several outcomes, name the trigger and outcome in each subheading.
+The request changes both the API contract and how the results screen handles pagination. The headings alone should show where each decision belongs.
 
-For example, under **Search results** use headings like these.
+```markdown
+# Keep search results consistent when filters change
+## Return a cursor with each results page
+## Apply the cursor on the results screen
+### Filters changed — clear the cursor and replace results
+### Load more — reuse the filters and append results
+### Late response — discard results for the previous filters
+```
 
-- `### When filters change, restart at the first page`
-- `### When the user loads more, keep the filters and append results`
+## 3. Write the edits
 
-### When changes span components, show how they connect
+### Dependencies across components
 
 Order edits by dependency. Put shared changes before the scenarios that depend on them. Show how one component’s output becomes the next component’s input, including any mapping or failure behavior that changes.
 
-### For each substantive edit, show how to implement it
+### Details for each substantive edit
 
 - **Where** — Name the affected file and entry point. Distinguish proposed symbols from existing ones.
 - **What changes** — Describe the concrete edit and the confirmed decision it implements. Include existing behavior only where it explains an integration point, dependency or contract.
@@ -58,17 +85,17 @@ Order edits by dependency. Put shared changes before the scenarios that depend o
 
 Cover every significant piece of logic in the edits and verified examples. Let complexity determine the number of steps and examples. Remove repetition without imposing a word limit, step count or snippet quota. Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
 
-### When the user requests tests or acceptance steps
+### Optional tests and acceptance steps
 
-Include only the category requested. A request for unit tests does not imply acceptance steps, or vice versa.
+Include tests or acceptance steps only when explicitly requested. A request for unit tests does not imply acceptance steps, or vice versa.
 
-## 3. Check coverage before saving
+## 4. Check coverage
 
-- Map every confirmed requirement to a scenario subheading and concrete edits.
+- Read the headings alone. Can a reader find each requirement and tell which scenario it covers? Then map every requirement to the concrete edits beneath its heading.
 - Review each deliverable independently against the source, including delegated work. Follow each changed contract through its callers to the final output. Check shared contracts across deliverables.
 - Make sure paths, symbols, signatures and field names agree across steps and examples.
 
-## 4. Save, reread and share
+## 5. Save and share
 
 ### Choose the plan location
 
