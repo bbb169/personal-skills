@@ -5,36 +5,65 @@ description: Write or revise a standalone Markdown plan for a coding change, wit
 
 # Implementation plan
 
-Give the reader enough detail to implement each remaining change without guessing at a contract or revisiting a settled decision.
+If the user asks to discuss first, wait for a plan request before drafting. For a plan-only request, save and link the standalone Markdown plan. Stop before implementing, staging or committing changes.
 
-If the user asks to discuss first, stay in discussion. A plan request authorizes saving and linking the plan. Stop there unless the user also asks for implementation. A plan request alone does not authorize staging or committing changes.
+## 1. Investigate
 
-## 1. Establish what needs to change
+Do not draft or present the plan until you can explain the current behavior, the required change and the reason for it in every affected scenario. Keep investigation notes and unresolved alternatives out of the plan.
 
-- Read the applicable repository guidance and trace the closest implementation from the entry point through calls and transformations to the result. Identify existing helpers to reuse and any failure behavior the change affects.
-- Resolve questions the available sources can answer. Report decisions that still need confirmation separately. Keep investigation notes and unresolved alternatives out of the plan.
-- When revising, read the latest saved plan before editing. Compare it with current code and the latest decisions. Preserve valid edits and verified examples, remove superseded work and update dependent steps and samples together.
+### Revisions
+
+Start with the latest saved plan. Compare it with current code and confirmed decisions. Preserve valid edits and verified examples, remove superseded work and update dependent steps and samples together.
+
+### Requirements
+
+Identify the triggering conditions and expected outcome for each requirement. For a defect, reproduce or trace the failure until the evidence explains its cause.
+
+### Current implementation
+
+Read the repository guidance. Follow each affected path from its entry point through calls, transformations and failure handling to the final output. Verify contracts, reusable helpers and integration points against the source.
+
+### Conflicting evidence
+
+Identify which observation would distinguish the possible explanations. Check the relevant source, runtime evidence or a focused reproduction. Resolve contradictions before choosing an approach.
+
+### Open decisions
+
+Use available sources first. If missing evidence or a user decision still affects the design, pause. Explain what remains unknown, why it matters and what would resolve it. Ask only for the missing information or decision.
 
 ## 2. Write the plan
 
 Start with the intended behavior. Organize the remaining changes in dependency order. For work spanning several components, show how the output of one becomes the input to the next.
 
-For each substantive step, keep these details together.
+### Details for each substantive edit
 
-- **Where** — Name the affected file and entry point. Distinguish proposed symbols from existing ones.
-- **What changes** — Describe the concrete edit and the confirmed decision it implements. Include existing behavior only where it explains an integration point, dependency or contract.
-- **Core logic** — Show a short code example. Verify calls, signatures, fields and behavior against the source and confirmed decisions. Omit routine error handling and defensive checks unless they illustrate the behavior being changed.
+#### Where
 
-Let the work determine the number of steps and examples. Shorten prose by removing repetition. Preserve the details needed to implement every deliverable. Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
+Name the affected file and entry point. Distinguish proposed symbols from existing ones.
 
-Include unit testing or acceptance steps only when the user explicitly requests that category.
+#### What changes
 
-## 3. Check coverage before saving
+Describe the concrete edit and the confirmed decision it implements. Include existing behavior only where it explains an integration point, dependency or contract.
 
-- Map every confirmed requirement to a concrete edit. Check each deliverable independently, then check shared contracts across them.
-- Make sure paths, symbols, signatures and field names agree across steps and examples.
+#### Core logic
 
-## 4. Save, reread and share
+Show a short code example. Verify calls, signatures, fields and behavior against the source and confirmed decisions. Omit routine error handling and defensive checks unless they illustrate the behavior being changed.
+
+### Coverage and examples
+
+Cover every significant piece of logic in the edits and verified examples. Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
+
+### Length and level of detail
+
+Let complexity determine the number of steps and examples. Remove repetition without imposing a word limit, step count or snippet quota.
+
+### Optional tests and acceptance steps
+
+Include tests or acceptance steps only when explicitly requested. A request for unit tests does not imply acceptance steps, or vice versa.
+
+## 3. Save and share
+
+### Choose the plan location
 
 Save a standalone Markdown file with a descriptive name. Choose its location in this order.
 
@@ -42,14 +71,14 @@ Save a standalone Markdown file with a descriptive name. Choose its location in 
 2. Otherwise, keep the plan out of version control even if the repository recommends a tracked planning directory. Verify the proposed file in a suitable ignored folder with `git check-ignore -q -- <path>`.
 3. If Git is unavailable or no suitable ignored folder exists, use a project-specific directory under `${CODEX_HOME:-$HOME/.codex}/tmp/plans/`.
 
-After every save or revision, reread the entire saved file. For each item, ask **what still needs to change?** Remove completed work, reminders to leave things unchanged, unrelated cleanup and future tasks. Save corrections and repeat the full read until every item supports a remaining edit.
+### After every save or revision, review the complete plan
+
+After each write, reread the entire saved file. For each item, ask **what still needs to change?** Remove completed work, reminders to leave things unchanged, unrelated cleanup and future tasks. Save corrections and repeat the full read until every item supports a remaining edit.
+
+### Before sharing, verify the links
 
 Resolve links from the saved location. Verify that the local link opens the plan and include it in the reply.
 
 ## When implementation is requested
 
 Wait until the entire plan is implemented before running unit tests or type checks, unless the user requests an earlier check. Finishing one step is insufficient. Add unit tests only when explicitly requested, even after implementation is complete.
-
-## Supplementary reference
-
-Use [Superpowers writing-plans self-review](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md#self-review) where it agrees with the user's instructions and this skill.
