@@ -51,7 +51,11 @@ Show a short code example. Verify calls, signatures, fields and behavior against
 
 ### Coverage and examples
 
-Cover every significant piece of logic in the edits and verified examples. Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
+Cover every significant piece of logic in the edits and verified examples. Use concrete inputs and outputs where helpful.
+
+### Complex logic
+
+For complex logic, include a diagram before the detailed edits. Show the decisions, parallel work, fallbacks and outcomes that matter for the change. Trace a concrete request through the diagram and check that each path agrees with the steps and code examples.
 
 ### Length and level of detail
 
