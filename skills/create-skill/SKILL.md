@@ -1,36 +1,20 @@
 ---
 name: create-skill
-description: Use when creating or revising a Codex skill, especially when organizing SKILL.md, clarifying when rules apply, or incorporating feedback. Extends the built-in skill-creator.
+description: Use when creating or revising a Codex skill to organize SKILL.md with clear headings and grouped instructions. Extends the built-in skill-creator.
 ---
 
 # Create or revise a skill
 
-Read and follow the built-in `$skill-creator` first. Use its current guidance for discovery, files, tooling and validation. Apply the guidance below to the skill document itself.
+Follow the built-in `$skill-creator` first. Apply the guidance below to the skill document itself.
 
-## Preserve the requested behavior
+## Outline the skill
 
-### New skills
+Sketch the headings before drafting paragraphs. Use main headings for major tasks or phases. When different situations call for different actions, name the condition and action in the subheading.
 
-Identify the requests the skill should handle, the decisions it should guide and where its work ends. Include a rule only when it changes how the agent should act.
+## Group related instructions
 
-### Revisions
+Keep rules that answer the same question together. Give a point its own heading when readers need to find it independently. Merge headings that merely label individual sentences.
 
-Read the current skill and the user's latest corrections. Distinguish an explicit requirement from your interpretation of an example or past failure. If the user asks for an editorial change, preserve the existing behavior. For example, adding headings to a planning skill does not require generated plans to use those headings.
+## Check the headings alone
 
-## Organize the instructions
-
-### Start with the headings
-
-Sketch the outline before drafting paragraphs. Use the main headings for the major tasks or phases. Use subheadings to distinguish situations that call for different actions. Name the condition or decision clearly enough that a reader scanning the headings can find the relevant instruction.
-
-### Group related guidance
-
-Keep rules that answer the same question together. Split a section when its instructions apply under different conditions or a reader needs to find them independently. Avoid fixed heading counts and one heading per sentence. Skip tables and routing guides that repeat the outline.
-
-### Keep the details that change decisions
-
-Remove repeated explanations while preserving important constraints, exceptions and verified examples. Add an example only when it resolves an ambiguity the text leaves open.
-
-## Review the skill
-
-Read the headings alone, then follow a realistic request through the relevant instructions. Check that the reader can find the right guidance and that the result stays within the user's request. For a revision, compare the diff with the requested change and remove any unintended new obligations.
+Scan the headings without the body text. Can a reader tell which section applies to their situation? If two headings seem equally likely, clarify the distinction or combine them. Omit tables and navigation guides that repeat the outline.
