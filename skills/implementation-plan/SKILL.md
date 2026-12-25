@@ -53,9 +53,11 @@ Show a short code example. Verify calls, signatures, fields and behavior against
 
 Cover every significant piece of logic in the edits and verified examples. Use concrete inputs and outputs where helpful.
 
-### Diagrams
+### Complex logic
 
-For complex logic, include Mermaid diagrams to explain the flow before the detailed implementation steps. Follow [$check-architecture-diagrams](../check-architecture-diagrams/SKILL.md).
+For complex logic, include a diagram before the detailed edits. Show the decisions, parallel work, fallbacks and outcomes that matter for the change. Trace a concrete request through the diagram and check that each path agrees with the steps and code examples.
+
+Use Mermaid for these diagrams and follow [$check-architecture-diagrams](../check-architecture-diagrams/SKILL.md).
 
 ### Length and level of detail
 
