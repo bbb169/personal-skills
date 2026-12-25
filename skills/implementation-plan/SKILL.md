@@ -61,13 +61,7 @@ Let complexity determine the number of steps and examples. Remove repetition wit
 
 Include tests or acceptance steps only when explicitly requested. A request for unit tests does not imply acceptance steps, or vice versa.
 
-## 3. Check coverage before saving
-
-- Map every confirmed requirement to a concrete edit.
-- Review each deliverable independently against the source, including delegated work. Follow each changed contract through its callers to the final output. Check shared contracts across deliverables.
-- Make sure paths, symbols, signatures and field names agree across steps and examples.
-
-## 4. Save and share
+## 3. Save and share
 
 ### Choose the plan location
 
