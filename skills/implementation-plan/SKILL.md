@@ -47,11 +47,11 @@ Describe the concrete edit and the confirmed decision it implements. Include exi
 
 #### Core logic
 
-Show a short code example. Verify calls, signatures, fields and behavior against the source and confirmed decisions. Omit routine error handling and defensive checks unless they illustrate the behavior being changed.
+**Show only the core logic in code examples.** Use a short excerpt that makes the key decision or transformation clear. Omit surrounding functions, routine field assignments, setup and error handling unless they are the point of the example. Verify the excerpt against the source and confirmed decisions.
 
 ### Coverage and examples
 
-Cover every significant piece of logic in the edits and verified examples. Use concrete inputs and outputs where helpful.
+Cover significant behavior across the steps. Use code only where it clarifies the change. Use concrete inputs and outputs where helpful.
 
 ### Complex logic
 
@@ -87,6 +87,7 @@ For each step, challenge the following:
 - **Reuse** — Does existing code already provide this functionality?
 - **Complexity** — Can the same behavior be achieved more simply?
 - **Overprotection** — Are validations, guards and fallbacks necessary and justified?
+- **Code examples** — Which lines can you remove while keeping the key decision or transformation clear? Cut them.
 
 **Repeat the step-by-step review after revisions until every remaining change is justified. Complete this review before sharing the plan.**
 
