@@ -5,6 +5,14 @@ description: Write or revise a standalone Markdown plan for a coding change, wit
 
 # Implementation plan
 
+## How to execute this skill
+
+**Read this skill in full before starting. Follow every applicable step in order.**
+
+Treat implementation planning as an **engineering design task**. Take the time to investigate thoroughly, evaluate alternatives and challenge your own decisions.
+
+**Do not skip or abbreviate investigation, planning or review to produce an answer faster.**
+
 If the user asks to discuss first, wait for a plan request before drafting. For a plan-only request, save and link the standalone Markdown plan. Stop before implementing, staging or committing changes.
 
 ## 1. Investigate
@@ -55,6 +63,12 @@ Show a short, verified code example focused on the main implementation logic.
 - **Use actual code** rather than pseudocode.
 - **Verify** calls, signatures, fields and behavior against the source and confirmed decisions.
 
+#### When one example becomes too dense
+
+**Split the implementation into logical parts by responsibility.** Present each part with a brief explanation and a **focused, verified code example**.
+
+**Preserve meaningful implementation details** across examples. Do not move them into lengthy prose to shorten the code.
+
 ### Coverage and examples
 
 Cover every significant piece of logic in the edits and verified examples. Use concrete inputs and outputs where helpful.
@@ -72,6 +86,17 @@ Let complexity determine the number of steps and examples. Remove repetition wit
 ### Optional tests and acceptance steps
 
 Include tests or acceptance steps only when explicitly requested. A request for unit tests does not imply acceptance steps, or vice versa.
+
+### Summarize file changes and architecture
+
+As the final writing step, generate a **plain-text file tree** from the completed implementation plan. Place it after the intended behavior and before the detailed implementation.
+
+- **Group** files by repository and directory.
+- **Mark** each entry as [+] Add, [~] Modify, [−] Delete or [=] Reuse unchanged.
+- **Describe** each file's responsibility briefly.
+- Include unchanged files only when they clarify the architecture or an important integration point.
+
+Verify existing paths against the source and ensure the tree agrees with the implementation steps and diagrams.
 
 ## 3. Save and share
 
@@ -94,6 +119,8 @@ For each step, challenge the following:
 - **Complexity** — Can the same behavior be achieved more simply?
 - **Overprotection** — Are validations, guards and fallbacks necessary and justified?
 - **Code examples** — Does each example clearly demonstrate the core implementation logic? Remove incidental details while retaining enough actual code to understand how the change works.
+- **Verbose prose** — Does any paragraph describe implementation logic, field definitions or execution steps that would be clearer as code or structured steps? **Rewrite those passages** and remove explanations that repeat the code.
+- **File tree** — Does the tree accurately reflect all planned file changes, responsibilities and reuse? Update it whenever the implementation steps change.
 
 **Repeat the step-by-step review after revisions until every remaining change is justified. Complete this review before sharing the plan.**
 
