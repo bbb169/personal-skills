@@ -79,7 +79,16 @@ Save a standalone Markdown file with a descriptive name. Choose its location in 
 
 ### After every save or revision, review the complete plan
 
-After each write, reread the entire saved file. For each item, ask **what still needs to change?** Remove completed work, reminders to leave things unchanged, unrelated cleanup and future tasks. Save corrections and repeat the full read until every item supports a remaining edit.
+Reread the entire saved plan. Review **every implementation step individually**, including its code examples, against the requirements and existing source code.
+
+For each step, challenge the following:
+
+- **Necessity** — What required behavior would break if this step were removed?
+- **Reuse** — Does existing code already provide this functionality?
+- **Complexity** — Can the same behavior be achieved more simply?
+- **Overprotection** — Are validations, guards and fallbacks necessary and justified?
+
+**Repeat the step-by-step review after revisions until every remaining change is justified. Complete this review before sharing the plan.**
 
 ### Before sharing, verify the links
 
