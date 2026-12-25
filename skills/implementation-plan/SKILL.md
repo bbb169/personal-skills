@@ -49,21 +49,13 @@ Describe the concrete edit and the confirmed decision it implements. Include exi
 
 Show a short code example. Verify calls, signatures, fields and behavior against the source and confirmed decisions. Omit routine error handling and defensive checks unless they illustrate the behavior being changed.
 
-### Coverage of significant logic
+### Coverage and examples
 
-Cover every significant piece of logic in the edits and verified examples.
+Cover every significant piece of logic in the edits and verified examples. Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
 
-### Number of steps and examples
+### Length and level of detail
 
-Let complexity determine the number of steps and examples.
-
-### Conciseness without fixed limits
-
-Remove repetition without imposing a word limit, step count or snippet quota.
-
-### Inputs, outputs and diagrams
-
-Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
+Let complexity determine the number of steps and examples. Remove repetition without imposing a word limit, step count or snippet quota.
 
 ### Optional tests and acceptance steps
 
