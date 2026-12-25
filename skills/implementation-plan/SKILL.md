@@ -37,11 +37,33 @@ Start with the intended behavior. Organize the remaining changes in dependency o
 
 ### Details for each substantive edit
 
-- **Where** — Name the affected file and entry point. Distinguish proposed symbols from existing ones.
-- **What changes** — Describe the concrete edit and the confirmed decision it implements. Include existing behavior only where it explains an integration point, dependency or contract.
-- **Core logic** — Show a short code example. Verify calls, signatures, fields and behavior against the source and confirmed decisions. Omit routine error handling and defensive checks unless they illustrate the behavior being changed.
+#### Where
 
-Cover every significant piece of logic in the edits and verified examples. Let complexity determine the number of steps and examples. Remove repetition without imposing a word limit, step count or snippet quota. Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
+Name the affected file and entry point. Distinguish proposed symbols from existing ones.
+
+#### What changes
+
+Describe the concrete edit and the confirmed decision it implements. Include existing behavior only where it explains an integration point, dependency or contract.
+
+#### Core logic
+
+Show a short code example. Verify calls, signatures, fields and behavior against the source and confirmed decisions. Omit routine error handling and defensive checks unless they illustrate the behavior being changed.
+
+### Coverage of significant logic
+
+Cover every significant piece of logic in the edits and verified examples.
+
+### Number of steps and examples
+
+Let complexity determine the number of steps and examples.
+
+### Conciseness without fixed limits
+
+Remove repetition without imposing a word limit, step count or snippet quota.
+
+### Inputs, outputs and diagrams
+
+Where helpful, show concrete inputs and outputs or use a small diagram to explain the flow.
 
 ### Optional tests and acceptance steps
 
