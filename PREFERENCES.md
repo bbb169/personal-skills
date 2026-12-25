@@ -11,6 +11,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 
 ## Engineering
 
+- When creating or revising a Codex skill, use [`$create-skill`](skills/create-skill/SKILL.md) with the built-in `$skill-creator`.
 - For focused code changes in an existing project, use [`$follow-codebase-patterns`](skills/follow-codebase-patterns/SKILL.md).
 - Use existing tests and checks for verification. Add or expand tests only when I explicitly request them.
 - Work in my existing Git checkout and preserve unrelated edits. Create a new worktree only when I request one.

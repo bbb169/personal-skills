@@ -4,6 +4,7 @@
 
 | Skill | When to use it |
 | --- | --- |
+| [Create skill](skills/create-skill/SKILL.md) | Create or revise Codex skills with clear headings and scoped instructions. |
 | [Find open source issues](skills/find-oss-issues/SKILL.md) | Check external PR acceptance, issue ownership, duplicate work and current code. |
 | [Implementation plan](skills/implementation-plan/SKILL.md) | Save a linked Markdown plan with ordered changes and verified samples of the core logic. |
 | [Follow codebase patterns](skills/follow-codebase-patterns/SKILL.md) | Extend existing code using nearby conventions and verify the change with existing checks. |
