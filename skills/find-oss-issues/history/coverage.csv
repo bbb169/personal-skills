@@ -896,3 +896,58 @@ date,repository,activity,results,coverage
 2026-12-22,confident-ai/deepeval,local tests,,offline CPU
 2026-12-22,ukgovernmentbeis/inspect_ai,local tests,,offline CPU
 2026-12-22,mirabase/mirabase,local tests,,offline CPU
+2026-12-26,neo4j-labs/agent-memory,repository screen,,selected recent merges
+2026-12-26,dapr/dapr-agents,repository screen,,selected recent merges
+2026-12-26,dapr/dapr-agents,issue search,10,six months; selected candidates
+2026-12-26,strands-agents/harness-sdk,repository screen,,selected recent merges
+2026-12-26,strands-agents/harness-sdk,issue search,457,six months; selected candidates
+2026-12-26,mem0ai/mem0,repository screen,,selected recent merges
+2026-12-26,mem0ai/mem0,issue search,609,six months; selected candidates
+2026-12-26,evalstate/fast-agent,repository screen,,selected recent merges
+2026-12-26,evalstate/fast-agent,issue search,22,six months; selected candidates
+2026-12-26,langchain-ai/langgraph,repository screen,,selected recent merges
+2026-12-26,openai/openai-agents-python,repository screen,,selected recent merges
+2026-12-26,microsoft/agent-framework-go,repository screen,,selected recent merges
+2026-12-26,microsoft/agent-framework-go,issue search,10,six months; selected candidates
+2026-12-26,mastra-ai/mastra,repository screen,,selected recent merges
+2026-12-26,trpc-group/trpc-agent-go,repository screen,,selected recent merges
+2026-12-26,trpc-group/trpc-agent-go,issue search,83,six months; selected candidates
+2026-12-26,langchain4j/langchain4j,repository screen,,selected recent merges
+2026-12-26,langchain4j/langchain4j,issue search,250,six months; selected candidates
+2026-12-26,huggingface/smolagents,repository screen,,selected recent merges
+2026-12-26,huggingface/smolagents,issue search,316,six months; selected candidates
+2026-12-26,pydantic/pydantic-ai,repository screen,,selected recent merges
+2026-12-26,agentscope-ai/reme,repository screen,,selected recent merges
+2026-12-26,agentscope-ai/reme,issue search,25,six months; selected candidates
+2026-12-26,langchain-ai/deepagents,repository screen,,selected recent merges
+2026-12-26,ukgovernmentbeis/inspect_ai,repository screen,,selected recent merges
+2026-12-26,ukgovernmentbeis/inspect_ai,issue search,353,six months; selected candidates
+2026-12-26,sierra-research/tau2-bench,repository screen,,selected recent merges
+2026-12-26,sierra-research/tau2-bench,issue search,160,six months; selected candidates
+2026-12-26,alibaba/skill-up,repository screen,,selected recent merges
+2026-12-26,alibaba/skill-up,issue search,26,six months; selected candidates
+2026-12-26,nvidia-nemo/gym,repository screen,,selected recent merges
+2026-12-26,nvidia-nemo/gym,issue search,528,six months; selected candidates
+2026-12-26,mozilla-ai/any-agent,repository screen,,selected recent merges
+2026-12-26,wandb/weave,repository screen,,selected recent merges
+2026-12-26,agentscope-ai/agentscope,repository screen,,selected recent merges
+2026-12-26,agentscope-ai/agentscope,issue search,174,six months; selected candidates
+2026-12-26,google/agents-cli,repository screen,,selected recent merges
+2026-12-26,harbor-framework/harbor,repository screen,,selected recent merges
+2026-12-26,harbor-framework/harbor,issue search,362,six months; selected candidates
+2026-12-26,stanfordnlp/dspy,repository screen,,selected recent merges
+2026-12-26,stanfordnlp/dspy,issue search,143,six months; selected candidates
+2026-12-26,ibm-foundation/assetopsbench,repository screen,,selected recent merges
+2026-12-26,ibm-foundation/assetopsbench,issue search,135,six months; selected candidates
+2026-12-26,vrsen/agency-swarm,repository screen,,selected recent merges
+2026-12-26,vrsen/agency-swarm,issue search,3,six months; selected candidates
+2026-12-26,camel-ai/camel,repository screen,,selected recent merges
+2026-12-26,camel-ai/camel,issue search,166,six months; selected candidates
+2026-12-26,gepa-ai/gepa,repository screen,,selected recent merges
+2026-12-26,gepa-ai/gepa,issue search,19,six months; selected candidates
+2026-12-26,agno-agi/agno,repository screen,,selected recent merges
+2026-12-26,run-llama/llama_index,repository screen,,selected recent merges
+2026-12-26,run-llama/llama_index,local tests,,offline CPU
+2026-12-26,agno-agi/agno,local tests,,offline CPU
+2026-12-26,sierra-research/tau2-bench,local tests,,offline CPU
+2026-12-26,nvidia-nemo/gym,local tests,,offline CPU

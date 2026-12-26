@@ -164,3 +164,7 @@ MigoXLab/dingo
 EmbeddedLLM/JamAIBase
 Purewhiter/mobilegym
 jwuthri-cloud/Tracely-ai
+dapr/dapr-agents
+alibaba/skill-up
+VRSEN/agency-swarm
+run-llama/llama_index

@@ -551,3 +551,183 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `microsoft/skillopt#319` | 2026-12-22 | Overlapping PR |
 | `microsoft/skillopt#312` | 2026-12-22 | Overlapping PR |
 | `microsoft/skillopt#286` | 2026-12-22 | Overlapping PR |
+| `agentscope-ai/agentscope#4942` | 2026-12-26 | Competing PR #4943 |
+| `agentscope-ai/agentscope#4973` | 2026-12-26 | Competing PR #4975 |
+| `agentscope-ai/agentscope#5009` | 2026-12-26 | Competing PR #5010 |
+| `agentscope-ai/agentscope#5018` | 2026-12-26 | Reporter prepared a local PR |
+| `agentscope-ai/agentscope#5037` | 2026-12-26 | Competing PR #5039 |
+| `agentscope-ai/agentscope#5076` | 2026-12-26 | Competing PR #5077 |
+| `agentscope-ai/agentscope#5091` | 2026-12-26 | Competing PR #5099 |
+| `agentscope-ai/agentscope#5106` | 2026-12-26 | Competing PR #5107 |
+| `agentscope-ai/agentscope#5121` | 2026-12-26 | Reporter prepared a local fix and tests |
+| `agentscope-ai/reme#885` | 2026-12-26 | Competing PR #886 |
+| `agentscope-ai/reme#893` | 2026-12-26 | Competing PR #894 |
+| `agno-agi/agno#12628` | 2026-12-26 | Previously reported |
+| `agno-agi/agno#12676` | 2026-12-26 | Implementation offered or underway |
+| `alibaba/skill-up#431` | 2026-12-26 | Implementation offered or underway |
+| `camel-ai/camel#4283` | 2026-12-26 | Competing PR #4288 |
+| `camel-ai/camel#4291` | 2026-12-26 | Competing PR #4292 |
+| `camel-ai/camel#4305` | 2026-12-26 | Competing PR #4306 |
+| `camel-ai/camel#4336` | 2026-12-26 | Competing PR #4431 |
+| `camel-ai/camel#4340` | 2026-12-26 | Competing PR #4342 |
+| `camel-ai/camel#4341` | 2026-12-26 | Competing PR #4343 |
+| `camel-ai/camel#4360` | 2026-12-26 | Competing PR #4361 |
+| `camel-ai/camel#4523` | 2026-12-26 | Competing PR #4525 |
+| `camel-ai/camel#4631` | 2026-12-26 | Competing PR #4636 |
+| `camel-ai/camel#4656` | 2026-12-26 | Competing PR #4657 |
+| `camel-ai/camel#4661` | 2026-12-26 | Competing PR #4662 |
+| `camel-ai/camel#4664` | 2026-12-26 | Competing PR #4670 |
+| `camel-ai/camel#4666` | 2026-12-26 | Competing PR #4667 |
+| `camel-ai/camel#4668` | 2026-12-26 | Competing PR #4669 |
+| `camel-ai/camel#4671` | 2026-12-26 | Competing PR #4672 |
+| `camel-ai/camel#4674` | 2026-12-26 | Competing PR #4682 |
+| `camel-ai/camel#4676` | 2026-12-26 | Competing PR #4680 |
+| `dapr/dapr-agents#1018` | 2026-12-26 | Implementation offered or underway |
+| `dapr/dapr-agents#1019` | 2026-12-26 | Competing PR #1020 |
+| `dapr/dapr-agents#1031` | 2026-12-26 | Implementation offered or underway |
+| `dapr/dapr-agents#1047` | 2026-12-26 | Implementation offered or underway |
+| `gepa-ai/gepa#440` | 2026-12-26 | Competing PR #445 |
+| `gepa-ai/gepa#572` | 2026-12-26 | Competing PR #574 |
+| `gepa-ai/gepa#578` | 2026-12-26 | Competing PR #590 |
+| `gepa-ai/gepa#579` | 2026-12-26 | Competing PR #580 |
+| `gepa-ai/gepa#583` | 2026-12-26 | Competing PR #584 |
+| `gepa-ai/gepa#587` | 2026-12-26 | Competing PR #588 |
+| `gepa-ai/gepa#594` | 2026-12-26 | Competing PR #595 |
+| `gepa-ai/gepa#631` | 2026-12-26 | Competing PR #634 |
+| `harbor-framework/harbor#2223` | 2026-12-26 | Competing PR #4665 |
+| `harbor-framework/harbor#2224` | 2026-12-26 | Competing PR #2226 |
+| `harbor-framework/harbor#2225` | 2026-12-26 | Competing PR #4969 |
+| `harbor-framework/harbor#2505` | 2026-12-26 | Competing PR #3423 |
+| `harbor-framework/harbor#2783` | 2026-12-26 | Competing PR #2880 |
+| `harbor-framework/harbor#2948` | 2026-12-26 | Competing PR #2951 |
+| `harbor-framework/harbor#3041` | 2026-12-26 | Competing PR #3111 |
+| `harbor-framework/harbor#3289` | 2026-12-26 | Competing PR #3293 |
+| `harbor-framework/harbor#3384` | 2026-12-26 | Competing PR #3415 |
+| `harbor-framework/harbor#3558` | 2026-12-26 | Competing PR #3563 |
+| `harbor-framework/harbor#3745` | 2026-12-26 | Competing PR #3746 |
+| `harbor-framework/harbor#3776` | 2026-12-26 | Competing PR #3778 |
+| `harbor-framework/harbor#3954` | 2026-12-26 | Competing PR #4509 |
+| `harbor-framework/harbor#3971` | 2026-12-26 | Competing PR #4003 |
+| `harbor-framework/harbor#4004` | 2026-12-26 | Competing PR #4021 |
+| `harbor-framework/harbor#4022` | 2026-12-26 | Competing PR #4023 |
+| `harbor-framework/harbor#4108` | 2026-12-26 | Competing PR #4164 |
+| `harbor-framework/harbor#4273` | 2026-12-26 | Competing PR #4274 |
+| `harbor-framework/harbor#4313` | 2026-12-26 | Competing PR #4317 |
+| `harbor-framework/harbor#4333` | 2026-12-26 | Competing PR #4344 |
+| `harbor-framework/harbor#4928` | 2026-12-26 | Competing PR #4932 |
+| `harbor-framework/harbor#4957` | 2026-12-26 | Competing PR #4989 |
+| `harbor-framework/harbor#4983` | 2026-12-26 | Reporter tested a local patch |
+| `harbor-framework/harbor#5003` | 2026-12-26 | Competing PR #5005 |
+| `huggingface/smolagents#2569` | 2026-12-26 | Competing PR #2570 |
+| `huggingface/smolagents#2837` | 2026-12-26 | Competing PR #2914 |
+| `huggingface/smolagents#2847` | 2026-12-26 | Competing PR #2848 |
+| `huggingface/smolagents#3457` | 2026-12-26 | Competing PR #3459 |
+| `huggingface/smolagents#3537` | 2026-12-26 | Competing PR #3542 |
+| `huggingface/smolagents#3548` | 2026-12-26 | Competing PR #3550 |
+| `huggingface/smolagents#3567` | 2026-12-26 | Competing PR #3572 |
+| `huggingface/smolagents#3595` | 2026-12-26 | Competing PR #3597 |
+| `ibm-foundation/assetopsbench#822` | 2026-12-26 | Competing PR #823 |
+| `ibm-foundation/assetopsbench#887` | 2026-12-26 | Competing PR #900 |
+| `langchain4j/langchain4j#7254` | 2026-12-26 | Competing PR #7311 |
+| `langchain4j/langchain4j#7257` | 2026-12-26 | Competing PR #7313 |
+| `langchain4j/langchain4j#7261` | 2026-12-26 | Competing PR #7289 |
+| `langchain4j/langchain4j#7262` | 2026-12-26 | Competing PR #7288 |
+| `langchain4j/langchain4j#7264` | 2026-12-26 | Competing PR #7272 |
+| `langchain4j/langchain4j#7265` | 2026-12-26 | Competing PR #7268 |
+| `langchain4j/langchain4j#7477` | 2026-12-26 | Competing PR #7478 |
+| `langchain4j/langchain4j#7716` | 2026-12-26 | Competing PR #7717 |
+| `langchain4j/langchain4j#7764` | 2026-12-26 | Competing PR #7765 |
+| `langchain4j/langchain4j#7766` | 2026-12-26 | Competing PR #7767 |
+| `langchain4j/langchain4j#7771` | 2026-12-26 | Competing PR #7772 |
+| `langchain4j/langchain4j#7775` | 2026-12-26 | Competing PR #7776 |
+| `mem0ai/mem0#8224` | 2026-12-26 | Competing PR #8227 |
+| `mem0ai/mem0#8331` | 2026-12-26 | Implementation offered or underway |
+| `mem0ai/mem0#8365` | 2026-12-26 | Competing PR #8366 |
+| `mem0ai/mem0#8368` | 2026-12-26 | Competing PR #8369 |
+| `mem0ai/mem0#8401` | 2026-12-26 | Competing PR #8402 |
+| `mem0ai/mem0#8404` | 2026-12-26 | Implementation offered or underway |
+| `microsoft/agent-framework-go#1440` | 2026-12-26 | Competing PR #1441 |
+| `microsoft/agent-framework-go#1442` | 2026-12-26 | Competing PR #1443 |
+| `run-llama/llama_index#23090` | 2026-12-26 | Previously reported |
+| `sierra-research/tau2-bench#372` | 2026-12-26 | Competing PR #413 |
+| `sierra-research/tau2-bench#383` | 2026-12-26 | Competing PR #418 |
+| `sierra-research/tau2-bench#470` | 2026-12-26 | Implementation offered or underway |
+| `sierra-research/tau2-bench#492` | 2026-12-26 | Existing fork implementation |
+| `sierra-research/tau2-bench#576` | 2026-12-26 | Competing PR #600 |
+| `sierra-research/tau2-bench#633` | 2026-12-26 | Competing PR #634 |
+| `sierra-research/tau2-bench#712` | 2026-12-26 | Competing PR #718 |
+| `sierra-research/tau2-bench#839` | 2026-12-26 | Implementation offered or underway |
+| `sierra-research/tau2-bench#854` | 2026-12-26 | Competing PR #859 |
+| `sierra-research/tau2-bench#857` | 2026-12-26 | Competing PR #876 |
+| `sierra-research/tau2-bench#871` | 2026-12-26 | Competing PR #872 |
+| `sierra-research/tau2-bench#879` | 2026-12-26 | Competing PR #880 |
+| `sierra-research/tau2-bench#886` | 2026-12-26 | Competing PR #887 |
+| `sierra-research/tau2-bench#896` | 2026-12-26 | Competing PR #922 |
+| `sierra-research/tau2-bench#898` | 2026-12-26 | Implementation offered or underway |
+| `sierra-research/tau2-bench#900` | 2026-12-26 | Implementation offered or underway |
+| `sierra-research/tau2-bench#924` | 2026-12-26 | Competing PR #919 |
+| `sierra-research/tau2-bench#925` | 2026-12-26 | Competing PR #920 |
+| `sierra-research/tau2-bench#926` | 2026-12-26 | Competing PR #923 |
+| `sierra-research/tau2-bench#932` | 2026-12-26 | Competing PR #929 |
+| `sierra-research/tau2-bench#933` | 2026-12-26 | Competing PR #930 |
+| `sierra-research/tau2-bench#934` | 2026-12-26 | Competing PR #931 |
+| `sierra-research/tau2-bench#936` | 2026-12-26 | Competing PR #938 |
+| `sierra-research/tau2-bench#937` | 2026-12-26 | Competing PR #939 |
+| `stanfordnlp/dspy#10454` | 2026-12-26 | Competing PR #10455 |
+| `stanfordnlp/dspy#10578` | 2026-12-26 | Competing PR #10583 |
+| `stanfordnlp/dspy#10639` | 2026-12-26 | Competing PR #10642 |
+| `stanfordnlp/dspy#10752` | 2026-12-26 | Competing PR #10753 |
+| `stanfordnlp/dspy#10891` | 2026-12-26 | Competing PR #10892 |
+| `stanfordnlp/dspy#10895` | 2026-12-26 | Competing PR #10897 |
+| `stanfordnlp/dspy#10950` | 2026-12-26 | Competing PR #10951 |
+| `stanfordnlp/dspy#10970` | 2026-12-26 | Competing PR #10975 |
+| `stanfordnlp/dspy#10972` | 2026-12-26 | Competing PR #10974 |
+| `stanfordnlp/dspy#11001` | 2026-12-26 | Competing PR #11022 |
+| `stanfordnlp/dspy#11003` | 2026-12-26 | Competing PR #10940 |
+| `stanfordnlp/dspy#11027` | 2026-12-26 | Competing PR #11032 |
+| `stanfordnlp/dspy#11160` | 2026-12-26 | Competing PR #11162 |
+| `stanfordnlp/dspy#11276` | 2026-12-26 | Competing PR #11277 |
+| `strands-agents/harness-sdk#6350` | 2026-12-26 | Implementation offered or underway |
+| `strands-agents/harness-sdk#7404` | 2026-12-26 | Competing PR #7407 |
+| `strands-agents/harness-sdk#7414` | 2026-12-26 | Competing PR #7415 |
+| `strands-agents/harness-sdk#7463` | 2026-12-26 | Competing PR #7464 |
+| `strands-agents/harness-sdk#7514` | 2026-12-26 | Competing PR #7515 |
+| `strands-agents/harness-sdk#7521` | 2026-12-26 | Competing PR #7524 |
+| `strands-agents/harness-sdk#7532` | 2026-12-26 | Implementation offered or underway |
+| `trpc-group/trpc-agent-go#2613` | 2026-12-26 | Competing PR #2614 |
+| `trpc-group/trpc-agent-go#2658` | 2026-12-26 | Competing PR #2659 |
+| `trpc-group/trpc-agent-go#2685` | 2026-12-26 | Competing PR #2689 |
+| `trpc-group/trpc-agent-go#2826` | 2026-12-26 | Competing PR #2827 |
+| `trpc-group/trpc-agent-go#2852` | 2026-12-26 | Competing PR #2851 |
+| `trpc-group/trpc-agent-go#2882` | 2026-12-26 | Competing PR #2883 |
+| `trpc-group/trpc-agent-go#2888` | 2026-12-26 | Competing PR #2889 |
+| `ukgovernmentbeis/inspect_ai#6065` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#6160` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7069` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7075` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7077` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7083` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7084` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7375` | 2026-12-26 | Deferred by maintainers |
+| `ukgovernmentbeis/inspect_ai#7376` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7504` | 2026-12-26 | Local fix and tests ready |
+| `ukgovernmentbeis/inspect_ai#7541` | 2026-12-26 | Competing PR #7540 |
+| `ukgovernmentbeis/inspect_ai#7545` | 2026-12-26 | Competing PR #7567 |
+| `ukgovernmentbeis/inspect_ai#7550` | 2026-12-26 | Competing PR #7556 |
+| `ukgovernmentbeis/inspect_ai#7564` | 2026-12-26 | Competing PR #7582 |
+| `ukgovernmentbeis/inspect_ai#7569` | 2026-12-26 | Tested branch available |
+| `ukgovernmentbeis/inspect_ai#7577` | 2026-12-26 | Competing PR #7589 |
+| `ukgovernmentbeis/inspect_ai#7579` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7583` | 2026-12-26 | Competing PR #7608 |
+| `ukgovernmentbeis/inspect_ai#7584` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7598` | 2026-12-26 | Competing PR #7602 |
+| `ukgovernmentbeis/inspect_ai#7601` | 2026-12-26 | Implementation offered or underway |
+| `ukgovernmentbeis/inspect_ai#7603` | 2026-12-26 | Reporter offered to implement |
+| `ukgovernmentbeis/inspect_ai#7606` | 2026-12-26 | Reporter claimed implementation |
+| `ukgovernmentbeis/inspect_ai#7609` | 2026-12-26 | Competing PR #7616 |
+| `ukgovernmentbeis/inspect_ai#7610` | 2026-12-26 | Competing PR #7617 |
+| `ukgovernmentbeis/inspect_ai#7612` | 2026-12-26 | Competing PR #7618 |
+| `ukgovernmentbeis/inspect_ai#7619` | 2026-12-26 | Reporter offered to implement |
+| `ukgovernmentbeis/inspect_ai#7624` | 2026-12-26 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7625` | 2026-12-26 | Reporter offered to implement |
+| `vrsen/agency-swarm#894` | 2026-12-26 | Competing PR #895 |
