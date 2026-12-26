@@ -4,7 +4,7 @@ Use the parent skill for acceptance, six-month issue coverage, verification, req
 
 ## Start broad and expand
 
-- Load the [shared search history](../history/README.md), public skip list and private checkpoints first. Combine the [repository seeds](repositories.txt) with prior discoveries. Check the entire pool in batches for canonical names, archive status, at least 500 stars and recent outside merges. Verify contribution rules before investigating issues.
+- Resume private checkpoints and combine [repository seeds](repositories.txt) with prior discoveries. Run the [candidate filter](../scripts/filter_candidates.py) on repository and issue batches using a shared [fresh snapshot](../history/README.md#filter-a-batch). Check eligible projects for canonical names, archive status, at least 500 stars and recent outside merges before investigating issues.
 - Discover additional projects every run. Vary GitHub searches across the focus areas, descriptions and topics. Prioritize relevant evaluation projects with active outside participation. Recheck low-yield projects for changes while giving fresh and previously missed projects priority.
 - Keep expanding in the same run when batches yield too few verified opportunities. Stop when the shortlist is met, varied searches produce no distinct eligible projects, or a genuine blocker prevents further progress. Avoid arbitrary time cutoffs.
 - Record public screening and coverage in the shared indexes. Keep detailed test evidence and pending checks private. Resume unfinished pages before repeating completed work.
