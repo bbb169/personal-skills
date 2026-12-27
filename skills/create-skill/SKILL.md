@@ -1,6 +1,6 @@
 ---
 name: create-skill
-description: Use when creating or revising a Codex skill to organize SKILL.md with clear headings and grouped instructions. Extends the built-in skill-creator.
+description: Use when creating or revising a Codex skill to group instructions, choose headings and decide what belongs in references. Extends the built-in skill-creator.
 ---
 
 # Create or revise a skill
@@ -21,6 +21,12 @@ For example, focusing the email field belongs under **Sign in to the portal**. A
 - **Merge** steps, related conditions and fallbacks that belong to the same operation. Keep rules that answer the same question together.
 
 Within a section, use numbered lists for sequential steps and bullets for alternatives.
+
+## Split a large section
+
+- Keep frequently used instructions in `SKILL.md`.
+- Move lengthy, scenario-specific instructions into `references/`.
+- Link each reference at the decision point and specify when to read it.
 
 ## Check the headings alone
 
