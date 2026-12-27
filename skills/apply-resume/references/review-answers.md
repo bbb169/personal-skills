@@ -1,9 +1,5 @@
 # Review answers and complete missing fields
 
-## For prefilled fields, verify answers against confirmed information
-
-Check the attached résumé, contact details, dropdowns and screening answers. Verify current work authorization and future sponsorship separately. Correct errors only when the intended answer is known.
-
 ## For blank fields with known answers, complete them and check follow-ups
 
 Use relevant résumé experience for written answers and respect length limits. After each selection, check for newly required questions.
