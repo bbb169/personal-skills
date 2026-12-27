@@ -731,3 +731,116 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `ukgovernmentbeis/inspect_ai#7624` | 2026-12-26 | Implementation claimed |
 | `ukgovernmentbeis/inspect_ai#7625` | 2026-12-26 | Reporter offered to implement |
 | `vrsen/agency-swarm#894` | 2026-12-26 | Competing PR #895 |
+| `agno-agi/agno#11093` | 2026-12-27 | Overlapping PR |
+| `agno-agi/agno#11225` | 2026-12-27 | Overlapping PR |
+| `agno-agi/agno#11528` | 2026-12-27 | Overlapping PR |
+| `agno-agi/agno#11634` | 2026-12-27 | Overlapping PR #11643 |
+| `agno-agi/agno#11826` | 2026-12-27 | Overlapping PR |
+| `agno-agi/agno#11858` | 2026-12-27 | Overlapping PR |
+| `agno-agi/agno#12634` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3480` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3528` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3581` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3654` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3777` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3834` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3898` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3905` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3920` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3944` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#3992` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4060` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4095` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4096` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4105` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4126` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4178` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4180` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4246` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4255` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4287` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4327` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4331` | 2026-12-27 | Overlapping PR |
+| `confident-ai/deepeval#4374` | 2026-12-27 | Reporter patch |
+| `confident-ai/deepeval#4399` | 2026-12-27 | Overlapping PR |
+| `deepset-ai/haystack#12617` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#12625` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#12646` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#12994` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#13312` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#13579` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#13659` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#14140` | 2026-12-27 | Reporter patch |
+| `deepset-ai/haystack#14262` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#14290` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#14328` | 2026-12-27 | Handled internally |
+| `deepset-ai/haystack#14348` | 2026-12-27 | Overlapping PR |
+| `deepset-ai/haystack#14458` | 2026-12-27 | Reporter patch |
+| `deepset-ai/haystack#14473` | 2026-12-27 | Reporter patch |
+| `deepset-ai/haystack#14474` | 2026-12-27 | Reporter patch |
+| `deepset-ai/haystack#14484` | 2026-12-27 | Reporter patch |
+| `feyninc/chonkie#691` | 2026-12-27 | Reporter patch |
+| `feyninc/chonkie#692` | 2026-12-27 | Reporter patch |
+| `feyninc/chonkie#694` | 2026-12-27 | Implementation offered or underway |
+| `feyninc/chonkie#698` | 2026-12-27 | Implementation offered or underway |
+| `memorilabs/memori#614` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#637` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#639` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#640` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#644` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#645` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#646` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#647` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#653` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#654` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#655` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#656` | 2026-12-27 | Reporter offered to implement |
+| `memorilabs/memori#676` | 2026-12-27 | Overlapping PR #677 |
+| `microsoft/waza#1206` | 2026-12-27 | Implementation offered or underway |
+| `microsoft/waza#1467` | 2026-12-27 | Overlapping PR |
+| `microsoft/waza#1468` | 2026-12-27 | Overlapping PR |
+| `microsoft/waza#1472` | 2026-12-27 | Overlapping PR |
+| `microsoft/waza#1500` | 2026-12-27 | Overlapping PR |
+| `microsoft/waza#1642` | 2026-12-27 | Overlapping PR |
+| `microsoft/waza#1674` | 2026-12-27 | Fixed upstream |
+| `microsoft/waza#1688` | 2026-12-27 | Overlapping PR |
+| `nvidia-nemo/gym#6366` | 2026-12-27 | Implementation offered or underway |
+| `nvidia-nemo/gym#6399` | 2026-12-27 | Overlapping PR #6621 |
+| `nvidia-nemo/gym#6985` | 2026-12-27 | Overlapping PR #7034 |
+| `nvidia-nemo/gym#7105` | 2026-12-27 | Overlapping PR #7822 |
+| `nvidia-nemo/gym#7172` | 2026-12-27 | Overlapping PR #6037 |
+| `nvidia-nemo/gym#7209` | 2026-12-27 | Overlapping PR #7232 |
+| `nvidia-nemo/gym#7732` | 2026-12-27 | Implementation offered or underway |
+| `oceanbase/powercontext#3094` | 2026-12-27 | Implementation offered or underway |
+| `oceanbase/powercontext#3495` | 2026-12-27 | Implementation offered or underway |
+| `qdrant/fastembed#1038` | 2026-12-27 | Overlapping PR |
+| `qdrant/fastembed#1041` | 2026-12-27 | Overlapping PR |
+| `qdrant/fastembed#1055` | 2026-12-27 | Overlapping PR |
+| `qdrant/fastembed#796` | 2026-12-27 | Overlapping PR |
+| `qdrant/fastembed#877` | 2026-12-27 | Overlapping PR |
+| `qdrant/fastembed#886` | 2026-12-27 | Overlapping PR |
+| `sierra-research/tau2-bench#713` | 2026-12-27 | Overlapping PR #718 |
+| `sierra-research/tau2-bench#714` | 2026-12-27 | Overlapping PR #718 |
+| `sierra-research/tau2-bench#715` | 2026-12-27 | Overlapping PR #718 |
+| `sierra-research/tau2-bench#716` | 2026-12-27 | Overlapping PR #718 |
+| `sierra-research/tau2-bench#728` | 2026-12-27 | Overlapping PR #780 |
+| `sierra-research/tau2-bench#840` | 2026-12-27 | Overlapping PR #842 |
+| `sierra-research/tau2-bench#868` | 2026-12-27 | Overlapping PR #869 |
+| `sierra-research/tau2-bench#906` | 2026-12-27 | Overlapping PR #909 |
+| `sierra-research/tau2-bench#907` | 2026-12-27 | Overlapping PR #910 |
+| `sierra-research/tau2-bench#908` | 2026-12-27 | Overlapping PR #928 |
+| `sierra-research/tau2-bench#952` | 2026-12-27 | Overlapping PR #571 |
+| `stanfordnlp/dspy#10672` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10693` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10739` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10741` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10750` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10754` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10756` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10867` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10873` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10876` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10884` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#10908` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#11191` | 2026-12-27 | Overlapping PR |
+| `stanfordnlp/dspy#11192` | 2026-12-27 | Overlapping PR |

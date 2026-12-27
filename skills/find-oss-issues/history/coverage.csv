@@ -951,3 +951,38 @@ date,repository,activity,results,coverage
 2026-12-26,agno-agi/agno,local tests,,offline CPU
 2026-12-26,sierra-research/tau2-bench,local tests,,offline CPU
 2026-12-26,nvidia-nemo/gym,local tests,,offline CPU
+2026-12-27,memorilabs/memori,repository screen,,selected recent merges
+2026-12-27,memorilabs/memori,issue search,18,six months; selected candidates
+2026-12-27,zhudotexe/kani,repository screen,,selected recent merges
+2026-12-27,zhudotexe/kani,issue search,0,six months; selected candidates
+2026-12-27,hinthornw/trustcall,repository screen,,selected recent merges
+2026-12-27,doobidoo/mcp-memory-service,repository screen,,selected recent merges
+2026-12-27,doobidoo/mcp-memory-service,issue search,1,six months; selected candidates
+2026-12-27,nvidia-nemo/gym,repository screen,,selected recent merges
+2026-12-27,nvidia-nemo/gym,issue search,526,six months; selected candidates
+2026-12-27,oceanbase/powercontext,repository screen,,selected recent merges
+2026-12-27,oceanbase/powercontext,issue search,68,six months; selected candidates
+2026-12-27,sierra-research/tau2-bench,repository screen,,selected recent merges
+2026-12-27,sierra-research/tau2-bench,issue search,160,six months; selected candidates
+2026-12-27,kayba-ai/agentic-context-engine,repository screen,,selected recent merges
+2026-12-27,kayba-ai/agentic-context-engine,issue search,1,six months; selected candidates
+2026-12-27,deepset-ai/haystack,repository screen,,selected recent merges
+2026-12-27,deepset-ai/haystack,issue search,38,six months; selected candidates
+2026-12-27,stanfordnlp/dspy,repository screen,,selected recent merges
+2026-12-27,stanfordnlp/dspy,issue search,143,six months; selected candidates
+2026-12-27,microsoft/waza,repository screen,,selected recent merges
+2026-12-27,microsoft/waza,issue search,177,six months; selected candidates
+2026-12-27,agno-agi/agno,repository screen,,selected recent merges
+2026-12-27,agno-agi/agno,issue search,826,six months; selected candidates
+2026-12-27,qdrant/fastembed,repository screen,,selected recent merges
+2026-12-27,qdrant/fastembed,issue search,21,six months; selected candidates
+2026-12-27,confident-ai/deepeval,repository screen,,selected recent merges
+2026-12-27,confident-ai/deepeval,issue search,221,six months; selected candidates
+2026-12-27,feyninc/chonkie,repository screen,,selected recent merges
+2026-12-27,feyninc/chonkie,issue search,5,six months; selected candidates
+2026-12-27,ukgovernmentbeis/inspect_ai,repository screen,,selected recent merges
+2026-12-27,agno-agi/agno,local tests,,offline CPU
+2026-12-27,ukgovernmentbeis/inspect_ai,local tests,,offline CPU
+2026-12-27,oceanbase/powercontext,local tests,,offline CPU
+2026-12-27,microsoft/waza,local tests,,offline CPU
+2026-12-27,sierra-research/tau2-bench,local tests,,offline CPU

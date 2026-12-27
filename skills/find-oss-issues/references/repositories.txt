@@ -168,3 +168,8 @@ dapr/dapr-agents
 alibaba/skill-up
 VRSEN/agency-swarm
 run-llama/llama_index
+MemoriLabs/Memori
+zhudotexe/kani
+doobidoo/mcp-memory-service
+oceanbase/powercontext
+kayba-ai/agentic-context-engine
