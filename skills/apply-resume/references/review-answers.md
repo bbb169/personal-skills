@@ -10,7 +10,9 @@ Check memory for the user’s latest résumé and confirmed answers. Cross-check
 
 Accept the employer’s stated working conditions, including relocation, onsite work, travel and shifts. For other preferences, infer from the user’s hobbies and interests and choose the best match for the role. Never guess facts, qualifications, eligibility or voluntary disclosures.
 
-## When an email code is required, use Gmail only if authorized
+## When an email code is required, use Gmail
+
+If Gmail access is missing or expired, try to connect or reconnect the correct account and retry. If sign-in or consent requires the user, follow the next section.
 
 Match the recipient, site and latest request. Enter the code only in the originating form and omit it from reports.
 
