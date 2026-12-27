@@ -6,11 +6,11 @@ description: Fill online job applications from a résumé and verified applicant
 
 # Apply with a résumé
 
+**Before each application, carefully reread this skill. Follow the steps in order. When a condition is met, read the corresponding section thoroughly before acting. Do not investigate the application in advance.**
+
 ## 1. Identify the application and sign in if needed
 
 Use the requested links or open Chrome tabs. Track each employer, role and posting URL. Skip confirmed submissions.
-
-Process one application at a time. Never switch tabs until Simplify has stopped. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
 
 ### When the portal requires sign-in, try Chrome Autofill first
 
@@ -23,6 +23,8 @@ Process one application at a time. Never switch tabs until Simplify has stopped.
 Confirm the prompt belongs to Chrome and matches the current application site and account. Click **Save** in that prompt.
 
 ## 2. Start or resume Simplify Autofill
+
+Process one application at a time. Never switch tabs until Simplify has stopped. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
 
 ### On a new form, click Simplify Autofill first
 
