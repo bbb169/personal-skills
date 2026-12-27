@@ -80,6 +80,8 @@ Read the [form review checklist](references/review-answers.md) before reviewing 
 
 Check for submission confirmation first. If the action failed, refresh the employer’s application page, sign in if needed, repeat steps 2–4 and retry the failed action before moving on.
 
-### After submission, verify the outcome
+### After submission
 
 Check the portal or an authorized confirmation email. Record **submitted** only with confirmation evidence. Otherwise, report **submission unconfirmed**. Never resubmit solely because of a timeout.
+
+Process all open job tabs nonstop. After each submission or blocker, immediately continue to the next application until the entire queue is processed.
