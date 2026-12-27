@@ -1,3 +1,3 @@
 interface:
   display_name: "Edit Resume"
-  short_description: "Revise an engineering resume and check the final PDF"
+  short_description: "Edit my resume with qiaomu-campus-resume"
