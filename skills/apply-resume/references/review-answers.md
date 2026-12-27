@@ -8,9 +8,11 @@ Check the attached résumé, contact details, dropdowns and screening answers. V
 
 Use relevant résumé experience for written answers and respect length limits. After each selection, check for newly required questions.
 
-## If personal details are uncertain, flag them and continue elsewhere
+## If details are missing, check memory and saved information first
 
-Leave unknown facts, unconfirmed relocation preferences and unanswered voluntary disclosures open. Flag unsupported autofilled answers. Complete independent fields and group unresolved questions by role.
+Check memory for the user’s latest résumé and confirmed answers. Cross-check the attached résumé, saved profile and Chrome Autofill before marking the application blocked.
+
+Accept the employer’s stated working conditions, including relocation, onsite work, travel and shifts. For other preferences, infer from the user’s hobbies and interests and choose the best match for the role. Never guess facts, qualifications, eligibility or voluntary disclosures.
 
 ## When an email code is required, use Gmail only if authorized
 
@@ -18,4 +20,4 @@ Match the recipient, site and latest request. Enter the code only in the origina
 
 ## If verification requires the user, preserve the page
 
-Leave the challenge open and identify the required action. Continue with other requested applications where possible.
+Leave the challenge open and record the required action.

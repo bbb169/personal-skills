@@ -28,7 +28,7 @@ Confirm the prompt belongs to Chrome and matches the current application site an
 
 ## 2. Start or resume Simplify Autofill
 
-Process one application at a time. Never switch tabs until Simplify has stopped. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
+Never switch tabs while Simplify is running. Once it stops, stay on the application until submission is confirmed or a blocker remains after the checks and retries in steps 4–5. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
 
 ### On a new form, click Simplify Autofill first
 
@@ -72,13 +72,13 @@ Read the [form review checklist](references/review-answers.md) before reviewing 
 
 ### Before submission, check readiness and authorization
 
-- If required information or verification is missing, mark the application **blocked** and record what is missing. Resolve any unsupported answers before submitting.
+- Resolve unsupported answers before submitting. Mark the application **blocked** only after exhausting applicable checks and retries. Record what remains unresolved.
 - If the form is complete and the request is fill-only or approval is pending, mark it **ready for review** and stop.
 - If authorized to submit, confirm the role, résumé, required answers and any required approval. Check for validation errors, then submit once.
 
-### If the employer’s application session expires or Submit fails, refresh and retry
+### If the employer’s session expires, the form freezes or Submit fails, refresh and retry
 
-Refresh the application page, sign in again if needed, restore missing answers and retry. Check for successful submission before retrying to avoid duplicates.
+Check for submission confirmation first. If the action failed, refresh the employer’s application page, sign in if needed, repeat steps 2–4 and retry the failed action before moving on.
 
 ### After submission, verify the outcome
 
