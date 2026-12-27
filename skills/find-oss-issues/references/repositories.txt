@@ -173,3 +173,7 @@ zhudotexe/kani
 doobidoo/mcp-memory-service
 oceanbase/powercontext
 kayba-ai/agentic-context-engine
+omnigent-ai/omnigent
+bubbuild/bub
+aden-hive/hive
+rllm-org/rllm

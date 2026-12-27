@@ -986,3 +986,44 @@ date,repository,activity,results,coverage
 2026-12-27,oceanbase/powercontext,local tests,,offline CPU
 2026-12-27,microsoft/waza,local tests,,offline CPU
 2026-12-27,sierra-research/tau2-bench,local tests,,offline CPU
+2026-12-28,tiger-ai-lab/clawbench,repository screen,,selected recent merges
+2026-12-28,tiger-ai-lab/clawbench,issue search,102,six months; selected candidates
+2026-12-28,omnigent-ai/omnigent,repository screen,,selected recent merges
+2026-12-28,omnigent-ai/omnigent,issue search,6,six months; selected candidates
+2026-12-28,ibm-foundation/assetopsbench,repository screen,,selected recent merges
+2026-12-28,ibm-foundation/assetopsbench,issue search,139,six months; selected candidates
+2026-12-28,bubbuild/bub,repository screen,,selected recent merges
+2026-12-28,bubbuild/bub,issue search,7,six months; selected candidates
+2026-12-28,aden-hive/hive,repository screen,,selected recent merges
+2026-12-28,aden-hive/hive,issue search,86,six months; selected candidates
+2026-12-28,eleutherai/lm-evaluation-harness,repository screen,,selected recent merges
+2026-12-28,eleutherai/lm-evaluation-harness,issue search,181,six months; selected candidates
+2026-12-28,theagentcompany/theagentcompany,repository screen,,selected recent merges
+2026-12-28,comet-ml/opik,repository screen,,selected recent merges
+2026-12-28,comet-ml/opik,issue search,82,six months; selected candidates
+2026-12-28,upsonic/upsonic,repository screen,,selected recent merges
+2026-12-28,sierra-research/tau2-bench,repository screen,,selected recent merges
+2026-12-28,sierra-research/tau2-bench,issue search,160,six months; selected candidates
+2026-12-28,rllm-org/rllm,repository screen,,selected recent merges
+2026-12-28,rllm-org/rllm,issue search,23,six months; selected candidates
+2026-12-28,promptfoo/promptfoo,repository screen,,selected recent merges
+2026-12-28,promptfoo/promptfoo,issue search,132,six months; selected candidates
+2026-12-28,microsoft/semantic-kernel,repository screen,,selected recent merges
+2026-12-28,microsoft/semantic-kernel,issue search,122,six months; selected candidates
+2026-12-28,microsoft/waza,repository screen,,selected recent merges
+2026-12-28,microsoft/waza,issue search,177,six months; selected candidates
+2026-12-28,microsoft/agent-lightning,repository screen,,selected recent merges
+2026-12-28,microsoft/agent-lightning,issue search,29,six months; selected candidates
+2026-12-28,nvidia/skillevaluator,repository screen,,selected recent merges
+2026-12-28,nvidia/skillevaluator,issue search,24,six months; selected candidates
+2026-12-28,arize-ai/phoenix,repository screen,,selected recent merges
+2026-12-28,arize-ai/phoenix,issue search,482,six months; selected candidates
+2026-12-28,modelscope/evalscope,repository screen,,selected recent merges
+2026-12-28,modelscope/evalscope,issue search,26,six months; selected candidates
+2026-12-28,stanfordnlp/dspy,repository screen,,selected recent merges
+2026-12-28,gepa-ai/gepa,repository screen,,selected recent merges
+2026-12-28,vibrantlabsai/ragas,repository screen,,selected recent merges
+2026-12-28,gepa-ai/gepa,local tests,,offline CPU
+2026-12-28,vibrantlabsai/ragas,local tests,,offline CPU
+2026-12-28,nvidia/skillevaluator,local tests,,offline CPU
+2026-12-28,sierra-research/tau2-bench,local tests,,offline CPU

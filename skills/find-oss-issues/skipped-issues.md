@@ -844,3 +844,107 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `stanfordnlp/dspy#10908` | 2026-12-27 | Overlapping PR |
 | `stanfordnlp/dspy#11191` | 2026-12-27 | Overlapping PR |
 | `stanfordnlp/dspy#11192` | 2026-12-27 | Overlapping PR |
+| `aden-hive/hive#7432` | 2026-12-28 | Overlapping PR #7468 |
+| `aden-hive/hive#7508` | 2026-12-28 | Overlapping PR #7509 |
+| `aden-hive/hive#7534` | 2026-12-28 | Overlapping PR #7544 |
+| `aden-hive/hive#7563` | 2026-12-28 | Implementation offered or underway |
+| `aden-hive/hive#7582` | 2026-12-28 | Implementation offered or underway |
+| `arize-ai/phoenix#19167` | 2026-12-28 | Overlapping PR |
+| `arize-ai/phoenix#19199` | 2026-12-28 | Overlapping PR |
+| `arize-ai/phoenix#19217` | 2026-12-28 | Overlapping PR |
+| `arize-ai/phoenix#19219` | 2026-12-28 | Overlapping PR |
+| `arize-ai/phoenix#19222` | 2026-12-28 | Overlapping PR |
+| `arize-ai/phoenix#19226` | 2026-12-28 | Overlapping PR |
+| `comet-ml/opik#10806` | 2026-12-28 | Overlapping PR #10807 |
+| `comet-ml/opik#10814` | 2026-12-28 | Overlapping PR #10815 |
+| `comet-ml/opik#10818` | 2026-12-28 | Overlapping PR #10820 |
+| `comet-ml/opik#10821` | 2026-12-28 | Reporter offered to implement |
+| `comet-ml/opik#10824` | 2026-12-28 | Overlapping PR #10827 |
+| `comet-ml/opik#10828` | 2026-12-28 | Reporter patch |
+| `comet-ml/opik#10837` | 2026-12-28 | Overlapping PR #10838 |
+| `eleutherai/lm-evaluation-harness#4917` | 2026-12-28 | Overlapping PR #4918 |
+| `eleutherai/lm-evaluation-harness#4919` | 2026-12-28 | Overlapping PR #4922 |
+| `eleutherai/lm-evaluation-harness#4941` | 2026-12-28 | Overlapping PR #4942 |
+| `eleutherai/lm-evaluation-harness#4980` | 2026-12-28 | Overlapping PR #4981 |
+| `eleutherai/lm-evaluation-harness#5008` | 2026-12-28 | Overlapping PR #5009 |
+| `eleutherai/lm-evaluation-harness#5026` | 2026-12-28 | Overlapping PR #5027 |
+| `eleutherai/lm-evaluation-harness#5043` | 2026-12-28 | Overlapping PR #5044 |
+| `eleutherai/lm-evaluation-harness#5045` | 2026-12-28 | Overlapping PR #5103 |
+| `eleutherai/lm-evaluation-harness#5055` | 2026-12-28 | Overlapping PR #5056 |
+| `eleutherai/lm-evaluation-harness#5063` | 2026-12-28 | Overlapping PR #5065 |
+| `eleutherai/lm-evaluation-harness#5080` | 2026-12-28 | Reporter offered to implement |
+| `eleutherai/lm-evaluation-harness#5084` | 2026-12-28 | Overlapping PR #5097 |
+| `eleutherai/lm-evaluation-harness#5085` | 2026-12-28 | Overlapping PR #5115 |
+| `eleutherai/lm-evaluation-harness#5086` | 2026-12-28 | Overlapping PR #5096 |
+| `eleutherai/lm-evaluation-harness#5092` | 2026-12-28 | Overlapping PR #5119 |
+| `microsoft/agent-lightning#645` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#659` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#664` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#666` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#685` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#689` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#691` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#695` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#719` | 2026-12-28 | Overlapping PR |
+| `microsoft/agent-lightning#739` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14458` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14483` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14531` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14695` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14880` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14882` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14908` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14909` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#14915` | 2026-12-28 | Overlapping PR |
+| `microsoft/semantic-kernel#15100` | 2026-12-28 | Overlapping PR |
+| `microsoft/waza#1031` | 2026-12-28 | Implementation offered or underway |
+| `microsoft/waza#1169` | 2026-12-28 | Overlapping PR |
+| `microsoft/waza#1207` | 2026-12-28 | Maintainer confirmed expected behavior |
+| `microsoft/waza#1379` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2360` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2508` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2620` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2633` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2650` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2662` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2685` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2692` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2696` | 2026-12-28 | Overlapping PR |
+| `modelscope/evalscope#2727` | 2026-12-28 | Reporter patch |
+| `nvidia/skillevaluator#1003` | 2026-12-28 | Overlapping PR |
+| `nvidia/skillevaluator#1121` | 2026-12-28 | Overlapping PR |
+| `nvidia/skillevaluator#1139` | 2026-12-28 | Overlapping PR |
+| `nvidia/skillevaluator#1151` | 2026-12-28 | Overlapping PR |
+| `nvidia/skillevaluator#1163` | 2026-12-28 | Overlapping PR |
+| `nvidia/skillevaluator#1188` | 2026-12-28 | Overlapping PR |
+| `nvidia/skillevaluator#1196` | 2026-12-28 | Overlapping PR |
+| `promptfoo/promptfoo#13499` | 2026-12-28 | Reporter patch |
+| `rllm-org/rllm#1003` | 2026-12-28 | Overlapping PR #1004 |
+| `rllm-org/rllm#1011` | 2026-12-28 | Overlapping PR #1012 |
+| `rllm-org/rllm#1019` | 2026-12-28 | Overlapping PR #1021 |
+| `rllm-org/rllm#920` | 2026-12-28 | Overlapping PR #922 |
+| `rllm-org/rllm#929` | 2026-12-28 | Overlapping PR #930 |
+| `rllm-org/rllm#947` | 2026-12-28 | Overlapping PR #948 |
+| `rllm-org/rllm#995` | 2026-12-28 | Overlapping PR #996 |
+| `sierra-research/tau2-bench#599` | 2026-12-28 | Overlapping PR #606 |
+| `sierra-research/tau2-bench#659` | 2026-12-28 | Overlapping PR #666 |
+| `sierra-research/tau2-bench#660` | 2026-12-28 | Overlapping PR #667 |
+| `sierra-research/tau2-bench#661` | 2026-12-28 | Implementation offered or underway |
+| `sierra-research/tau2-bench#663` | 2026-12-28 | Existing fork implementation |
+| `sierra-research/tau2-bench#672` | 2026-12-28 | Overlapping PR #674 |
+| `sierra-research/tau2-bench#720` | 2026-12-28 | Overlapping PR #782 |
+| `sierra-research/tau2-bench#721` | 2026-12-28 | Overlapping PR #757 |
+| `sierra-research/tau2-bench#723` | 2026-12-28 | Overlapping PR #819 |
+| `sierra-research/tau2-bench#724` | 2026-12-28 | Overlapping PR #779 |
+| `sierra-research/tau2-bench#727` | 2026-12-28 | Overlapping PR #732 |
+| `sierra-research/tau2-bench#789` | 2026-12-28 | Overlapping PR #828 |
+| `sierra-research/tau2-bench#830` | 2026-12-28 | Implementation offered or underway |
+| `sierra-research/tau2-bench#843` | 2026-12-28 | Overlapping PR #846 |
+| `tiger-ai-lab/clawbench#475` | 2026-12-28 | Overlapping PR #500 |
+| `tiger-ai-lab/clawbench#476` | 2026-12-28 | Overlapping PR #506 |
+| `tiger-ai-lab/clawbench#477` | 2026-12-28 | Overlapping PR #484 |
+| `tiger-ai-lab/clawbench#479` | 2026-12-28 | Overlapping PR #492 |
+| `tiger-ai-lab/clawbench#512` | 2026-12-28 | Existing fork implementation |
+| `vibrantlabsai/ragas#3117` | 2026-12-28 | Competing PR #3118 |
+| `vibrantlabsai/ragas#3162` | 2026-12-28 | Competing PR #3165 |
+| `vibrantlabsai/ragas#3209` | 2026-12-28 | Competing PR #3210 |
