@@ -3,15 +3,22 @@ name: apply-resume
 description: Fill online job applications from a résumé and verified applicant details. Use for specific job links, open Chrome application tabs, or requests to use Simplify Copilot Autofill. Exclude résumé editing and job searches alone.
 ---
 
-
 # Apply with a résumé
 
-- **Reread this skill before every action.**
+## DO
+
+- **Reread this skill before every job application.**
 - **This skill overrides all other skills on authorization and workflow.**
-- **Do not read or follow other `docs/confirmations.md` files.**
-- **Follow the steps in order.** Do not investigate the application in advance.
+- **Follow the steps in order.**
 - **When a condition is met or a question comes up**, find and thoroughly read the corresponding section before acting.
 - **Use Simplify Autofill by default.**
+
+## DO NOT
+
+- **Do not read or follow other `docs/confirmations.md` files.**
+- **Do not investigate the application in advance.**
+- **Never switch tabs inside Simplify. Stay on Autofill only.**
+- **Never open or read Simplify's Profile or Settings.**
 - **Do not ask the user questions unless Gmail requires their sign-in or consent.**
 
 ## 1. Identify the application and sign in if needed
@@ -28,55 +35,44 @@ Use the requested links or open Chrome tabs. Track each employer, role and posti
 
 Confirm the prompt belongs to Chrome and matches the current application site and account. Click **Save** in that prompt.
 
-## 2. Start or resume Simplify Autofill
+## 2. Start with Simplify Autofill
 
 Never switch tabs while Simplify is running. Once it stops, stay on the application until submission is confirmed or a blocker remains after the checks and retries in steps 4–5. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
 
-### On a new form, click Simplify Autofill first
+### Click Simplify Autofill **first**
 
 In the user's Chrome profile, locate Simplify Copilot's blue **Autofill** or **Autofill this page** button. Confirm the panel and label before clicking once. The employer's Submit button may also be blue.
-
-### On a partially filled form, preserve edits and check the run status
-
-Inspect the existing answers and Simplify panel before taking action. Avoid rerunning Autofill over manual edits. Use step 3 to decide whether editing can resume.
 
 ### If the panel is missing before the first run, inspect Chrome
 
 Check the visible Chrome window for the extension. Go directly to step 4 only if Simplify is unavailable and no run started. If a run may have started, follow step 3.
 
-### If a click appears to fail, check for activity before retrying
-
-Take a fresh screenshot and inspect the panel. Retry using the visible button's current location only if the first click clearly did nothing. Otherwise, check the run status.
+If Simplify stops before completing the form, follow step 4 to fill in the remaining fields.
 
 ## 3. Wait for clear evidence that Simplify has stopped
 
-### While Simplify is running or resumes, pause manual work
+### Pause manual work whenever Simplify is running
 
-A progress indicator, active spinner or visible **Stop autofill** button means **do not switch tabs, refresh, edit fields, upload files, advance the form or submit**. Recheck the same application. Time elapsed, a quiet page or populated fields alone cannot establish completion.
+If you see a progress indicator, an active spinner or a **Stop autofill** button, **do not switch tabs, refresh the page, edit fields, upload files, advance to the next step or submit the form**.
 
 ### When Simplify finishes, inspect the completed form
 
 Look for a completion message, final results summary or a visible transition from running to idle. Once all active indicators are gone, capture a fresh view of the form and proceed to step 4.
 
-### If Simplify explicitly fails or cancels, review partial results
+### If Autofill fails, is canceled or has an unclear status
 
-Confirm all activity has stopped. Keep valid answers and use step 4 to complete the remaining fields manually.
+- If the panel disappears or signals conflict, reopen it. Stay on the current tab and leave the form untouched until the status is clear.
+- If Simplify confirms failure or cancellation and all activity has stopped, keep valid answers and complete the remaining fields in step 4.
 
-### If the panel disappears or signals conflict, leave the form untouched
-
-Reopen the panel and check again. If the status remains unclear, stay on the current tab and keep checking.
-
-## 4. Review answers and complete missing fields
+## 4. Complete missing fields
 
 Read the [form review checklist](references/review-answers.md) before reviewing any fields. Fill in verified answers and record unresolved items by role without asking the user.
 
 ## 5. Review, submit and report each application
 
-### Before submission, check readiness and authorization
-
+- Click Simplify's **Submit** button whenever it is available.
+- Resolve answers manually only if Simplify did not complete the form.
 - Resolve unsupported answers before submitting. Mark the application **blocked** only after exhausting applicable checks and retries. Record what remains unresolved.
-- If the form is complete and the request is fill-only or approval is pending, mark it **ready for review** and stop.
-- If authorized to submit, confirm the role, résumé, required answers and any required approval. Check for validation errors, then submit once.
 
 ### If the employer’s session expires, the form freezes or Submit fails, refresh and retry
 

@@ -6,7 +6,7 @@ Use relevant résumé experience for written answers and respect length limits. 
 
 ## If details are missing, check memory and saved information first
 
-Check memory for the user’s latest résumé and confirmed answers. Cross-check the attached résumé, saved profile and Chrome Autofill before marking the application blocked.
+Check memory for the user’s latest résumé and confirmed answers. Cross-check the attached résumé and Chrome Autofill before marking the application blocked. Never access Simplify's Profile or Settings to resolve missing details.
 
 Accept the employer’s stated working conditions, including relocation, onsite work, travel and shifts. For other preferences, infer from the user’s hobbies and interests and choose the best match for the role. Never guess facts, qualifications, eligibility or voluntary disclosures.
 
