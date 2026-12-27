@@ -12,7 +12,7 @@ Accept the employer’s stated working conditions, including relocation, onsite 
 
 ## When an email code is required, use Gmail
 
-If Gmail access is missing or expired, try to connect or reconnect the correct account and retry. If sign-in or consent requires the user, follow the next section.
+If Gmail access is missing or expired, try to connect or reconnect the correct account and retry. If Gmail still requires the user to sign in or grant access, ask them to complete that step, then retry.
 
 Match the recipient, site and latest request. Enter the code only in the originating form and omit it from reports.
 

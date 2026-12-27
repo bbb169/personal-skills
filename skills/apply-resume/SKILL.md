@@ -10,7 +10,7 @@ description: Fill online job applications from a résumé and verified applicant
 - **Follow the steps in order.** Do not investigate the application in advance.
 - **When a condition is met or a question comes up**, find and thoroughly read the corresponding section before acting.
 - **Use Simplify Autofill by default.**
-- **Do not ask the user any questions.**
+- **Do not ask the user questions unless Gmail requires their sign-in or consent.**
 
 ## 1. Identify the application and sign in if needed
 
