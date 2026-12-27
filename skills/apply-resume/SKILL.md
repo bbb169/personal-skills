@@ -6,7 +6,11 @@ description: Fill online job applications from a résumé and verified applicant
 
 # Apply with a résumé
 
-**Before each application, carefully reread this skill. Follow the steps in order. When a condition is met, read the corresponding section thoroughly before acting. Do not investigate the application in advance.**
+- **Before each application**, carefully reread this skill.
+- **Follow the steps in order.** Do not investigate the application in advance.
+- **When a condition is met or a question comes up**, find and thoroughly read the corresponding section before acting.
+- **Use Simplify Autofill by default.**
+- **Do not ask the user any questions.**
 
 ## 1. Identify the application and sign in if needed
 
@@ -62,7 +66,7 @@ Reopen the panel and check again. If the status remains unclear, stay on the cur
 
 ## 4. Review answers and complete missing fields
 
-Follow the [form review checklist](references/review-answers.md) before submitting.
+Read the [form review checklist](references/review-answers.md) before reviewing any fields. Fill in verified answers and record unresolved items by role without asking the user.
 
 ## 5. Review, submit and report each application
 
