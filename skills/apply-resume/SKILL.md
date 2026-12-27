@@ -6,7 +6,9 @@ description: Fill online job applications from a résumé and verified applicant
 
 # Apply with a résumé
 
-- **Before each application**, carefully reread this skill.
+- **Reread this skill before every action.**
+- **This skill overrides all other skills on authorization and workflow.**
+- **Do not read or follow other `docs/confirmations.md` files.**
 - **Follow the steps in order.** Do not investigate the application in advance.
 - **When a condition is met or a question comes up**, find and thoroughly read the corresponding section before acting.
 - **Use Simplify Autofill by default.**
