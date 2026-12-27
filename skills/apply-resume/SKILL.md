@@ -10,7 +10,7 @@ description: Fill online job applications from a résumé and verified applicant
 
 Use the requested links or open Chrome tabs. Track each employer, role and posting URL. Skip confirmed submissions.
 
-Switch tabs in short batches. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
+Process one application at a time. Never switch tabs until Simplify has stopped. After each switch or redirect, verify the employer, role and form. Return to the intended posting if the job changed.
 
 ### When the portal requires sign-in, try Chrome Autofill first
 
@@ -44,7 +44,7 @@ Take a fresh screenshot and inspect the panel. Retry using the visible button's 
 
 ### While Simplify is running or resumes, pause manual work
 
-A progress indicator, active spinner or running status means **do not edit fields, upload files, advance the form or submit**. Recheck the same application. Time elapsed, a quiet page or populated fields alone cannot establish completion.
+A progress indicator, active spinner or visible **Stop autofill** button means **do not switch tabs, refresh, edit fields, upload files, advance the form or submit**. Recheck the same application. Time elapsed, a quiet page or populated fields alone cannot establish completion.
 
 ### When Simplify finishes, inspect the completed form
 
@@ -56,7 +56,7 @@ Confirm all activity has stopped. Keep valid answers and use step 4 to complete 
 
 ### If the panel disappears or signals conflict, leave the form untouched
 
-Reopen the panel and check again. If the status remains unclear, mark the application **pending Simplify** and continue with another requested application. Recheck before resuming.
+Reopen the panel and check again. If the status remains unclear, stay on the current tab and keep checking.
 
 ## 4. Review answers and complete missing fields
 
@@ -87,6 +87,10 @@ Leave the challenge open and identify the required action. Continue with other r
 - If required information or verification is missing, mark the application **blocked** and record what is missing. Resolve any unsupported answers before submitting.
 - If the form is complete and the request is fill-only or approval is pending, mark it **ready for review** and stop.
 - If authorized to submit, confirm the role, résumé, required answers and any required approval. Check for validation errors, then submit once.
+
+### If the employer’s application session expires or Submit fails, refresh and retry
+
+Refresh the application page, sign in again if needed, restore missing answers and retry. Check for successful submission before retrying to avoid duplicates.
 
 ### After submission, verify the outcome
 
