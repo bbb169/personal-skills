@@ -45,7 +45,7 @@ In the user's Chrome profile, locate Simplify Copilot's blue **Autofill** or **A
 
 ### If the panel is missing before the first run, inspect Chrome
 
-Check the visible Chrome window for the extension. Go directly to step 4 only if Simplify is unavailable and no run started. If a run may have started, follow step 3.
+Check the visible Chrome window for the extension. Skip this tab if Simplify is unsupported or Autofill cannot start. If a run may have started, follow step 3.
 
 If Simplify stops before completing the form, follow step 4 to fill in the remaining fields.
 
@@ -81,5 +81,7 @@ Check for submission confirmation first. If the action failed, refresh the emplo
 ### After submission
 
 Check the portal or an authorized confirmation email. Record **submitted** only with confirmation evidence. Otherwise, report **submission unconfirmed**. Never resubmit solely because of a timeout.
+
+Close the current tab after confirmed submission.
 
 Process all open job tabs nonstop. After each submission or blocker, immediately continue to the next application until the entire queue is processed.
