@@ -1,0 +1,7 @@
+{
+  "allowedDirectories": [],
+  "checkoutSearchRoots": [],
+  "ignoredExtensions": [".md", ".yaml", ".yml", ".json"],
+  "codexPath": "codex",
+  "gitPath": "/usr/bin/git"
+}
