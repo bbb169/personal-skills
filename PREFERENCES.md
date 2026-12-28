@@ -18,7 +18,7 @@ Apply these defaults where relevant. Current instructions and repository guidanc
 - Preserve my staging area and stashes. Stage or stash changes only when I explicitly request that operation. Avoid autostash as well.
 - Add concise comments where complex logic needs its intent, rules or edge cases explained. When it helps explain the change, identify reused and new logic.
 - When merging branches, resolve straightforward conflicts. Ask me when resolving a conflict requires choosing between competing behaviors.
-- To install or verify automatic review hooks, use [`$prove-it-review`](skills/prove-it-review/SKILL.md).
+- To install, update or verify automatic review hooks, use [`$install-review-hook`](skills/install-review-hook/SKILL.md).
 - After changing code, use [`$open-review`](skills/open-review/SKILL.md) when the panel is available, unless I ask to skip it.
 - When I ask for an overall diff in VS Code, open one native Changes tab in my current workspace window. Compare the base before the first requested commit with the final revision. Pass all files to `vscode.changes` in a single call as `[resourceUri, originalUri, modifiedUri]` triples. Use read-only snapshots for committed revisions. Verify the target workspace, active tab and file count. If a temporary extension is needed, scope it to that workspace and remove it after verification.
 - When moving transformation logic, preserve the live data source and refresh behavior. Check the source of the displayed values as well as the rendered result.

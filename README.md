@@ -12,8 +12,7 @@
 | [Diagnose from evidence](skills/diagnose-from-evidence/SKILL.md) | Reconcile conflicting observations and choose a useful verification step. |
 | [Open review](skills/open-review/SKILL.md) | Open the native Codex review panel for the intended changes. |
 | [Responsive review](skills/responsive-review/SKILL.md) | Independently review a UI against its design at multiple widths. |
-| [Install automatic review hooks](skills/prove-it-review/SKILL.md) | Set up and verify one independent review when any file reaches the change threshold. |
-| [Install-review-hook alias](skills/install-review-hook/SKILL.md) | Use `$install-review-hook` to run the shared `$prove-it-review` setup and verification workflow. |
+| [Install automatic review hooks](skills/install-review-hook/SKILL.md) | Set up and verify one independent review when any file reaches the change threshold. |
 | [Check architecture diagrams](skills/check-architecture-diagrams/SKILL.md) | Trace a request and check call direction, ownership and consistency across diagrams. |
 | [Sync memory to global](skills/sync-memory-to-global/SKILL.md) | Search recent chats and publish safe preferences and original skills. |
 

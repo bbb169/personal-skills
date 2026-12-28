@@ -1,0 +1,6 @@
+interface:
+  display_name: "Install Review Hook"
+  short_description: "Install and verify automatic Codex review hooks"
+  default_prompt: "Use $install-review-hook to verify my automatic review hooks and same-chat follow-up settings."
+policy:
+  allow_implicit_invocation: false
