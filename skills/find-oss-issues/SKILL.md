@@ -73,7 +73,7 @@ Exclude confirmed matches from new findings and record them in the skip list. If
 
 ### Check ownership and availability
 
-Read the full issue, comments and timeline. Exclude assigned, rejected, deferred, intentional or claimed work. Look for tested local patches, fork drafts and offers to implement in the issue body even when the comment count is zero. Check other repositories mentioned in the thread for the actual implementation and competing work. Exclude reporter offers to implement, even conditional ones. Keep ambiguous ownership out of the verified list.
+Read the full issue, comments and timeline. Exclude issues unless a repository maintainer or reviewer has commented on the issue or explicitly accepted it. Exclude assigned, rejected, deferred, intentional or claimed work. Look for tested local patches, fork drafts and offers to implement in the issue body even when the comment count is zero. Check other repositories mentioned in the thread for the actual implementation and competing work. Exclude reporter offers to implement, even conditional ones. Keep ambiguous ownership out of the verified list.
 
 ### Check competing PRs
 
