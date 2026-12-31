@@ -53,7 +53,7 @@ For repository-only questions, stop here.
 
 Rank projects by direct relevance, recent outside fixes and stars. Compare outside merge counts, shares and distinct contributors over comparable periods. State sample sizes and flag uncertain affiliations.
 
-Aim for five or more verified options. If a batch falls short, search fresh relevant repositories in the same run. Explain any remaining shortfall. Never pad results with claimed or unrelated work.
+Keep searching until at least five distinct open issues pass all checks, including the final availability recheck.
 
 ### For existing issues, search the full six-month window
 
@@ -113,3 +113,4 @@ Keep private exclusions, personal information, notes and checkpoints local. Sepa
 - [ ] Previously excluded or presented candidates appear only on explicit rechecks.
 - [ ] Issues are still open, unclaimed and free of competing PRs.
 - [ ] Changes are still needed upstream and can be verified locally.
+- [ ] For broad searches, at least five distinct issues pass all checks.
