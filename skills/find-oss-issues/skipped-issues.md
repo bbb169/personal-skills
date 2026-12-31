@@ -948,3 +948,8 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `vibrantlabsai/ragas#3117` | 2026-12-28 | Competing PR #3118 |
 | `vibrantlabsai/ragas#3162` | 2026-12-28 | Competing PR #3165 |
 | `vibrantlabsai/ragas#3209` | 2026-12-28 | Competing PR #3210 |
+| `mirabase/mirabase#425` | 2026-12-31 | Assigned |
+| `mirabase/mirabase#422` | 2026-12-31 | Closed |
+| `mirabase/mirabase#421` | 2026-12-31 | Assigned |
+| `mirabase/mirabase#419` | 2026-12-31 | Closed |
+| `mirabase/mirabase#225` | 2026-12-31 | Closed |
