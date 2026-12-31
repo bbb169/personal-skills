@@ -1000,3 +1000,47 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `darkrishabh/agent-skills-eval#49` | 2026-12-31 | Implementation claimed in thread |
 | `darkrishabh/agent-skills-eval#50` | 2026-12-31 | Implementation claimed in thread |
 | `evolvinglmms-lab/lmms-eval#1993` | 2026-12-31 | Reporter opened PR #1994 |
+| `mlflow/mlflow#29543` | 2026-12-31 | Reporter offered implementation |
+| `mlflow/mlflow#29539` | 2026-12-31 | Reporter offered implementation |
+| `mlflow/mlflow#24453` | 2026-12-31 | Reporter offered implementation |
+| `mlflow/mlflow#24224` | 2026-12-31 | Reporter offered implementation |
+| `mlflow/mlflow#27805` | 2026-12-31 | Reporter offered implementation |
+| `goodnight000/api-anything#313` | 2026-12-31 | Maintainer granted a contributor claim |
+| `opencoworkai/open-codesign#569` | 2026-12-31 | Implementation claimed in thread |
+| `twigpine/zero#1173` | 2026-12-31 | Reporter offered implementation |
+| `twigpine/zero#1207` | 2026-12-31 | Maintainer deferred work |
+| `samanhappy/mcphub#1927` | 2026-12-31 | Competing PR #1978 |
+| `mem0ai/mem0#6003` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6036` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6113` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6168` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6183` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6203` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6241` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6243` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6260` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6264` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6362` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6448` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6550` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6560` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6563` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6657` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6708` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6915` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6920` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6925` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6972` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#6991` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#7068` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#7229` | 2026-12-31 | Overlapping PR |
+| `mem0ai/mem0#7346` | 2026-12-31 | Overlapping PR |
+| `arize-ai/phoenix#17064` | 2026-12-31 | Implementation offered in thread |
+| `arize-ai/phoenix#15183` | 2026-12-31 | Implementation offered in thread |
+| `strands-agents/harness-sdk#5671` | 2026-12-31 | Contributor has a tested prototype |
+| `deepset-ai/haystack#11836` | 2026-12-31 | Maintainer requested a pause |
+| `lumen-labs/brainapi2#240` | 2026-12-31 | Claim confirmed by maintainer |
+| `lumen-labs/brainapi2#241` | 2026-12-31 | Claim confirmed by maintainer |
+| `lumen-labs/brainapi2#236` | 2026-12-31 | Claim confirmed by maintainer |
+| `lumen-labs/brainapi2#230` | 2026-12-31 | Overlapping PR #247 |
+| `lumen-labs/brainapi2#211` | 2026-12-31 | All slots claimed or merged |

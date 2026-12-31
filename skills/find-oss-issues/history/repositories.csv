@@ -11,17 +11,17 @@ ag2ai/ag2,2026-12-17,2026-12-31,5160,Fork merge found,3914,43,14
 agentjido/jido,2026-12-31,2026-12-31,1958,Merge unconfirmed,,0,0
 agentogami/agentogami,2026-12-14,2026-12-22,8,Below 500 stars,,4,0
 agentrail-co/software-factory,2026-12-14,2026-12-22,139,Below 500 stars,,2,0
-agentscope-ai/agentscope,2026-12-14,2026-12-26,38047,Fork merge found,4868,177,13
+agentscope-ai/agentscope,2026-12-14,2026-12-31,38190,Fork merge found,4962,206,13
 agentscope-ai/openjudge,2026-12-22,2026-12-22,1168,Fork merge found,301,2,1
 agentscope-ai/qwenpaw,2026-12-19,2026-12-22,38657,Merge unconfirmed,,0,0
-agentscope-ai/reme,2026-12-15,2026-12-26,3961,Fork merge found,891,25,4
+agentscope-ai/reme,2026-12-15,2026-12-31,3978,Fork merge found,888,27,4
 agentskillspro/blogus,2026-12-14,2026-12-22,2,Below 500 stars,,1,0
 agentskillspro/kungfu-registry,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 agentskillspro/serum-registry,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 agentskillspro/skillterm-registry,2026-12-14,2026-12-22,0,Below 500 stars,,5,0
 agentworkforce/relay,2026-12-31,2026-12-31,1233,Fork merge found,2625,91,0
 agno-agi/agentos,2026-12-19,2026-12-19,,Unresolved,,0,0
-agno-agi/agno,2026-12-14,2026-12-27,43632,Fork merge found,10485,833,22
+agno-agi/agno,2026-12-14,2026-12-31,43664,Fork merge found,7671,861,22
 agnogad/ohmyrust,2026-12-14,2026-12-22,579,Fork merge found,90,1,0
 ahvnavs/vask,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 ai-timon/timon,2026-12-31,2026-12-31,1086,Fork merge found,1208,232,0
@@ -31,11 +31,13 @@ alibaba/skill-up,2026-12-26,2026-12-26,1599,Fork merge found,530,26,1
 alphacrack/devtoli,2026-12-14,2026-12-22,5,Below 500 stars,,1,0
 andriishramko/shramko-analog-fpv-link,2026-12-14,2026-12-22,34,Below 500 stars,,1,0
 andriishramko/shramko-goggles-link-mobile,2026-12-14,2026-12-22,1,Below 500 stars,,2,0
+ankitgoelcmu/agent-recovery-bench,2026-12-31,2026-12-31,2,Below 500 stars,275,0,0
 antoinezambelli/forge,2026-12-22,2026-12-22,2285,Fork merge found,183,0,0
 apache/burr,2026-12-21,2026-12-22,2619,Fork merge found,936,8,2
 apurbapokharel/seamless-ai-anywhere,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 archestra-ai/archestra,2026-12-31,2026-12-31,4515,Merge unconfirmed,,0,0
-arize-ai/phoenix,2026-12-14,2026-12-28,12828,Fork merge found,18832,485,7
+arize-ai/openinference,2026-12-31,2026-12-31,1387,Fork merge found,4072,0,0
+arize-ai/phoenix,2026-12-14,2026-12-31,12901,Fork merge found,18630,503,9
 arxdeus/xcross,2026-12-14,2026-12-22,279,Below 500 stars,,1,0
 aryamansi17/synthetic-consumer-research,2026-12-14,2026-12-22,18,Below 500 stars,,1,0
 asayman/ainegmcp,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
@@ -43,7 +45,7 @@ ashlesh-t/cognirepo,2026-12-14,2026-12-22,17,Below 500 stars,,2,0
 asymptote-labs/agent-beacon,2026-12-14,2026-12-22,4546,Fork merge found,1888,6,0
 awslabs/cli-agent-orchestrator,2026-12-31,2026-12-31,2076,Fork merge found,2218,107,3
 benchflow-ai/skillsbench,2026-12-19,2026-12-22,1980,Merge unconfirmed,,0,0
-berriai/litellm,2026-12-19,2026-12-22,65505,Fork merge found,60262,0,0
+berriai/litellm,2026-12-19,2026-12-31,66470,Fork merge found,53823,0,0
 bhogesararam23/aporia-engine,2026-12-14,2026-12-22,2,Below 500 stars,,1,0
 bitcloud-ai/bittune,2026-12-31,2026-12-31,699,Merge unconfirmed,,0,0
 bobwithhuman/withhuman-core,2026-12-14,2026-12-22,21,Below 500 stars,,3,0
@@ -51,7 +53,7 @@ brainintelli/biosignal-guided-llm-reinforcement-learning,2026-12-31,2026-12-31,1
 browser-use/browser-use,2026-12-21,2026-12-22,124101,Fork merge found,6659,0,0
 bubbuild/bub,2026-12-28,2026-12-28,1709,Fork merge found,473,7,0
 bytedance/deer-flow,2026-12-15,2026-12-22,86696,Fork merge found,9607,113,14
-camel-ai/camel,2026-12-15,2026-12-26,18166,Fork merge found,4630,168,17
+camel-ai/camel,2026-12-15,2026-12-31,18175,Fork merge found,4642,175,17
 camel-ai/oasis,2026-12-21,2026-12-22,5554,Merge unconfirmed,,0,0
 canblmz1/prefix-safe-json,2026-12-14,2026-12-22,2,Below 500 stars,,2,0
 capgym/cap-x,2026-12-31,2026-12-31,989,Fork merge found,26,6,0
@@ -60,21 +62,22 @@ chroma-core/chroma,2026-12-19,2026-12-22,29928,Merge unconfirmed,,0,0
 claw-eval/claw-eval,2026-12-22,2026-12-22,980,Merge unconfirmed,,0,0
 cletus-mccoy/tropilla,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 cloudwego/eino,2026-12-14,2026-12-22,13927,Merge unconfirmed,,29,15
-comet-ml/opik,2026-12-14,2026-12-28,23732,Fork merge found,10331,90,21
+comet-ml/opik,2026-12-14,2026-12-31,23749,Fork merge found,10848,116,21
 comet-ml/opik-openclaw,2026-12-21,2026-12-22,725,Merge unconfirmed,,0,0
-confident-ai/deepeval,2026-12-15,2026-12-27,20506,Fork merge found,3869,244,37
+conductor-oss/conductor,2026-12-31,2026-12-31,32623,Fork merge found,2088,0,0
+confident-ai/deepeval,2026-12-15,2026-12-31,20565,Fork merge found,3877,267,37
 continuedev/continue,2026-12-19,2026-12-22,36718,Merge unconfirmed,,0,0
 controlisai/recall-mcp-gateway,2026-12-14,2026-12-22,6,Below 500 stars,,2,0
 cortexkit/magic-context,2026-12-31,2026-12-31,2756,Fork merge found,1236,50,0
-crewaiinc/crewai,2026-12-14,2026-12-22,62131,Fork merge found,10271,26,1
+crewaiinc/crewai,2026-12-14,2026-12-31,62433,Fork merge found,9262,734,1
 cvs-health/uqlm,2026-12-31,2026-12-31,1222,Merge unconfirmed,,0,0
 cygnux-labs/tracekit,2026-12-14,2026-12-22,1010,Fork merge found,1444,5,0
-dapr/dapr-agents,2026-12-26,2026-12-26,788,Fork merge found,1015,10,4
+dapr/dapr-agents,2026-12-26,2026-12-31,791,Fork merge found,1007,22,4
 darkrishabh/agent-skills-eval,2026-12-31,2026-12-31,835,Fork merge found,60,3,2
 dataelement/bisheng,2026-12-21,2026-12-22,12685,Merge unconfirmed,,0,0
 datascienceuibk/rankify,2026-12-22,2026-12-22,685,Fork merge found,152,0,0
 davmunrey/anti-slop-index,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
-deepset-ai/haystack,2026-12-14,2026-12-27,27333,Fork merge found,14374,47,27
+deepset-ai/haystack,2026-12-14,2026-12-31,27354,Fork merge found,14483,53,28
 demondamon/agenticx,2026-12-31,2026-12-31,1567,Fork merge found,596,0,0
 dipankar/imagine-cli,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 docailab/xrag,2026-12-22,2026-12-22,612,Merge unconfirmed,,0,0
@@ -85,15 +88,15 @@ droidrun/mobilerun,2026-12-22,2026-12-22,10451,Merge unconfirmed,,0,0
 duckjaiii/hk-rules-mcp,2026-12-14,2026-12-22,0,Below 500 stars,,2,0
 earakely-scale/openagentswarm,2026-12-14,2026-12-22,13,Below 500 stars,,1,0
 ege-arhan/agent-forge,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
-eleutherai/lm-evaluation-harness,2026-12-14,2026-12-28,14760,Fork merge found,4675,187,108
+eleutherai/lm-evaluation-harness,2026-12-14,2026-12-31,14793,Fork merge found,3865,192,108
 embeddedllm/jamaibase,2026-12-22,2026-12-22,1102,Merge unconfirmed,,0,0
 erkamyaman/safe-anything,2026-12-14,2026-12-22,1337,Fork merge found,693,1,0
 erkamyaman/sleepytoken,2026-12-14,2026-12-22,2491,Fork merge found,603,1,0
 esploro-group/bondfoundry,2026-12-14,2026-12-22,0,Below 500 stars,,2,0
 esploro-group/closegate,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 etisamhaq/montlify,2026-12-14,2026-12-22,1,Below 500 stars,,3,0
-evalstate/fast-agent,2026-12-19,2026-12-26,4020,Fork merge found,1235,22,0
-evermind-ai/everos,2026-12-20,2026-12-22,14131,Fork merge found,810,18,0
+evalstate/fast-agent,2026-12-19,2026-12-31,4023,Fork merge found,1229,22,0
+evermind-ai/everos,2026-12-20,2026-12-31,14246,Fork merge found,892,38,0
 evermind-ai/skillcorpus,2026-12-22,2026-12-22,722,Merge unconfirmed,,0,0
 evolvinglmms-lab/lmms-eval,2026-12-31,2026-12-31,4543,Fork merge found,2047,31,3
 facebookresearch/meta-agents-research-environments,2026-12-21,2026-12-22,602,Fork merge found,121,3,1
@@ -109,22 +112,24 @@ future-agi/future-agi,2026-12-19,2026-12-22,3780,Merge unconfirmed,,0,0
 future-agi/trajectdb,2026-12-31,2026-12-31,529,Merge unconfirmed,,0,0
 gepa-ai/gepa,2026-12-20,2026-12-28,8018,Fork merge found,542,25,9
 getstream/agents,2026-12-22,2026-12-22,8255,Merge unconfirmed,,0,0
-getzep/graphiti,2026-12-14,2026-12-22,33748,Merge unconfirmed,,3,3
+getzep/graphiti,2026-12-14,2026-12-31,34081,Fork merge found,2391,190,3
 giskard-ai/giskard-oss,2026-12-20,2026-12-22,6022,Fork merge found,3013,0,0
 githarold/beeherd,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
+goodnight000/api-anything,2026-12-31,2026-12-31,4824,Fork merge found,426,5,1
 goodput-dev/ultrallm,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
-google-gemini/gemini-cli,2026-12-19,2026-12-22,110177,Fork merge found,30978,0,0
+google-gemini/gemini-cli,2026-12-19,2026-12-31,110485,Fork merge found,31126,0,0
 google-research/android_world,2026-12-31,2026-12-31,1068,Merge unconfirmed,,0,0
-google/adk-go,2026-12-14,2026-12-22,9114,Fork merge found,3088,41,7
-google/adk-java,2026-12-19,2026-12-22,1828,Fork merge found,2067,0,0
-google/adk-js,2026-12-19,2026-12-22,1540,Fork merge found,1448,13,0
-google/adk-python,2026-12-19,2026-12-22,22783,Merge unconfirmed,,0,0
+google/adk-go,2026-12-14,2026-12-31,9152,Fork merge found,3271,179,7
+google/adk-java,2026-12-19,2026-12-31,1842,Fork merge found,1961,1,0
+google/adk-js,2026-12-19,2026-12-31,1595,Fork merge found,1448,15,0
+google/adk-python,2026-12-19,2026-12-31,22905,Merge unconfirmed,,0,0
 google/agents-cli,2026-12-19,2026-12-26,6645,Merge unconfirmed,,0,0
 google/ax,2026-12-19,2026-12-22,15397,Merge unconfirmed,,0,0
-googleapis/mcp-toolbox,2026-12-19,2026-12-22,17324,Fork merge found,4827,5,0
+googleapis/mcp-toolbox,2026-12-19,2026-12-31,17402,Fork merge found,4600,11,0
+googleapis/python-aiplatform,2026-12-31,2026-12-31,916,Merge unconfirmed,,0,0
 gradiated/grad,2026-12-22,2026-12-22,1585,Fork merge found,287,3,0
 graphify-labs/graphify,2026-12-21,2026-12-22,163771,Fork merge found,6157,0,0
-harbor-framework/harbor,2026-12-14,2026-12-26,8428,Fork merge found,4660,367,61
+harbor-framework/harbor,2026-12-14,2026-12-31,8550,Fork merge found,5110,393,61
 harbor-framework/terminal-bench-science,2026-12-31,2026-12-31,1090,Fork merge found,3247,4,0
 harveyai/harvey-labs,2026-12-20,2026-12-22,1776,Fork merge found,244,0,0
 helicone/helicone,2026-12-21,2026-12-22,6324,Merge unconfirmed,,0,0
@@ -141,12 +146,14 @@ howiehwong/trustllm,2026-12-31,2026-12-31,641,Merge unconfirmed,,0,0
 huggingface/funes,2026-12-31,2026-12-31,1882,Fork merge found,319,6,0
 huggingface/repo2rlenv,2026-12-22,2026-12-22,901,Fork merge found,325,8,2
 huggingface/smolagents,2026-12-15,2026-12-31,31070,Fork merge found,3495,335,16
-huggingface/transformers,2026-12-19,2026-12-22,170137,Fork merge found,52127,0,0
+huggingface/transformers,2026-12-19,2026-12-31,170557,Fork merge found,50659,0,0
 huggingface/trl,2026-12-19,2026-12-22,20061,Fork merge found,9120,0,0
+humanbound/humanbound,2026-12-31,2026-12-31,334,Below 500 stars,234,0,0
 iaduartec/project-bridge-oss,2026-12-14,2026-12-22,2,Below 500 stars,,2,0
-ibm-foundation/assetopsbench,2026-12-20,2026-12-28,2654,Fork merge found,695,140,2
-ibm/mcp-context-forge,2026-12-22,2026-12-22,5054,Fork merge found,7825,0,0
+ibm-foundation/assetopsbench,2026-12-20,2026-12-31,2665,Merge unconfirmed,,140,2
+ibm/mcp-context-forge,2026-12-22,2026-12-31,5110,Fork merge found,7825,540,0
 illiastrelia/heedcheck,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
+infinitary-labs/infinitary-apps,2026-12-31,2026-12-31,2189,Fork merge found,3479,1504,0
 internlm/wildclawbench,2026-12-31,2026-12-31,541,Merge unconfirmed,,0,0
 james-adaptintel/proved-rules,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
 jesuskfc/mergemill,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
@@ -168,41 +175,51 @@ kubestellar/console-marketplace,2026-12-14,2026-12-22,3,Below 500 stars,,1,0
 labring/fastgpt,2026-12-31,2026-12-31,30262,Fork merge found,8796,21,0
 langchain-ai/agentevals,2026-12-19,2026-12-22,777,Merge unconfirmed,,0,0
 langchain-ai/deepagents,2026-12-19,2026-12-26,32258,Merge unconfirmed,,66,6
-langchain-ai/langchain,2026-12-19,2026-12-22,151078,Merge unconfirmed,,0,0
+langchain-ai/langchain,2026-12-19,2026-12-31,151396,Merge unconfirmed,,0,0
+langchain-ai/langchain-azure,2026-12-31,2026-12-31,146,Below 500 stars,1541,0,0
 langchain-ai/langchain-mcp-adapters,2026-12-19,2026-12-22,3636,Archived,,0,0
-langchain-ai/langchainjs,2026-12-19,2026-12-22,18404,Fork merge found,12576,20,0
-langchain-ai/langgraph,2026-12-14,2026-12-26,46823,Merge unconfirmed,,53,25
+langchain-ai/langchainjs,2026-12-19,2026-12-31,18413,Fork merge found,12166,191,0
+langchain-ai/langgraph,2026-12-14,2026-12-31,47065,Merge unconfirmed,,53,25
 langchain-ai/langgraphjs,2026-12-19,2026-12-22,3477,Merge unconfirmed,,10,0
-langchain4j/langchain4j,2026-12-14,2026-12-26,13568,Fork merge found,7677,250,19
-langfuse/langfuse,2026-12-19,2026-12-22,38916,Fork merge found,22689,0,0
+langchain-ai/langsmith-sdk,2026-12-31,2026-12-31,1088,Archived,,0,0
+langchain4j/langchain4j,2026-12-14,2026-12-31,13583,Fork merge found,7902,311,19
+langfuse/langfuse,2026-12-19,2026-12-31,39263,Fork merge found,22626,5,0
 langgenius/dify,2026-12-19,2026-12-22,163528,Fork merge found,48389,0,0
 langroid/langroid,2026-12-19,2026-12-22,4159,Merge unconfirmed,,0,0
 langwatch/langwatch,2026-12-21,2026-12-22,5094,Merge unconfirmed,,0,0
 latitude-dev/latitude-llm,2026-12-21,2026-12-22,4779,Merge unconfirmed,,0,0
+letta-ai/letta,2026-12-31,2026-12-31,25877,Merge unconfirmed,,0,0
 letta-ai/letta-code,2026-12-15,2026-12-22,4056,Merge unconfirmed,,12,0
 lightning-ai/torchmetrics,2026-12-14,2026-12-22,2493,Fork merge found,3522,2,1
 liliang-cn/cortexdb,2026-12-31,2026-12-31,562,Fork merge found,352,1,0
+livekit/agents,2026-12-31,2026-12-31,16144,Fork merge found,8778,0,0
+livekit/agents-js,2026-12-31,2026-12-31,998,Fork merge found,3307,0,0
 llm-as-a-verifier/llm-as-a-verifier,2026-12-31,2026-12-31,3398,Merge unconfirmed,,0,0
+llm4s/llm4s,2026-12-31,2026-12-31,302,Below 500 stars,4579,0,0
+llmware-ai/llmware,2026-12-31,2026-12-31,14825,Fork merge found,1326,0,0
 lmnr-ai/lmnr,2026-12-20,2026-12-22,3580,Merge unconfirmed,,0,0
+lmstudio-ai/lmstudio-python,2026-12-31,2026-12-31,899,Merge unconfirmed,,0,0
 local-llm-net/clowd,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 looplj/axonhub,2026-12-21,2026-12-22,5564,Fork merge found,3238,0,0
+lovellai-dev/odyssey,2026-12-31,2026-12-31,16,Below 500 stars,,0,0
+lumen-labs/brainapi2,2026-12-31,2026-12-31,566,Fork merge found,249,28,5
 martinfrancois/seizurecheck,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 mastercoin-msc/mastercoin-core,2026-12-14,2026-12-22,3,Below 500 stars,,1,0
-mastra-ai/mastra,2026-12-14,2026-12-26,30385,Merge unconfirmed,,100,0
+mastra-ai/mastra,2026-12-14,2026-12-31,30445,Merge unconfirmed,,100,0
 mathborgess/ai-security-wiki,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
 maximhq/bifrost,2026-12-21,2026-12-22,10605,Merge unconfirmed,,0,0
 meeshh/purr,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
-mem0ai/mem0,2026-12-14,2026-12-26,71003,Fork merge found,8333,710,14
+mem0ai/mem0,2026-12-14,2026-12-31,71221,Fork merge found,8333,732,39
 memorilabs/memori,2026-12-27,2026-12-27,19110,Fork merge found,588,18,13
-mempalace/mempalace,2026-12-14,2026-12-22,61075,Fork merge found,3131,88,10
-memtensor/memos,2026-12-19,2026-12-22,12681,Fork merge found,2763,0,0
+mempalace/mempalace,2026-12-14,2026-12-31,61221,Fork merge found,3226,146,10
+memtensor/memos,2026-12-19,2026-12-31,12737,Merge unconfirmed,,0,0
 memvid/memvid,2026-12-19,2026-12-22,17465,Merge unconfirmed,,0,0
-microsoft/agent-framework,2026-12-14,2026-12-22,452,Below 500 stars,,40,3
-microsoft/agent-framework-go,2026-12-22,2026-12-26,731,Fork merge found,1483,11,2
+microsoft/agent-framework,2026-12-14,2026-12-31,568,Merge unconfirmed,,40,3
+microsoft/agent-framework-go,2026-12-22,2026-12-31,737,Fork merge found,1483,16,2
 microsoft/agent-lightning,2026-12-15,2026-12-28,19346,Fork merge found,682,29,10
 microsoft/autogen,2026-12-19,2026-12-22,62042,Archived,,0,0
 microsoft/prompty,2026-12-31,2026-12-31,1293,Fork merge found,584,8,0
-microsoft/semantic-kernel,2026-12-17,2026-12-28,28918,Fork merge found,14870,122,13
+microsoft/semantic-kernel,2026-12-17,2026-12-31,28925,Fork merge found,13410,133,13
 microsoft/skillopt,2026-12-22,2026-12-22,20227,Fork merge found,538,23,4
 microsoft/textworld,2026-12-21,2026-12-22,1480,Merge unconfirmed,,0,0
 microsoft/waza,2026-12-19,2026-12-31,1572,Fork merge found,1403,205,16
@@ -210,12 +227,12 @@ migoxlab/dingo,2026-12-22,2026-12-22,772,Fork merge found,566,0,0
 mike840609/knowledge-hub,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 mindscale-noah/mindmemos,2026-12-31,2026-12-31,907,Merge unconfirmed,,0,0
 mirabase/mirabase,2026-12-22,2026-12-31,2190,Fork merge found,538,51,5
-mlflow/mlflow,2026-12-19,2026-12-22,29365,Fork merge found,29298,84,0
+mlflow/mlflow,2026-12-19,2026-12-31,30919,Fork merge found,29672,133,5
 mnfst/llm-gateway,2026-12-21,2026-12-22,7718,Fork merge found,3210,0,0
-modelcontextprotocol/go-sdk,2026-12-14,2026-12-22,5495,Fork merge found,1612,5,2
+modelcontextprotocol/go-sdk,2026-12-14,2026-12-31,5534,Fork merge found,1665,28,2
 modelcontextprotocol/python-sdk,2026-12-14,2026-12-22,25216,Merge unconfirmed,,11,1
 modelcontextprotocol/servers,2026-12-19,2026-12-22,93076,Merge unconfirmed,,0,0
-modelcontextprotocol/typescript-sdk,2026-12-14,2026-12-22,13959,Fork merge found,2492,19,1
+modelcontextprotocol/typescript-sdk,2026-12-14,2026-12-31,14034,Fork merge found,3404,189,1
 modelengine-group/nexent,2026-12-31,2026-12-31,6497,Merge unconfirmed,,0,0
 modelscope/evalscope,2026-12-22,2026-12-28,3867,Fork merge found,2624,26,10
 mohamedaminehamdi/agents-wrapped,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
@@ -225,14 +242,14 @@ nastaso/cloudcertprep,2026-12-14,2026-12-22,306,Below 500 stars,,1,0
 nautacloud/nautacode,2026-12-14,2026-12-22,0,Below 500 stars,,5,0
 neo4j-labs/agent-memory,2026-12-26,2026-12-26,630,Merge unconfirmed,,0,0
 neul-labs/fast-litellm,2026-12-14,2026-12-22,48,Below 500 stars,,1,0
-nevamind-ai/memu,2026-12-19,2026-12-22,14682,Fork merge found,874,0,0
+nevamind-ai/memu,2026-12-19,2026-12-31,14701,Fork merge found,980,51,0
 nishanth-kj/web-utils,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
 nofly-org/agent,2026-12-14,2026-12-22,9,Below 500 stars,,7,0
 nousresearch/hermes-agent-self-evolution,2026-12-20,2026-12-22,6056,Fork merge found,510,0,0
 nutstore/eo2weave,2026-12-14,2026-12-22,19,Below 500 stars,,2,0
 nvidia-nemo/gym,2026-12-19,2026-12-27,1457,Fork merge found,6922,538,7
 nvidia/nemo-agent-toolkit,2026-12-19,2026-12-22,2725,Archived,,0,0
-nvidia/skillevaluator,2026-12-19,2026-12-28,5173,Fork merge found,1174,25,7
+nvidia/skillevaluator,2026-12-19,2026-12-31,5262,Fork merge found,1229,30,7
 oceanbase/powercontext,2026-12-27,2026-12-27,2962,Fork merge found,3205,68,2
 olamide226/avar,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
 ollama/ollama,2026-12-14,2026-12-22,191030,Fork merge found,20248,1,1
@@ -241,13 +258,15 @@ ollama/ollama-python,2026-12-19,2026-12-22,10835,Merge unconfirmed,,0,0
 omnigent-ai/omnigent,2026-12-28,2026-12-28,11952,Fork merge found,19137,6,0
 open-compass/opencompass,2026-12-21,2026-12-22,7710,Fork merge found,2621,5,1
 open-glassbeetle/glassbeetle,2026-12-14,2026-12-22,4,Below 500 stars,,37,0
+open-telemetry/opentelemetry-python-contrib,2026-12-31,2026-12-31,1134,Fork merge found,5321,0,0
 open-webui/pipelines,2026-12-19,2026-12-22,2441,Archived,,0,0
 openai/codex,2026-12-19,2026-12-22,139605,Merge unconfirmed,,0,0
-openai/evals,2026-12-19,2026-12-22,19984,Merge unconfirmed,,0,0
+openai/evals,2026-12-19,2026-12-31,20044,Merge unconfirmed,,0,0
 openai/mle-bench,2026-12-31,2026-12-31,1832,Merge unconfirmed,,0,0
-openai/openai-agents-js,2026-12-19,2026-12-22,4145,Merge unconfirmed,,0,0
-openai/openai-agents-python,2026-12-14,2026-12-31,31712,Merge unconfirmed,,14,3
+openai/openai-agents-js,2026-12-19,2026-12-31,4185,Merge unconfirmed,,0,0
+openai/openai-agents-python,2026-12-14,2026-12-31,31713,Merge unconfirmed,,14,3
 openbmb/ultrarag,2026-12-19,2026-12-22,5776,Merge unconfirmed,,0,0
+opencoworkai/open-codesign,2026-12-31,2026-12-31,8538,Fork merge found,606,24,1
 openhands/openhands,2026-12-15,2026-12-22,96096,Fork merge found,20610,232,1
 openlit/openlit,2026-12-19,2026-12-22,3176,Fork merge found,2029,84,0
 opensandbox-group/opensandbox,2026-12-19,2026-12-22,18564,Fork merge found,3719,3,0
@@ -257,11 +276,11 @@ pablodt00/filevet,2026-12-14,2026-12-22,1,Below 500 stars,,1,0
 plastic-labs/honcho,2026-12-20,2026-12-22,8585,Merge unconfirmed,,0,0
 projectbluefin/documentation,2026-12-14,2026-12-22,27,Below 500 stars,,1,0
 projectmorrow/cordon,2026-12-14,2026-12-22,4,Below 500 stars,,1,0
-promptfoo/promptfoo,2026-12-14,2026-12-28,28924,Fork merge found,11047,133,8
+promptfoo/promptfoo,2026-12-14,2026-12-31,29089,Fork merge found,12462,141,8
 proroklab/vectorizedmultiagentsimulator,2026-12-31,2026-12-31,648,Fork merge found,177,0,0
 purewhiter/mobilegym,2026-12-22,2026-12-22,890,Merge unconfirmed,,0,0
 pydantic/logfire,2026-12-21,2026-12-22,4607,Fork merge found,3064,24,1
-pydantic/pydantic-ai,2026-12-17,2026-12-31,22033,Merge unconfirmed,,3,3
+pydantic/pydantic-ai,2026-12-17,2026-12-31,22034,Merge unconfirmed,,3,3
 q00/ouroboros,2026-12-21,2026-12-22,6452,Merge unconfirmed,,0,0
 qdrant/fastembed,2026-12-19,2026-12-27,3402,Fork merge found,911,21,6
 r-huijts/strava-mcp,2026-12-14,2026-12-22,515,Fork merge found,110,1,0
@@ -269,6 +288,7 @@ r-kiran-raj/next-rtl-saas-starter,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 rahul1613/agentforge,2026-12-14,2026-12-22,2,Below 500 stars,,1,0
 raindrop-ai/workshop,2026-12-21,2026-12-22,1140,Merge unconfirmed,,0,0
 ramsterr/wombat,2026-12-14,2026-12-22,17,Below 500 stars,,1,0
+redhat-et/ripwire,2026-12-31,2026-12-31,2663,Fork merge found,1106,96,0
 relatedb/relate,2026-12-22,2026-12-22,945,Merge unconfirmed,,0,0
 retixz/agent-failsafe,2026-12-14,2026-12-22,2,Below 500 stars,,1,0
 reyamira/models,2026-12-31,2026-12-31,528,Merge unconfirmed,,0,0
@@ -278,8 +298,9 @@ rohitgollarahalli/mcpx,2026-12-14,2026-12-22,7,Below 500 stars,,1,0
 rooagi/membrick,2026-12-31,2026-12-31,603,Merge unconfirmed,,0,0
 rowboatlabs/rowboat,2026-12-31,2026-12-31,18415,Fork merge found,1945,76,1
 run-llama/llama-agents,2026-12-19,2026-12-22,475,Below 500 stars,,0,0
-run-llama/llama_index,2026-12-14,2026-12-26,53388,Fork merge found,24599,22,1
+run-llama/llama_index,2026-12-14,2026-12-31,53426,Fork merge found,25080,462,1
 run-llama/parsebench,2026-12-22,2026-12-22,670,Fork merge found,341,0,0
+samanhappy/mcphub,2026-12-31,2026-12-31,2983,Fork merge found,2153,38,1
 samkerrcode/opengent,2026-12-14,2026-12-22,3,Below 500 stars,,1,0
 santhoshreddy352/namma-agent,2026-12-14,2026-12-22,5,Below 500 stars,,1,0
 sarangahlawat/rolvez,2026-12-14,2026-12-22,2,Below 500 stars,,1,0
@@ -294,25 +315,29 @@ sierra-research/tau2-bench,2026-12-20,2026-12-31,2724,Fork merge found,585,165,5
 simoncrypta/bercail,2026-12-14,2026-12-22,23,Below 500 stars,,1,0
 sja-pathway/aipath,2026-12-14,2026-12-22,0,Below 500 stars,,1,0
 solaceproducts/solace-agent-mesh,2026-12-19,2026-12-22,4916,Merge unconfirmed,,0,0
-spring-projects/spring-ai,2026-12-14,2026-12-22,9772,Fork merge found,7583,36,11
+spring-projects/spring-ai,2026-12-14,2026-12-31,9814,Fork merge found,7727,236,11
 stanfordnlp/dspy,2026-12-14,2026-12-31,39884,Fork merge found,11327,146,45
 stellarcanary/protocolcanary-fixtures,2026-12-14,2026-12-22,9,Below 500 stars,,1,0
-strands-agents/harness-sdk,2026-12-14,2026-12-26,9568,Fork merge found,7209,481,28
+strands-agents/harness-sdk,2026-12-14,2026-12-31,9592,Fork merge found,7630,502,29
 strands-agents/sdk-typescript,2026-12-19,2026-12-22,694,Archived,,0,0
-supermemoryai/supermemory,2026-12-19,2026-12-22,32287,Fork merge found,1995,0,0
-tanstack/ai,2026-12-22,2026-12-22,3445,Fork merge found,2432,7,0
+supermemoryai/supermemory,2026-12-19,2026-12-31,32394,Fork merge found,2007,31,0
+tanstack/ai,2026-12-22,2026-12-31,3459,Fork merge found,2608,7,0
 tencent/weknora,2026-12-21,2026-12-22,39828,Fork merge found,6758,0,0
+tencentcloud/tencentdb-agent-memory,2026-12-31,2026-12-31,31767,Fork merge found,1272,199,0
 tensorpass/aiconnect,2026-12-14,2026-12-22,425,Below 500 stars,,1,0
 the-pr-agent/pr-agent,2026-12-19,2026-12-22,17186,Fork merge found,5312,0,0
 theagentcompany/theagentcompany,2026-12-28,2026-12-28,843,Merge unconfirmed,,0,0
 thebigcouncil/the-big-council,2026-12-14,2026-12-22,0,Below 500 stars,,2,0
+thinkflowlab/opendirector,2026-12-31,2026-12-31,1486,Fork merge found,1513,222,0
 tiger-ai-lab/clawbench,2026-12-21,2026-12-31,1469,Fork merge found,489,105,6
 tiger-ai-lab/websitebench,2026-12-31,2026-12-31,1261,Fork merge found,93,63,1
 topoteretes/cognee,2026-12-19,2026-12-22,34129,Merge unconfirmed,,0,0
 traccia-ai/traccia-py,2026-12-21,2026-12-31,573,Fork merge found,164,10,4
+traceroot-ai/traceroot,2026-12-31,2026-12-31,1769,Fork merge found,4545,431,0
 trpc-group/trpc-agent-go,2026-12-19,2026-12-31,2003,Fork merge found,2963,88,9
 truera/trulens,2026-12-19,2026-12-31,3741,Fork merge found,3194,77,5
 trycua/cua,2026-12-21,2026-12-22,36765,Fork merge found,10022,0,0
+twigpine/zero,2026-12-31,2026-12-31,1800,Fork merge found,892,35,2
 uber/adr,2026-12-31,2026-12-31,2237,Merge unconfirmed,,0,0
 ukgovernmentbeis/inspect_ai,2026-12-14,2026-12-31,3728,Fork merge found,7728,403,135
 uncoil-dev/uncoil,2026-12-14,2026-12-22,6,Below 500 stars,,2,0
@@ -320,11 +345,11 @@ upsonic/upsonic,2026-12-28,2026-12-28,7983,Merge unconfirmed,,0,0
 varsh11/agent-mousetrap,2026-12-14,2026-12-22,2,Below 500 stars,,1,0
 vectifyai/pageindex,2026-12-21,2026-12-22,41414,Merge unconfirmed,,0,0
 vedant-git-dev/aether,2026-12-14,2026-12-22,4,Below 500 stars,,1,0
-vercel/ai,2026-12-14,2026-12-22,28685,Merge unconfirmed,,56,0
+vercel/ai,2026-12-14,2026-12-31,28831,Fork merge found,26923,319,0
 vercel/eve,2026-12-31,2026-12-31,6358,Merge unconfirmed,,0,0
 vibrantlabsai/ragas,2026-12-14,2026-12-31,16736,Merge unconfirmed,,16,8
 vllm-project/vllm,2026-12-14,2026-12-22,99332,Fork merge found,75899,2,2
-volcengine/openviking,2026-12-15,2026-12-22,43960,Fork merge found,9386,183,47
+volcengine/openviking,2026-12-15,2026-12-31,44339,Fork merge found,10244,561,47
 voltagent/voltagent,2026-12-14,2026-12-22,11203,Merge unconfirmed,,9,2
 vrsen/agency-swarm,2026-12-26,2026-12-31,4670,Fork merge found,858,4,1
 vshulcz/deja-vu,2026-12-14,2026-12-22,1970,Fork merge found,6686,2,0

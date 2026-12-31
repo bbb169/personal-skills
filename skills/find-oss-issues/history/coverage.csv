@@ -1033,7 +1033,6 @@ date,repository,activity,results,coverage
 2026-12-31,vibrantlabsai/ragas,repository screen,,up to 30 merged PRs
 2026-12-31,truera/trulens,repository screen,,up to 30 merged PRs
 2026-12-31,sierra-research/tau2-bench,repository screen,,up to 30 merged PRs
-2026-12-31,openai/openai-agents-python,repository screen,,up to 30 merged PRs
 2026-12-31,zilliztech/memsearch,repository screen,,up to 30 merged PRs
 2026-12-31,vrsen/agency-swarm,repository screen,,up to 30 merged PRs
 2026-12-31,traccia-ai/traccia-py,repository screen,,up to 30 merged PRs
@@ -1041,7 +1040,6 @@ date,repository,activity,results,coverage
 2026-12-31,huggingface/smolagents,repository screen,,up to 30 merged PRs
 2026-12-31,trpc-group/trpc-agent-go,repository screen,,up to 30 merged PRs
 2026-12-31,ag2ai/ag2,repository screen,,up to 30 merged PRs
-2026-12-31,pydantic/pydantic-ai,repository screen,,up to 30 merged PRs
 2026-12-31,huggingface/funes,repository screen,,up to 30 merged PRs
 2026-12-31,openai/mle-bench,repository screen,,up to 30 merged PRs
 2026-12-31,xlang-ai/osworld-v2,repository screen,,up to 30 merged PRs
@@ -1121,3 +1119,134 @@ date,repository,activity,results,coverage
 2026-12-31,brainintelli/biosignal-guided-llm-reinforcement-learning,issue search,0,six months; selected candidates
 2026-12-31,truera/trulens,local tests,,offline CPU
 2026-12-31,stanfordnlp/dspy,local tests,,offline CPU
+2026-12-31,google/adk-python,repository screen,,up to 30 merged PRs
+2026-12-31,google/adk-go,repository screen,,up to 30 merged PRs
+2026-12-31,google/adk-java,repository screen,,up to 30 merged PRs
+2026-12-31,langchain-ai/langgraph,repository screen,,up to 30 merged PRs
+2026-12-31,langchain-ai/langchain,repository screen,,up to 30 merged PRs
+2026-12-31,mastra-ai/mastra,repository screen,,up to 30 merged PRs
+2026-12-31,openai/openai-agents-python,repository screen,,up to 30 merged PRs
+2026-12-31,openai/openai-agents-js,repository screen,,up to 30 merged PRs
+2026-12-31,pydantic/pydantic-ai,repository screen,,up to 30 merged PRs
+2026-12-31,vercel/ai,repository screen,,up to 30 merged PRs
+2026-12-31,promptfoo/promptfoo,repository screen,,up to 30 merged PRs
+2026-12-31,berriai/litellm,repository screen,,up to 30 merged PRs
+2026-12-31,llmware-ai/llmware,repository screen,,up to 30 merged PRs
+2026-12-31,microsoft/agent-framework,repository screen,,up to 30 merged PRs
+2026-12-31,openai/evals,repository screen,,up to 30 merged PRs
+2026-12-31,langchain4j/langchain4j,repository screen,,up to 30 merged PRs
+2026-12-31,spring-projects/spring-ai,repository screen,,up to 30 merged PRs
+2026-12-31,comet-ml/opik,repository screen,,up to 30 merged PRs
+2026-12-31,langfuse/langfuse,repository screen,,up to 30 merged PRs
+2026-12-31,arize-ai/phoenix,repository screen,,up to 30 merged PRs
+2026-12-31,microsoft/semantic-kernel,repository screen,,up to 30 merged PRs
+2026-12-31,googleapis/python-aiplatform,repository screen,,up to 30 merged PRs
+2026-12-31,lmstudio-ai/lmstudio-python,repository screen,,up to 30 merged PRs
+2026-12-31,crewaiinc/crewai,repository screen,,up to 30 merged PRs
+2026-12-31,mlflow/mlflow,repository screen,,up to 30 merged PRs
+2026-12-31,huggingface/transformers,repository screen,,up to 30 merged PRs
+2026-12-31,agno-agi/agno,repository screen,,up to 30 merged PRs
+2026-12-31,open-telemetry/opentelemetry-python-contrib,repository screen,,up to 30 merged PRs
+2026-12-31,langchain-ai/langsmith-sdk,repository screen,,up to 30 merged PRs
+2026-12-31,microsoft/agent-framework-go,repository screen,,up to 30 merged PRs
+2026-12-31,google/adk-js,repository screen,,up to 30 merged PRs
+2026-12-31,modelcontextprotocol/go-sdk,repository screen,,up to 30 merged PRs
+2026-12-31,modelcontextprotocol/typescript-sdk,repository screen,,up to 30 merged PRs
+2026-12-31,nvidia/skillevaluator,repository screen,,up to 30 merged PRs
+2026-12-31,dapr/dapr-agents,repository screen,,up to 30 merged PRs
+2026-12-31,ibm/mcp-context-forge,repository screen,,up to 30 merged PRs
+2026-12-31,langchain-ai/langchainjs,repository screen,,up to 30 merged PRs
+2026-12-31,googleapis/mcp-toolbox,repository screen,,up to 30 merged PRs
+2026-12-31,ibm-foundation/assetopsbench,repository screen,,up to 30 merged PRs
+2026-12-31,llm4s/llm4s,repository screen,,up to 30 merged PRs
+2026-12-31,humanbound/humanbound,repository screen,,up to 30 merged PRs
+2026-12-31,ankitgoelcmu/agent-recovery-bench,repository screen,,up to 30 merged PRs
+2026-12-31,langchain-ai/langchain-azure,repository screen,,up to 30 merged PRs
+2026-12-31,lovellai-dev/odyssey,repository screen,,up to 30 merged PRs
+2026-12-31,samanhappy/mcphub,repository screen,,up to 30 merged PRs
+2026-12-31,twigpine/zero,repository screen,,up to 30 merged PRs
+2026-12-31,infinitary-labs/infinitary-apps,repository screen,,up to 30 merged PRs
+2026-12-31,goodnight000/api-anything,repository screen,,up to 30 merged PRs
+2026-12-31,opencoworkai/open-codesign,repository screen,,up to 30 merged PRs
+2026-12-31,mem0ai/mem0,repository screen,,up to 30 merged PRs
+2026-12-31,letta-ai/letta,repository screen,,up to 30 merged PRs
+2026-12-31,supermemoryai/supermemory,repository screen,,up to 30 merged PRs
+2026-12-31,volcengine/openviking,repository screen,,up to 30 merged PRs
+2026-12-31,memtensor/memos,repository screen,,up to 30 merged PRs
+2026-12-31,mempalace/mempalace,repository screen,,up to 30 merged PRs
+2026-12-31,nevamind-ai/memu,repository screen,,up to 30 merged PRs
+2026-12-31,agentscope-ai/reme,repository screen,,up to 30 merged PRs
+2026-12-31,getzep/graphiti,repository screen,,up to 30 merged PRs
+2026-12-31,evermind-ai/everos,repository screen,,up to 30 merged PRs
+2026-12-31,deepset-ai/haystack,repository screen,,up to 30 merged PRs
+2026-12-31,run-llama/llama_index,repository screen,,up to 30 merged PRs
+2026-12-31,strands-agents/harness-sdk,repository screen,,up to 30 merged PRs
+2026-12-31,eleutherai/lm-evaluation-harness,repository screen,,up to 30 merged PRs
+2026-12-31,harbor-framework/harbor,repository screen,,up to 30 merged PRs
+2026-12-31,evalstate/fast-agent,repository screen,,up to 30 merged PRs
+2026-12-31,agentscope-ai/agentscope,repository screen,,up to 30 merged PRs
+2026-12-31,camel-ai/camel,repository screen,,up to 30 merged PRs
+2026-12-31,confident-ai/deepeval,repository screen,,up to 30 merged PRs
+2026-12-31,tencentcloud/tencentdb-agent-memory,repository screen,,up to 30 merged PRs
+2026-12-31,lumen-labs/brainapi2,repository screen,,up to 30 merged PRs
+2026-12-31,traceroot-ai/traceroot,repository screen,,up to 30 merged PRs
+2026-12-31,thinkflowlab/opendirector,repository screen,,up to 30 merged PRs
+2026-12-31,redhat-et/ripwire,repository screen,,up to 30 merged PRs
+2026-12-31,tanstack/ai,repository screen,,up to 30 merged PRs
+2026-12-31,conductor-oss/conductor,repository screen,,up to 30 merged PRs
+2026-12-31,arize-ai/openinference,repository screen,,up to 30 merged PRs
+2026-12-31,livekit/agents,repository screen,,up to 30 merged PRs
+2026-12-31,livekit/agents-js,repository screen,,up to 30 merged PRs
+2026-12-31,google-gemini/gemini-cli,repository screen,,up to 30 merged PRs
+2026-12-31,google/adk-go,issue search,173,six months; selected candidates
+2026-12-31,google/adk-java,issue search,1,six months; selected candidates
+2026-12-31,vercel/ai,issue search,305,six months; selected candidates
+2026-12-31,promptfoo/promptfoo,issue search,135,six months; selected candidates
+2026-12-31,llmware-ai/llmware,issue search,0,six months; selected candidates
+2026-12-31,langchain4j/langchain4j,issue search,303,six months; selected candidates
+2026-12-31,spring-projects/spring-ai,issue search,235,six months; selected candidates
+2026-12-31,comet-ml/opik,issue search,103,six months; selected candidates
+2026-12-31,langfuse/langfuse,issue search,5,six months; selected candidates
+2026-12-31,arize-ai/phoenix,issue search,493,six months; selected candidates
+2026-12-31,microsoft/semantic-kernel,issue search,133,six months; selected candidates
+2026-12-31,mlflow/mlflow,issue search,128,six months; selected candidates
+2026-12-31,google/adk-js,issue search,15,six months; selected candidates
+2026-12-31,modelcontextprotocol/typescript-sdk,issue search,184,six months; selected candidates
+2026-12-31,nvidia/skillevaluator,issue search,16,six months; selected candidates
+2026-12-31,dapr/dapr-agents,issue search,21,six months; selected candidates
+2026-12-31,ibm/mcp-context-forge,issue search,540,six months; selected candidates
+2026-12-31,samanhappy/mcphub,issue search,38,six months; selected candidates
+2026-12-31,twigpine/zero,issue search,35,six months; selected candidates
+2026-12-31,goodnight000/api-anything,issue search,5,six months; selected candidates
+2026-12-31,opencoworkai/open-codesign,issue search,24,six months; selected candidates
+2026-12-31,infinitary-labs/infinitary-apps,issue search,1504,six months; selected candidates
+2026-12-31,getzep/graphiti,issue search,189,six months; selected candidates
+2026-12-31,nevamind-ai/memu,issue search,51,six months; selected candidates
+2026-12-31,agentscope-ai/reme,issue search,4,six months; selected candidates
+2026-12-31,evermind-ai/everos,issue search,38,six months; selected candidates
+2026-12-31,supermemoryai/supermemory,issue search,31,six months; selected candidates
+2026-12-31,mempalace/mempalace,issue search,127,six months; selected candidates
+2026-12-31,mem0ai/mem0,issue search,622,six months; selected candidates
+2026-12-31,volcengine/openviking,issue search,552,six months; selected candidates
+2026-12-31,deepset-ai/haystack,issue search,34,six months; selected candidates
+2026-12-31,run-llama/llama_index,issue search,460,six months; selected candidates
+2026-12-31,strands-agents/harness-sdk,issue search,476,six months; selected candidates
+2026-12-31,eleutherai/lm-evaluation-harness,issue search,185,six months; selected candidates
+2026-12-31,harbor-framework/harbor,issue search,382,six months; selected candidates
+2026-12-31,evalstate/fast-agent,issue search,20,six months; selected candidates
+2026-12-31,agentscope-ai/agentscope,issue search,180,six months; selected candidates
+2026-12-31,agno-agi/agno,issue search,832,six months; selected candidates
+2026-12-31,camel-ai/camel,issue search,172,six months; selected candidates
+2026-12-31,crewaiinc/crewai,issue search,724,six months; selected candidates
+2026-12-31,confident-ai/deepeval,issue search,242,six months; selected candidates
+2026-12-31,tencentcloud/tencentdb-agent-memory,issue search,199,six months; selected candidates
+2026-12-31,lumen-labs/brainapi2,issue search,28,six months; selected candidates
+2026-12-31,traceroot-ai/traceroot,issue search,431,six months; selected candidates
+2026-12-31,thinkflowlab/opendirector,issue search,222,six months; selected candidates
+2026-12-31,redhat-et/ripwire,issue search,96,six months; selected candidates
+2026-12-31,microsoft/agent-framework-go,issue search,15,six months; selected candidates
+2026-12-31,tanstack/ai,issue search,0,six months; selected candidates
+2026-12-31,langchain-ai/langchainjs,issue search,189,six months; selected candidates
+2026-12-31,googleapis/mcp-toolbox,issue search,7,six months; selected candidates
+2026-12-31,modelcontextprotocol/go-sdk,issue search,27,six months; selected candidates
+2026-12-31,lumen-labs/brainapi2,local tests,,offline CPU
