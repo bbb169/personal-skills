@@ -953,3 +953,50 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `mirabase/mirabase#421` | 2026-12-31 | Assigned |
 | `mirabase/mirabase#419` | 2026-12-31 | Closed |
 | `mirabase/mirabase#225` | 2026-12-31 | Closed |
+| `ukgovernmentbeis/inspect_ai#7755` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7719` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7695` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7659` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7652` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7651` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7633` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7622` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7597` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7485` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7480` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7453` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7528` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#6674` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#6300` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7474` | 2026-12-31 | Implementation claimed or offered in thread |
+| `huggingface/smolagents#3653` | 2026-12-31 | Implementation claimed or offered in thread |
+| `huggingface/smolagents#3649` | 2026-12-31 | Implementation claimed or offered in thread |
+| `huggingface/smolagents#3647` | 2026-12-31 | Implementation claimed or offered in thread |
+| `huggingface/smolagents#3645` | 2026-12-31 | Implementation claimed or offered in thread |
+| `huggingface/smolagents#3643` | 2026-12-31 | Implementation claimed or offered in thread |
+| `huggingface/smolagents#3638` | 2026-12-31 | Implementation claimed or offered in thread |
+| `stanfordnlp/dspy#11168` | 2026-12-31 | Implementation claimed or offered in thread |
+| `stanfordnlp/dspy#11125` | 2026-12-31 | Implementation claimed or offered in thread |
+| `stanfordnlp/dspy#11015` | 2026-12-31 | Implementation claimed or offered in thread |
+| `trpc-group/trpc-agent-go#2446` | 2026-12-31 | Implementation claimed or offered in thread |
+| `traccia-ai/traccia-py#96` | 2026-12-31 | Implementation claimed or offered in thread |
+| `traccia-ai/traccia-py#90` | 2026-12-31 | Implementation claimed or offered in thread |
+| `ukgovernmentbeis/inspect_ai#7743` | 2026-12-31 | Reporter has a patch or offered implementation |
+| `ukgovernmentbeis/inspect_ai#7739` | 2026-12-31 | Reporter has a patch or offered implementation |
+| `ukgovernmentbeis/inspect_ai#7693` | 2026-12-31 | Reporter has a patch or offered implementation |
+| `truera/trulens#2959` | 2026-12-31 | Reporter offered implementation |
+| `microsoft/waza#1834` | 2026-12-31 | Reporter has an existing prototype with tests |
+| `trpc-group/trpc-agent-go#2482` | 2026-12-31 | Implementation deferred pending upstream stabilization |
+| `awslabs/cli-agent-orchestrator#2203` | 2026-12-31 | Reporter offered implementation |
+| `awslabs/cli-agent-orchestrator#1780` | 2026-12-31 | Reporter offered implementation |
+| `awslabs/cli-agent-orchestrator#1544` | 2026-12-31 | Reporter offered implementation |
+| `shuxiachai/academic-commercialization-agent#1778` | 2026-12-31 | Implementation claimed in thread |
+| `shuxiachai/academic-commercialization-agent#1774` | 2026-12-31 | Implementation claimed in thread |
+| `shuxiachai/academic-commercialization-agent#1773` | 2026-12-31 | Implementation claimed in thread |
+| `tiger-ai-lab/websitebench#24` | 2026-12-31 | Implementation claimed in thread |
+| `evolvinglmms-lab/lmms-eval#1751` | 2026-12-31 | Implementation claimed in thread |
+| `evolvinglmms-lab/lmms-eval#1972` | 2026-12-31 | Implementation claimed in thread |
+| `rowboatlabs/rowboat#1239` | 2026-12-31 | Implementation claimed in thread |
+| `darkrishabh/agent-skills-eval#49` | 2026-12-31 | Implementation claimed in thread |
+| `darkrishabh/agent-skills-eval#50` | 2026-12-31 | Implementation claimed in thread |
+| `evolvinglmms-lab/lmms-eval#1993` | 2026-12-31 | Reporter opened PR #1994 |

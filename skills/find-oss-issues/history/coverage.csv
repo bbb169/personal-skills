@@ -1027,3 +1027,97 @@ date,repository,activity,results,coverage
 2026-12-28,vibrantlabsai/ragas,local tests,,offline CPU
 2026-12-28,nvidia/skillevaluator,local tests,,offline CPU
 2026-12-28,sierra-research/tau2-bench,local tests,,offline CPU
+2026-12-31,ukgovernmentbeis/inspect_ai,repository screen,,up to 30 merged PRs
+2026-12-31,stanfordnlp/dspy,repository screen,,up to 30 merged PRs
+2026-12-31,tiger-ai-lab/clawbench,repository screen,,up to 30 merged PRs
+2026-12-31,vibrantlabsai/ragas,repository screen,,up to 30 merged PRs
+2026-12-31,truera/trulens,repository screen,,up to 30 merged PRs
+2026-12-31,sierra-research/tau2-bench,repository screen,,up to 30 merged PRs
+2026-12-31,openai/openai-agents-python,repository screen,,up to 30 merged PRs
+2026-12-31,zilliztech/memsearch,repository screen,,up to 30 merged PRs
+2026-12-31,vrsen/agency-swarm,repository screen,,up to 30 merged PRs
+2026-12-31,traccia-ai/traccia-py,repository screen,,up to 30 merged PRs
+2026-12-31,microsoft/waza,repository screen,,up to 30 merged PRs
+2026-12-31,huggingface/smolagents,repository screen,,up to 30 merged PRs
+2026-12-31,trpc-group/trpc-agent-go,repository screen,,up to 30 merged PRs
+2026-12-31,ag2ai/ag2,repository screen,,up to 30 merged PRs
+2026-12-31,pydantic/pydantic-ai,repository screen,,up to 30 merged PRs
+2026-12-31,huggingface/funes,repository screen,,up to 30 merged PRs
+2026-12-31,openai/mle-bench,repository screen,,up to 30 merged PRs
+2026-12-31,xlang-ai/osworld-v2,repository screen,,up to 30 merged PRs
+2026-12-31,internlm/wildclawbench,repository screen,,up to 30 merged PRs
+2026-12-31,hkust-nlp/toolathlon,repository screen,,up to 30 merged PRs
+2026-12-31,harbor-framework/terminal-bench-science,repository screen,,up to 30 merged PRs
+2026-12-31,tiger-ai-lab/websitebench,repository screen,,up to 30 merged PRs
+2026-12-31,agentjido/jido,repository screen,,up to 30 merged PRs
+2026-12-31,evolvinglmms-lab/lmms-eval,repository screen,,up to 30 merged PRs
+2026-12-31,cvs-health/uqlm,repository screen,,up to 30 merged PRs
+2026-12-31,future-agi/trajectdb,repository screen,,up to 30 merged PRs
+2026-12-31,microsoft/prompty,repository screen,,up to 30 merged PRs
+2026-12-31,framerslab/agentos,repository screen,,up to 30 merged PRs
+2026-12-31,google-research/android_world,repository screen,,up to 30 merged PRs
+2026-12-31,vercel/eve,repository screen,,up to 30 merged PRs
+2026-12-31,labring/fastgpt,repository screen,,up to 30 merged PRs
+2026-12-31,agentworkforce/relay,repository screen,,up to 30 merged PRs
+2026-12-31,rowboatlabs/rowboat,repository screen,,up to 30 merged PRs
+2026-12-31,archestra-ai/archestra,repository screen,,up to 30 merged PRs
+2026-12-31,awslabs/cli-agent-orchestrator,repository screen,,up to 30 merged PRs
+2026-12-31,demondamon/agenticx,repository screen,,up to 30 merged PRs
+2026-12-31,modelengine-group/nexent,repository screen,,up to 30 merged PRs
+2026-12-31,wanxingai/lightagent,repository screen,,up to 30 merged PRs
+2026-12-31,ai-timon/timon,repository screen,,up to 30 merged PRs
+2026-12-31,zaxbyhub/opencode-swarm,repository screen,,up to 30 merged PRs
+2026-12-31,xinxuxin/keystone-bench,repository screen,,up to 30 merged PRs
+2026-12-31,llm-as-a-verifier/llm-as-a-verifier,repository screen,,up to 30 merged PRs
+2026-12-31,howiehwong/trustllm,repository screen,,up to 30 merged PRs
+2026-12-31,wendystar0628/ai-all-round-bench,repository screen,,up to 30 merged PRs
+2026-12-31,zhangzhengeric/sage,repository screen,,up to 30 merged PRs
+2026-12-31,cortexkit/magic-context,repository screen,,up to 30 merged PRs
+2026-12-31,liliang-cn/cortexdb,repository screen,,up to 30 merged PRs
+2026-12-31,rooagi/membrick,repository screen,,up to 30 merged PRs
+2026-12-31,kitfunso/hippo-memory,repository screen,,up to 30 merged PRs
+2026-12-31,mindscale-noah/mindmemos,repository screen,,up to 30 merged PRs
+2026-12-31,uber/adr,repository screen,,up to 30 merged PRs
+2026-12-31,bitcloud-ai/bittune,repository screen,,up to 30 merged PRs
+2026-12-31,capgym/cap-x,repository screen,,up to 30 merged PRs
+2026-12-31,proroklab/vectorizedmultiagentsimulator,repository screen,,up to 30 merged PRs
+2026-12-31,reyamira/models,repository screen,,up to 30 merged PRs
+2026-12-31,shuxiachai/academic-commercialization-agent,repository screen,,up to 30 merged PRs
+2026-12-31,darkrishabh/agent-skills-eval,repository screen,,up to 30 merged PRs
+2026-12-31,brainintelli/biosignal-guided-llm-reinforcement-learning,repository screen,,up to 30 merged PRs
+2026-12-31,ukgovernmentbeis/inspect_ai,issue search,356,six months; selected candidates
+2026-12-31,stanfordnlp/dspy,issue search,145,six months; selected candidates
+2026-12-31,tiger-ai-lab/clawbench,issue search,105,six months; selected candidates
+2026-12-31,truera/trulens,issue search,77,six months; selected candidates
+2026-12-31,sierra-research/tau2-bench,issue search,163,six months; selected candidates
+2026-12-31,zilliztech/memsearch,issue search,28,six months; selected candidates
+2026-12-31,vrsen/agency-swarm,issue search,4,six months; selected candidates
+2026-12-31,traccia-ai/traccia-py,issue search,9,six months; selected candidates
+2026-12-31,microsoft/waza,issue search,100,six months; selected candidates
+2026-12-31,huggingface/smolagents,issue search,329,six months; selected candidates
+2026-12-31,trpc-group/trpc-agent-go,issue search,84,six months; selected candidates
+2026-12-31,ag2ai/ag2,issue search,38,six months; selected candidates
+2026-12-31,huggingface/funes,issue search,6,six months; selected candidates
+2026-12-31,xlang-ai/osworld-v2,issue search,70,six months; selected candidates
+2026-12-31,harbor-framework/terminal-bench-science,issue search,4,six months; selected candidates
+2026-12-31,tiger-ai-lab/websitebench,issue search,63,six months; selected candidates
+2026-12-31,evolvinglmms-lab/lmms-eval,issue search,31,six months; selected candidates
+2026-12-31,microsoft/prompty,issue search,8,six months; selected candidates
+2026-12-31,labring/fastgpt,issue search,21,six months; selected candidates
+2026-12-31,agentworkforce/relay,issue search,91,six months; selected candidates
+2026-12-31,rowboatlabs/rowboat,issue search,76,six months; selected candidates
+2026-12-31,awslabs/cli-agent-orchestrator,issue search,107,six months; selected candidates
+2026-12-31,demondamon/agenticx,issue search,0,six months; selected candidates
+2026-12-31,wanxingai/lightagent,issue search,2,six months; selected candidates
+2026-12-31,ai-timon/timon,issue search,232,six months; selected candidates
+2026-12-31,zaxbyhub/opencode-swarm,issue search,63,six months; selected candidates
+2026-12-31,zhangzhengeric/sage,issue search,9,six months; selected candidates
+2026-12-31,cortexkit/magic-context,issue search,50,six months; selected candidates
+2026-12-31,liliang-cn/cortexdb,issue search,1,six months; selected candidates
+2026-12-31,capgym/cap-x,issue search,6,six months; selected candidates
+2026-12-31,proroklab/vectorizedmultiagentsimulator,issue search,0,six months; selected candidates
+2026-12-31,shuxiachai/academic-commercialization-agent,issue search,37,six months; selected candidates
+2026-12-31,darkrishabh/agent-skills-eval,issue search,3,six months; selected candidates
+2026-12-31,brainintelli/biosignal-guided-llm-reinforcement-learning,issue search,0,six months; selected candidates
+2026-12-31,truera/trulens,local tests,,offline CPU
+2026-12-31,stanfordnlp/dspy,local tests,,offline CPU
