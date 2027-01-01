@@ -71,6 +71,10 @@ Exclude confirmed matches from new findings and record them in the skip list. If
 
 ## Verify each candidate
 
+### Exclude test-only work
+
+Check the requested changes for each available issue or slot. Skip work confined to test files, including fixtures, mocks, snapshots and test helpers. Keep fixes that change production code alongside regression tests. If the scope is unclear, verify which files need changes before shortlisting.
+
 ### Check ownership and availability
 
 Read the full issue, comments and timeline. Exclude issues unless a repository maintainer or reviewer has commented on the issue or explicitly accepted it. Exclude assigned, rejected, deferred, intentional or claimed work. Look for tested local patches, fork drafts and offers to implement in the issue body even when the comment count is zero. Check other repositories mentioned in the thread for the actual implementation and competing work. Exclude reporter offers to implement, even conditional ones. Keep ambiguous ownership out of the verified list.
@@ -112,5 +116,6 @@ Keep private exclusions, personal information, notes and checkpoints local. Sepa
 - [ ] Repositories meet the star threshold and accept external contributions.
 - [ ] Previously excluded or presented candidates appear only on explicit rechecks.
 - [ ] Issues are still open, unclaimed and free of competing PRs.
+- [ ] Each recommended issue or slot requires a change outside the test suite.
 - [ ] Changes are still needed upstream and can be verified locally.
 - [ ] For broad searches, at least five distinct issues pass all checks.
