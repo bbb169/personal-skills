@@ -1250,3 +1250,402 @@ date,repository,activity,results,coverage
 2026-12-31,googleapis/mcp-toolbox,issue search,7,six months; selected candidates
 2026-12-31,modelcontextprotocol/go-sdk,issue search,27,six months; selected candidates
 2026-12-31,lumen-labs/brainapi2,local tests,,offline CPU
+2027-01-02,deepset-ai/haystack,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/langchain,repository screen,,up to 30 merged PRs
+2027-01-02,run-llama/llama_index,repository screen,,up to 30 merged PRs
+2027-01-02,vibrantlabsai/ragas,repository screen,,up to 30 merged PRs
+2027-01-02,confident-ai/deepeval,repository screen,,up to 30 merged PRs
+2027-01-02,arize-ai/phoenix,repository screen,,up to 30 merged PRs
+2027-01-02,langfuse/langfuse,repository screen,,up to 30 merged PRs
+2027-01-02,microsoft/agent-framework,repository screen,,up to 30 merged PRs
+2027-01-02,pydantic/pydantic-ai,repository screen,,up to 30 merged PRs
+2027-01-02,agenta-ai/agenta,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/openevals,repository screen,,up to 30 merged PRs
+2027-01-02,openai/evals,repository screen,,up to 30 merged PRs
+2027-01-02,comet-ml/opik,repository screen,,up to 30 merged PRs
+2027-01-02,promptfoo/promptfoo,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/langgraph,repository screen,,up to 30 merged PRs
+2027-01-02,stanfordnlp/dspy,repository screen,,up to 30 merged PRs
+2027-01-02,ukgovernmentbeis/inspect_ai,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-agents-python,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-agents-js,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/smolagents,repository screen,,up to 30 merged PRs
+2027-01-02,crewaiinc/crewai,repository screen,,up to 30 merged PRs
+2027-01-02,agno-agi/agno,repository screen,,up to 30 merged PRs
+2027-01-02,google/adk-python,repository screen,,up to 30 merged PRs
+2027-01-02,google/adk-go,repository screen,,up to 30 merged PRs
+2027-01-02,google/adk-js,repository screen,,up to 30 merged PRs
+2027-01-02,google/adk-java,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/deepagents,repository screen,,up to 30 merged PRs
+2027-01-02,anthropics/claude-agent-sdk-python,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/langchainjs,repository screen,,up to 30 merged PRs
+2027-01-02,berriai/litellm,repository screen,,up to 30 merged PRs
+2027-01-02,microsoft/semantic-kernel,repository screen,,up to 30 merged PRs
+2027-01-02,eleutherai/lm-evaluation-harness,repository screen,,up to 30 merged PRs
+2027-01-02,open-compass/opencompass,repository screen,,up to 30 merged PRs
+2027-01-02,swe-bench/swe-bench,repository screen,,up to 30 merged PRs
+2027-01-02,swe-agent/swe-agent,repository screen,,up to 30 merged PRs
+2027-01-02,openhands/openhands,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/lighteval,repository screen,,up to 30 merged PRs
+2027-01-02,allenai/olmes,repository screen,,up to 30 merged PRs
+2027-01-02,allenai/open-instruct,repository screen,,up to 30 merged PRs
+2027-01-02,qwenlm/qwen-agent,repository screen,,up to 30 merged PRs
+2027-01-02,google-deepmind/concordia,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/agentevals,repository screen,,up to 30 merged PRs
+2027-01-02,microsoft/promptflow,repository screen,,up to 30 merged PRs
+2027-01-02,harbor-framework/harbor,repository screen,,up to 30 merged PRs
+2027-01-02,strands-agents/harness-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,infinitary-labs/infinitary-apps,repository screen,,up to 30 merged PRs
+2027-01-02,googleapis/python-genai,repository screen,,up to 30 merged PRs
+2027-01-02,googleapis/js-genai,repository screen,,up to 30 merged PRs
+2027-01-02,genkit-ai/genkit,repository screen,,up to 30 merged PRs
+2027-01-02,langchain4j/langchain4j,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/huggingface_hub,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/tokenizers,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/accelerate,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/trl,repository screen,,up to 30 merged PRs
+2027-01-02,basicmachines-co/basic-memory,repository screen,,up to 30 merged PRs
+2027-01-02,learningcircuit/local-deep-research,repository screen,,up to 30 merged PRs
+2027-01-02,algorithmicsuperintelligence/openevolve,repository screen,,up to 30 merged PRs
+2027-01-02,microsoft/waza,repository screen,,up to 30 merged PRs
+2027-01-02,scisharp/llamasharp,repository screen,,up to 30 merged PRs
+2027-01-02,usemoss/moss,repository screen,,up to 30 merged PRs
+2027-01-02,repowise-dev/repowise,repository screen,,up to 30 merged PRs
+2027-01-02,lightning-ai/litdata,repository screen,,up to 30 merged PRs
+2027-01-02,nvidia-nemo/automodel,repository screen,,up to 30 merged PRs
+2027-01-02,askimo-ai/askimo,repository screen,,up to 30 merged PRs
+2027-01-02,qdrant/fastembed,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/sentence-transformers,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/datasets,repository screen,,up to 30 merged PRs
+2027-01-02,chroma-core/chroma,repository screen,,up to 30 merged PRs
+2027-01-02,qdrant/qdrant,repository screen,,up to 30 merged PRs
+2027-01-02,crmne/ruby_llm,repository screen,,up to 30 merged PRs
+2027-01-02,prism-php/prism,repository screen,,up to 30 merged PRs
+2027-01-02,laravel/ai,repository screen,,up to 30 merged PRs
+2027-01-02,neuron-core/neuron-ai,repository screen,,up to 30 merged PRs
+2027-01-02,simonw/llm,repository screen,,up to 30 merged PRs
+2027-01-02,spring-projects/spring-ai,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/langgraphjs,repository screen,,up to 30 merged PRs
+2027-01-02,paradedb/paradedb,repository screen,,up to 30 merged PRs
+2027-01-02,pgvector/pgvector,repository screen,,up to 30 merged PRs
+2027-01-02,milvus-io/milvus-sdk-go,repository screen,,up to 30 merged PRs
+2027-01-02,weaviate/weaviate-python-client,repository screen,,up to 30 merged PRs
+2027-01-02,qdrant/qdrant-client,repository screen,,up to 30 merged PRs
+2027-01-02,ollama/ollama-js,repository screen,,up to 30 merged PRs
+2027-01-02,ollama/ollama-python,repository screen,,up to 30 merged PRs
+2027-01-02,ml-explore/mlx-lm,repository screen,,up to 30 merged PRs
+2027-01-02,ml-explore/mlx-swift-lm,repository screen,,up to 30 merged PRs
+2027-01-02,apache/lucene,repository screen,,up to 30 merged PRs
+2027-01-02,opensearch-project/neural-search,repository screen,,up to 30 merged PRs
+2027-01-02,opensearch-project/ml-commons,repository screen,,up to 30 merged PRs
+2027-01-02,opensearch-project/k-nn,repository screen,,up to 30 merged PRs
+2027-01-02,vespa-engine/vespa,repository screen,,up to 30 merged PRs
+2027-01-02,lancedb/lancedb,repository screen,,up to 30 merged PRs
+2027-01-02,lance-format/lance,repository screen,,up to 30 merged PRs
+2027-01-02,weaviate/weaviate,repository screen,,up to 30 merged PRs
+2027-01-02,weaviate/verba,repository screen,,up to 30 merged PRs
+2027-01-02,turbopuffer/turbopuffer-python,repository screen,,up to 30 merged PRs
+2027-01-02,docling-project/docling,repository screen,,up to 30 merged PRs
+2027-01-02,unstructured-io/unstructured,repository screen,,up to 30 merged PRs
+2027-01-02,deepset-ai/haystack-core-integrations,repository screen,,up to 30 merged PRs
+2027-01-02,docling-project/docling-pdf,repository screen,,up to 30 merged PRs
+2027-01-02,pymupdf/pymupdf4llm,repository screen,,up to 30 merged PRs
+2027-01-02,elastic/elasticsearch-py,repository screen,,up to 30 merged PRs
+2027-01-02,milvus-io/pymilvus,repository screen,,up to 30 merged PRs
+2027-01-02,typesense/typesense,repository screen,,up to 30 merged PRs
+2027-01-02,llm-d/llm-d-router,repository screen,,up to 30 merged PRs
+2027-01-02,qwenlm/qwen-code,repository screen,,up to 30 merged PRs
+2027-01-02,sigoden/aichat,repository screen,,up to 30 merged PRs
+2027-01-02,aaif-goose/goose,repository screen,,up to 30 merged PRs
+2027-01-02,earendil-works/pi,repository screen,,up to 30 merged PRs
+2027-01-02,nextlevelbuilder/goclaw,repository screen,,up to 30 merged PRs
+2027-01-02,hkuds/nanobot,repository screen,,up to 30 merged PRs
+2027-01-02,gitbutlerapp/gitbutler,repository screen,,up to 30 merged PRs
+2027-01-02,anomalyco/opencode,repository screen,,up to 30 merged PRs
+2027-01-02,bloopai/vibe-kanban,repository screen,,up to 30 merged PRs
+2027-01-02,charmbracelet/crush,repository screen,,up to 30 merged PRs
+2027-01-02,charmbracelet/fantasy,repository screen,,up to 30 merged PRs
+2027-01-02,docker/docker-agent,repository screen,,up to 30 merged PRs
+2027-01-02,coder/agentapi,repository screen,,up to 30 merged PRs
+2027-01-02,jetbrains/koog,repository screen,,up to 30 merged PRs
+2027-01-02,microsoft/agent-framework-go,repository screen,,up to 30 merged PRs
+2027-01-02,autonomous-ai/openharness,repository screen,,up to 30 merged PRs
+2027-01-02,coder/xum,repository screen,,up to 30 merged PRs
+2027-01-02,openbot-hub/openbot,repository screen,,up to 30 merged PRs
+2027-01-02,hkuds/lightrag,repository screen,,up to 30 merged PRs
+2027-01-02,future-agi/future-agi,repository screen,,up to 30 merged PRs
+2027-01-02,vllm-project/semantic-router,repository screen,,up to 30 merged PRs
+2027-01-02,zaneris/passenger,repository screen,,up to 30 merged PRs
+2027-01-02,baocode-dev/baocode,repository screen,,up to 30 merged PRs
+2027-01-02,scikit-learn/scikit-learn,repository screen,,up to 30 merged PRs
+2027-01-02,scikit-learn-contrib/imbalanced-learn,repository screen,,up to 30 merged PRs
+2027-01-02,optuna/optuna,repository screen,,up to 30 merged PRs
+2027-01-02,dmlc/xgboost,repository screen,,up to 30 merged PRs
+2027-01-02,lightgbm-org/lightgbm,repository screen,,up to 30 merged PRs
+2027-01-02,catboost/catboost,repository screen,,up to 30 merged PRs
+2027-01-02,nltk/nltk,repository screen,,up to 30 merged PRs
+2027-01-02,explosion/spacy,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/peft,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/transformers.js,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/evaluate,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/candle,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/diffusers,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/text-embeddings-inference,repository screen,,up to 30 merged PRs
+2027-01-02,lightning-ai/pytorch-lightning,repository screen,,up to 30 merged PRs
+2027-01-02,meta-pytorch/torchtune,repository screen,,up to 30 merged PRs
+2027-01-02,pytorch/ignite,repository screen,,up to 30 merged PRs
+2027-01-02,sktime/sktime,repository screen,,up to 30 merged PRs
+2027-01-02,mlflow/mlflow,repository screen,,up to 30 merged PRs
+2027-01-02,evidentlyai/evidently,repository screen,,up to 30 merged PRs
+2027-01-02,treeverse/dvc,repository screen,,up to 30 merged PRs
+2027-01-02,bentoml/bentoml,repository screen,,up to 30 merged PRs
+2027-01-02,bentoml/openllm,repository screen,,up to 30 merged PRs
+2027-01-02,zenml-io/zenml,repository screen,,up to 30 merged PRs
+2027-01-02,kuberay-project/kuberay,repository screen,,up to 30 merged PRs
+2027-01-02,kubeflow/trainer,repository screen,,up to 30 merged PRs
+2027-01-02,kserve/kserve,repository screen,,up to 30 merged PRs
+2027-01-02,kubeflow/pipelines,repository screen,,up to 30 merged PRs
+2027-01-02,wandb/weave,repository screen,,up to 30 merged PRs
+2027-01-02,wandb/wandb,repository screen,,up to 30 merged PRs
+2027-01-02,braintrustdata/braintrust-sdk-javascript,repository screen,,up to 30 merged PRs
+2027-01-02,open-telemetry/opentelemetry-python-contrib,repository screen,,up to 30 merged PRs
+2027-01-02,openpipe/art,repository screen,,up to 30 merged PRs
+2027-01-02,openlit/openlit,repository screen,,up to 30 merged PRs
+2027-01-02,567-labs/instructor,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/rust-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/csharp-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/java-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/swift-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/kotlin-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/php-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/ruby-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/typescript-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/python-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/servers,repository screen,,up to 30 merged PRs
+2027-01-02,mcp-use/mcp-use,repository screen,,up to 30 merged PRs
+2027-01-02,prefecthq/fastmcp,repository screen,,up to 30 merged PRs
+2027-01-02,github/github-mcp-server,repository screen,,up to 30 merged PRs
+2027-01-02,microsoft/markitdown,repository screen,,up to 30 merged PRs
+2027-01-02,anthropics/anthropic-sdk-python,repository screen,,up to 30 merged PRs
+2027-01-02,anthropics/anthropic-sdk-typescript,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-python,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-node,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-java,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-go,repository screen,,up to 30 merged PRs
+2027-01-02,openai/openai-dotnet,repository screen,,up to 30 merged PRs
+2027-01-02,mudler/localai,repository screen,,up to 30 merged PRs
+2027-01-02,anthropics/claude-agent-sdk-typescript,repository screen,,up to 30 merged PRs
+2027-01-02,aws/aws-sdk-go-v2,repository screen,,up to 30 merged PRs
+2027-01-02,astrbotdevs/astrbot,repository screen,,up to 30 merged PRs
+2027-01-02,langbot-app/langbot,repository screen,,up to 30 merged PRs
+2027-01-02,sillytavern/sillytavern,repository screen,,up to 30 merged PRs
+2027-01-02,mintplex-labs/anything-llm,repository screen,,up to 30 merged PRs
+2027-01-02,cherryhq/cherry-studio,repository screen,,up to 30 merged PRs
+2027-01-02,open-webui/open-webui,repository screen,,up to 30 merged PRs
+2027-01-02,openbmb/chatdev,repository screen,,up to 30 merged PRs
+2027-01-02,openbmb/minicpm-o,repository screen,,up to 30 merged PRs
+2027-01-02,lobehub/lobehub,repository screen,,up to 30 merged PRs
+2027-01-02,songquanpeng/one-api,repository screen,,up to 30 merged PRs
+2027-01-02,quantumnous/new-api,repository screen,,up to 30 merged PRs
+2027-01-02,amrrs/chatgpt-api-python,repository screen,,up to 30 merged PRs
+2027-01-02,gptme/gptme,repository screen,,up to 30 merged PRs
+2027-01-02,danielmiessler/fabric,repository screen,,up to 30 merged PRs
+2027-01-02,janhq/jan,repository screen,,up to 30 merged PRs
+2027-01-02,nomic-ai/gpt4all,repository screen,,up to 30 merged PRs
+2027-01-02,moly-ai/moly-ai,repository screen,,up to 30 merged PRs
+2027-01-02,ollama/ollama,repository screen,,up to 30 merged PRs
+2027-01-02,mistralai/client-python,repository screen,,up to 30 merged PRs
+2027-01-02,ericlbuehler/mistral.rs,repository screen,,up to 30 merged PRs
+2027-01-02,1jehuang/jcode,repository screen,,up to 30 merged PRs
+2027-01-02,lumen-labs/brainapi2,repository screen,,up to 30 merged PRs
+2027-01-02,zilliztech/claude-context,repository screen,,up to 30 merged PRs
+2027-01-02,zilliztech/memsearch,repository screen,,up to 30 merged PRs
+2027-01-02,meilisearch/meilisearch,repository screen,,up to 30 merged PRs
+2027-01-02,quickwit-oss/tantivy,repository screen,,up to 30 merged PRs
+2027-01-02,apache/solr,repository screen,,up to 30 merged PRs
+2027-01-02,infiniflow/infinity,repository screen,,up to 30 merged PRs
+2027-01-02,opensearch-project/opensearch,repository screen,,up to 30 merged PRs
+2027-01-02,milvus-io/milvus,repository screen,,up to 30 merged PRs
+2027-01-02,lance-format/lance-namespace,repository screen,,up to 30 merged PRs
+2027-01-02,mindsdb/mindshub,repository screen,,up to 30 merged PRs
+2027-01-02,mysql/mysql-connector-python,repository screen,,up to 30 merged PRs
+2027-01-02,skypilot-org/skypilot,repository screen,,up to 30 merged PRs
+2027-01-02,run-llama/llama_cloud_services,repository screen,,up to 30 merged PRs
+2027-01-02,hiyouga/llamafactory,repository screen,,up to 30 merged PRs
+2027-01-02,langchain-ai/langserve,repository screen,,up to 30 merged PRs
+2027-01-02,axolotl-ai-cloud/axolotl,repository screen,,up to 30 merged PRs
+2027-01-02,tencent/weknora,repository screen,,up to 30 merged PRs
+2027-01-02,agentscope-ai/agentscope,repository screen,,up to 30 merged PRs
+2027-01-02,agentscope-ai/qwenpaw,repository screen,,up to 30 merged PRs
+2027-01-02,agentscope-ai/agentscope-go,repository screen,,up to 30 merged PRs
+2027-01-02,cloudwego/eino,repository screen,,up to 30 merged PRs
+2027-01-02,cloudwego/eino-ext,repository screen,,up to 30 merged PRs
+2027-01-02,bytedance/deer-flow,repository screen,,up to 30 merged PRs
+2027-01-02,bytedance/flowgram.ai,repository screen,,up to 30 merged PRs
+2027-01-02,alibaba/spring-ai-alibaba,repository screen,,up to 30 merged PRs
+2027-01-02,langgenius/dify,repository screen,,up to 30 merged PRs
+2027-01-02,infiniflow/ragflow,repository screen,,up to 30 merged PRs
+2027-01-02,chatchat-space/langchain-chatchat,repository screen,,up to 30 merged PRs
+2027-01-02,openbmb/ultrarag,repository screen,,up to 30 merged PRs
+2027-01-02,1panel-dev/maxkb,repository screen,,up to 30 merged PRs
+2027-01-02,lencx/chatgpt,repository screen,,up to 30 merged PRs
+2027-01-02,chatboxai/chatbox,repository screen,,up to 30 merged PRs
+2027-01-02,chatgptnextweb/nextchat,repository screen,,up to 30 merged PRs
+2027-01-02,zhayujie/cowagent,repository screen,,up to 30 merged PRs
+2027-01-02,labring/fastgpt,repository screen,,up to 30 merged PRs
+2027-01-02,moonshotai/kimi-cli,repository screen,,up to 30 merged PRs
+2027-01-02,modelcontextprotocol/go-sdk,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/optimum,repository screen,,up to 30 merged PRs
+2027-01-02,huggingface/transformers,repository screen,,up to 30 merged PRs
+2027-01-02,fastai/fastai,repository screen,,up to 30 merged PRs
+2027-01-02,pytorch/vision,repository screen,,up to 30 merged PRs
+2027-01-02,pytorch/rl,repository screen,,up to 30 merged PRs
+2027-01-02,nixtla/mlforecast,repository screen,,up to 30 merged PRs
+2027-01-02,unit8co/darts,repository screen,,up to 30 merged PRs
+2027-01-02,nixtla/neuralforecast,repository screen,,up to 30 merged PRs
+2027-01-02,sb-ai-lab/lightautoml,repository screen,,up to 30 merged PRs
+2027-01-02,autogluon/autogluon,repository screen,,up to 30 merged PRs
+2027-01-02,shap/shap,repository screen,,up to 30 merged PRs
+2027-01-02,optuna/optuna-integration,repository screen,,up to 30 merged PRs
+2027-01-02,lightning-ai/torchmetrics,repository screen,,up to 30 merged PRs
+2027-01-02,lightning-ai/litgpt,repository screen,,up to 30 merged PRs
+2027-01-02,dmlc/gluon-nlp,repository screen,,up to 30 merged PRs
+2027-01-02,sklearn-compat/sklearn-compat,repository screen,,up to 30 merged PRs
+2027-01-02,pycaret/pycaret,repository screen,,up to 30 merged PRs
+2027-01-02,cleanlab/cleanlab,repository screen,,up to 30 merged PRs
+2027-01-02,online-ml/river,repository screen,,up to 30 merged PRs
+2027-01-02,facebookresearch/fairseq,repository screen,,up to 30 merged PRs
+2027-01-02,deepset-ai/haystack,issue search,33,six months; selected candidates
+2027-01-02,ukgovernmentbeis/inspect_ai,issue search,358,six months; selected candidates
+2027-01-02,stanfordnlp/dspy,issue search,143,six months; selected candidates
+2027-01-02,run-llama/llama_index,issue search,461,six months; selected candidates
+2027-01-02,eleutherai/lm-evaluation-harness,issue search,186,six months; selected candidates
+2027-01-02,open-compass/opencompass,issue search,14,six months; selected candidates
+2027-01-02,google/adk-go,issue search,203,six months; selected candidates
+2027-01-02,google/adk-java,issue search,10,six months; selected candidates
+2027-01-02,huggingface/smolagents,issue search,333,six months; selected candidates
+2027-01-02,agno-agi/agno,issue search,836,six months; selected candidates
+2027-01-02,microsoft/semantic-kernel,issue search,133,six months; selected candidates
+2027-01-02,langchain-ai/langchainjs,issue search,191,six months; selected candidates
+2027-01-02,google-deepmind/concordia,issue search,31,six months; selected candidates
+2027-01-02,strands-agents/harness-sdk,issue search,477,six months; selected candidates
+2027-01-02,harbor-framework/harbor,issue search,383,six months; selected candidates
+2027-01-02,infinitary-labs/infinitary-apps,issue search,1546,six months; selected candidates
+2027-01-02,langchain4j/langchain4j,issue search,308,six months; selected candidates
+2027-01-02,huggingface/huggingface_hub,issue search,28,six months; selected candidates
+2027-01-02,huggingface/tokenizers,issue search,42,six months; selected candidates
+2027-01-02,huggingface/accelerate,issue search,7,six months; selected candidates
+2027-01-02,algorithmicsuperintelligence/openevolve,issue search,4,six months; selected candidates
+2027-01-02,microsoft/waza,issue search,99,six months; selected candidates
+2027-01-02,scisharp/llamasharp,issue search,4,six months; selected candidates
+2027-01-02,repowise-dev/repowise,issue search,223,six months; selected candidates
+2027-01-02,lightning-ai/litdata,issue search,21,six months; selected candidates
+2027-01-02,nvidia-nemo/automodel,issue search,45,six months; selected candidates
+2027-01-02,askimo-ai/askimo,issue search,5,six months; selected candidates
+2027-01-02,qdrant/fastembed,issue search,21,six months; selected candidates
+2027-01-02,huggingface/sentence-transformers,issue search,37,six months; selected candidates
+2027-01-02,huggingface/datasets,issue search,135,six months; selected candidates
+2027-01-02,qdrant/qdrant,issue search,215,six months; selected candidates
+2027-01-02,crmne/ruby_llm,issue search,16,six months; selected candidates
+2027-01-02,prism-php/prism,issue search,3,six months; selected candidates
+2027-01-02,laravel/ai,issue search,27,six months; selected candidates
+2027-01-02,neuron-core/neuron-ai,issue search,2,six months; selected candidates
+2027-01-02,simonw/llm,issue search,42,six months; selected candidates
+2027-01-02,spring-projects/spring-ai,issue search,235,six months; selected candidates
+2027-01-02,pgvector/pgvector,issue search,5,six months; selected candidates
+2027-01-02,qdrant/qdrant-client,issue search,43,six months; selected candidates
+2027-01-02,ollama/ollama-js,issue search,7,six months; selected candidates
+2027-01-02,ml-explore/mlx-lm,issue search,109,six months; selected candidates
+2027-01-02,ml-explore/mlx-swift-lm,issue search,43,six months; selected candidates
+2027-01-02,apache/lucene,issue search,74,six months; selected candidates
+2027-01-02,lancedb/lancedb,issue search,167,six months; selected candidates
+2027-01-02,lance-format/lance,issue search,234,six months; selected candidates
+2027-01-02,docling-project/docling,issue search,454,six months; selected candidates
+2027-01-02,unstructured-io/unstructured,issue search,29,six months; selected candidates
+2027-01-02,pymupdf/pymupdf4llm,issue search,16,six months; selected candidates
+2027-01-02,milvus-io/pymilvus,issue search,53,six months; selected candidates
+2027-01-02,typesense/typesense,issue search,85,six months; selected candidates
+2027-01-02,llm-d/llm-d-router,issue search,231,six months; selected candidates
+2027-01-02,aaif-goose/goose,issue search,99,six months; selected candidates
+2027-01-02,nextlevelbuilder/goclaw,issue search,37,six months; selected candidates
+2027-01-02,charmbracelet/crush,issue search,135,six months; selected candidates
+2027-01-02,charmbracelet/fantasy,issue search,12,six months; selected candidates
+2027-01-02,docker/docker-agent,issue search,38,six months; selected candidates
+2027-01-02,jetbrains/koog,issue search,51,six months; selected candidates
+2027-01-02,microsoft/agent-framework-go,issue search,15,six months; selected candidates
+2027-01-02,autonomous-ai/openharness,issue search,61,six months; selected candidates
+2027-01-02,hkuds/lightrag,issue search,88,six months; selected candidates
+2027-01-02,future-agi/future-agi,issue search,947,six months; selected candidates
+2027-01-02,vllm-project/semantic-router,issue search,230,six months; selected candidates
+2027-01-02,zaneris/passenger,issue search,347,six months; selected candidates
+2027-01-02,baocode-dev/baocode,issue search,136,six months; selected candidates
+2027-01-02,scikit-learn/scikit-learn,issue search,151,six months; selected candidates
+2027-01-02,optuna/optuna,issue search,14,six months; selected candidates
+2027-01-02,dmlc/xgboost,issue search,41,six months; selected candidates
+2027-01-02,lightgbm-org/lightgbm,issue search,21,six months; selected candidates
+2027-01-02,huggingface/peft,issue search,118,six months; selected candidates
+2027-01-02,huggingface/transformers.js,issue search,63,six months; selected candidates
+2027-01-02,huggingface/candle,issue search,91,six months; selected candidates
+2027-01-02,huggingface/trl,issue search,117,six months; selected candidates
+2027-01-02,lightning-ai/pytorch-lightning,issue search,97,six months; selected candidates
+2027-01-02,pytorch/ignite,issue search,21,six months; selected candidates
+2027-01-02,sktime/sktime,issue search,301,six months; selected candidates
+2027-01-02,treeverse/dvc,issue search,39,six months; selected candidates
+2027-01-02,zenml-io/zenml,issue search,14,six months; selected candidates
+2027-01-02,kuberay-project/kuberay,issue search,68,six months; selected candidates
+2027-01-02,kubeflow/trainer,issue search,60,six months; selected candidates
+2027-01-02,kserve/kserve,issue search,98,six months; selected candidates
+2027-01-02,kubeflow/pipelines,issue search,180,six months; selected candidates
+2027-01-02,promptfoo/promptfoo,issue search,136,six months; selected candidates
+2027-01-02,arize-ai/phoenix,issue search,494,six months; selected candidates
+2027-01-02,open-telemetry/opentelemetry-python-contrib,issue search,93,six months; selected candidates
+2027-01-02,anthropics/claude-agent-sdk-python,issue search,151,six months; selected candidates
+2027-01-02,openlit/openlit,issue search,107,six months; selected candidates
+2027-01-02,modelcontextprotocol/rust-sdk,issue search,3,six months; selected candidates
+2027-01-02,modelcontextprotocol/csharp-sdk,issue search,79,six months; selected candidates
+2027-01-02,modelcontextprotocol/swift-sdk,issue search,8,six months; selected candidates
+2027-01-02,modelcontextprotocol/kotlin-sdk,issue search,48,six months; selected candidates
+2027-01-02,modelcontextprotocol/ruby-sdk,issue search,0,six months; selected candidates
+2027-01-02,modelcontextprotocol/typescript-sdk,issue search,183,six months; selected candidates
+2027-01-02,mcp-use/mcp-use,issue search,57,six months; selected candidates
+2027-01-02,prefecthq/fastmcp,issue search,78,six months; selected candidates
+2027-01-02,github/github-mcp-server,issue search,199,six months; selected candidates
+2027-01-02,openai/openai-dotnet,issue search,15,six months; selected candidates
+2027-01-02,mudler/localai,issue search,173,six months; selected candidates
+2027-01-02,astrbotdevs/astrbot,issue search,326,six months; selected candidates
+2027-01-02,langbot-app/langbot,issue search,57,six months; selected candidates
+2027-01-02,sillytavern/sillytavern,issue search,99,six months; selected candidates
+2027-01-02,mintplex-labs/anything-llm,issue search,69,six months; selected candidates
+2027-01-02,quantumnous/new-api,issue search,432,six months; selected candidates
+2027-01-02,gptme/gptme,issue search,41,six months; selected candidates
+2027-01-02,danielmiessler/fabric,issue search,3,six months; selected candidates
+2027-01-02,lumen-labs/brainapi2,issue search,28,six months; selected candidates
+2027-01-02,zilliztech/memsearch,issue search,28,six months; selected candidates
+2027-01-02,meilisearch/meilisearch,issue search,53,six months; selected candidates
+2027-01-02,apache/solr,issue search,0,six months; selected candidates
+2027-01-02,infiniflow/infinity,issue search,14,six months; selected candidates
+2027-01-02,skypilot-org/skypilot,issue search,75,six months; selected candidates
+2027-01-02,hiyouga/llamafactory,issue search,73,six months; selected candidates
+2027-01-02,axolotl-ai-cloud/axolotl,issue search,12,six months; selected candidates
+2027-01-02,tencent/weknora,issue search,630,six months; selected candidates
+2027-01-02,agentscope-ai/agentscope,issue search,181,six months; selected candidates
+2027-01-02,agentscope-ai/qwenpaw,issue search,341,six months; selected candidates
+2027-01-02,bytedance/deer-flow,issue search,298,six months; selected candidates
+2027-01-02,alibaba/spring-ai-alibaba,issue search,77,six months; selected candidates
+2027-01-02,infiniflow/ragflow,issue search,213,six months; selected candidates
+2027-01-02,1panel-dev/maxkb,issue search,0,six months; selected candidates
+2027-01-02,zhayujie/cowagent,issue search,34,six months; selected candidates
+2027-01-02,labring/fastgpt,issue search,42,six months; selected candidates
+2027-01-02,modelcontextprotocol/go-sdk,issue search,29,six months; selected candidates
+2027-01-02,huggingface/transformers,issue search,160,six months; selected candidates
+2027-01-02,huggingface/diffusers,issue search,339,six months; selected candidates
+2027-01-02,pytorch/rl,issue search,92,six months; selected candidates
+2027-01-02,unit8co/darts,issue search,36,six months; selected candidates
+2027-01-02,nixtla/neuralforecast,issue search,40,six months; selected candidates
+2027-01-02,autogluon/autogluon,issue search,16,six months; selected candidates
+2027-01-02,shap/shap,issue search,69,six months; selected candidates
+2027-01-02,online-ml/river,issue search,9,six months; selected candidates
+2027-01-02,apache/lucene,local tests,,offline CPU
+2027-01-02,astrbotdevs/astrbot,local tests,,offline CPU
+2027-01-02,confident-ai/deepeval,local tests,,offline CPU
+2027-01-02,deepset-ai/haystack,local tests,,offline CPU

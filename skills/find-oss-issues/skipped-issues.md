@@ -1044,3 +1044,77 @@ Reasons reflect the date recorded. Keep one row per public issue.
 | `lumen-labs/brainapi2#236` | 2026-12-31 | Claim confirmed by maintainer |
 | `lumen-labs/brainapi2#230` | 2026-12-31 | Overlapping PR #247 |
 | `lumen-labs/brainapi2#211` | 2026-12-31 | All slots claimed or merged |
+| `agentscope-ai/qwenpaw#6821` | 2027-01-02 | Implementation offered or underway |
+| `agno-agi/agno#12127` | 2027-01-02 | Implementation claimed |
+| `algorithmicsuperintelligence/openevolve#673` | 2027-01-02 | Implementation claimed |
+| `astrbotdevs/astrbot#10369` | 2027-01-02 | Overlapping PR #11529 |
+| `astrbotdevs/astrbot#9929` | 2027-01-02 | Implementation offered or underway |
+| `astrbotdevs/astrbot#9968` | 2027-01-02 | Implementation offered or underway |
+| `bytedance/deer-flow#9762` | 2027-01-02 | Implementation offered or underway |
+| `deepset-ai/haystack#12157` | 2027-01-02 | Implementation claimed |
+| `deepset-ai/haystack#13395` | 2027-01-02 | Implementation claimed |
+| `deepset-ai/haystack#14198` | 2027-01-02 | Implementation claimed |
+| `deepset-ai/haystack#14252` | 2027-01-02 | Implementation claimed |
+| `deepset-ai/haystack#14403` | 2027-01-02 | Implementation claimed |
+| `deepset-ai/haystack#14545` | 2027-01-02 | Implementation claimed |
+| `eleutherai/lm-evaluation-harness#4892` | 2027-01-02 | Implementation claimed |
+| `eleutherai/lm-evaluation-harness#4995` | 2027-01-02 | Implementation claimed |
+| `eleutherai/lm-evaluation-harness#5082` | 2027-01-02 | Implementation claimed |
+| `eleutherai/lm-evaluation-harness#5133` | 2027-01-02 | Implementation claimed |
+| `google-deepmind/concordia#403` | 2027-01-02 | Implementation claimed |
+| `google-deepmind/concordia#435` | 2027-01-02 | Implementation claimed |
+| `google-deepmind/concordia#480` | 2027-01-02 | Implementation claimed |
+| `google/adk-go#3131` | 2027-01-02 | Implementation claimed |
+| `google/adk-go#3380` | 2027-01-02 | Implementation claimed |
+| `harbor-framework/harbor#4287` | 2027-01-02 | Implementation claimed |
+| `huggingface/diffusers#14666` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/diffusers#15020` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/diffusers#15679` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/diffusers#15753` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/diffusers#15772` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/diffusers#15773` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/sentence-transformers#3953` | 2027-01-02 | Implementation claimed |
+| `huggingface/transformers#50460` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/transformers#50627` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/transformers#50639` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/transformers#50731` | 2027-01-02 | Implementation offered or underway |
+| `huggingface/transformers#52490` | 2027-01-02 | Implementation offered or underway |
+| `infiniflow/ragflow#19540` | 2027-01-02 | Maintainer deferred |
+| `infiniflow/ragflow#23960` | 2027-01-02 | Implementation offered or underway |
+| `infiniflow/ragflow#23965` | 2027-01-02 | Implementation offered or underway |
+| `langchain-ai/langchainjs#12198` | 2027-01-02 | Implementation claimed |
+| `lightning-ai/litdata#1026` | 2027-01-02 | Implementation claimed |
+| `lightning-ai/litdata#1057` | 2027-01-02 | Implementation claimed |
+| `lightning-ai/litdata#1061` | 2027-01-02 | Implementation claimed |
+| `microsoft/semantic-kernel#14885` | 2027-01-02 | Implementation claimed |
+| `microsoft/semantic-kernel#14905` | 2027-01-02 | Implementation claimed |
+| `microsoft/semantic-kernel#14911` | 2027-01-02 | Implementation claimed |
+| `nvidia-nemo/automodel#3168` | 2027-01-02 | Reporter has implementation |
+| `qdrant/qdrant#10524` | 2027-01-02 | Reporter offered implementation |
+| `qdrant/qdrant#11502` | 2027-01-02 | Implementation claimed |
+| `run-llama/llama_index#23339` | 2027-01-02 | Implementation claimed |
+| `run-llama/llama_index#24082` | 2027-01-02 | Implementation claimed |
+| `run-llama/llama_index#24686` | 2027-01-02 | Implementation claimed |
+| `run-llama/llama_index#25037` | 2027-01-02 | Implementation claimed |
+| `scikit-learn/scikit-learn#34880` | 2027-01-02 | Implementation offered or underway |
+| `scikit-learn/scikit-learn#35047` | 2027-01-02 | Implementation offered or underway |
+| `scikit-learn/scikit-learn#35336` | 2027-01-02 | Implementation offered or underway |
+| `scikit-learn/scikit-learn#35723` | 2027-01-02 | Implementation offered or underway |
+| `scisharp/llamasharp#1536` | 2027-01-02 | Reporter offered a tested implementation |
+| `sktime/sktime#12382` | 2027-01-02 | Implementation offered or underway |
+| `strands-agents/harness-sdk#4242` | 2027-01-02 | Implementation claimed |
+| `strands-agents/harness-sdk#4544` | 2027-01-02 | Implementation claimed |
+| `strands-agents/harness-sdk#4838` | 2027-01-02 | Implementation claimed |
+| `strands-agents/harness-sdk#5734` | 2027-01-02 | Maintainer deferred |
+| `strands-agents/harness-sdk#5851` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#5525` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#5595` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#6104` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#6512` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7532` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7533` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7534` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7764` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7765` | 2027-01-02 | Implementation claimed |
+| `ukgovernmentbeis/inspect_ai#7774` | 2027-01-02 | Implementation claimed |
+| `zhayujie/cowagent#3918` | 2027-01-02 | Maintainer confirmed work underway |
